@@ -1,0 +1,513 @@
+{
+ "schema_version": 2,
+ "pack": {
+  "id": "g9-math",
+  "subject": "Mathematics",
+  "grade": 9,
+  "lang": "en",
+  "book": "Mathematics Student Textbook, Grade 9 (MoE, 2023)"
+ },
+ "unit": {
+  "id": "u6",
+  "num": 6,
+  "title": "Regular Polygons",
+  "pages": [
+   207,
+   238
+  ],
+  "intro": "Shapes with straight sides: how their angles add up, why regular polygons are so tidy, and how to find their sides, diagonals and areas.",
+  "outcomes": [
+   "Find the sum of the interior angles of a convex polygon",
+   "Use the fact that exterior angles add up to 360°",
+   "Find each interior and exterior angle of a regular polygon, and the number of sides from an angle",
+   "Count diagonals and find the side, apothem, perimeter and area of a regular polygon"
+  ]
+ },
+ "bookmap": [
+  {
+   "id": "s6.1",
+   "kind": "section",
+   "num": "6.1",
+   "section": null,
+   "topic": null,
+   "page": 208,
+   "label": "Section 6.1",
+   "title": "Sum of Interior Angles of a Convex Polygon"
+  },
+  {
+   "id": "s6.2",
+   "kind": "section",
+   "num": "6.2",
+   "section": null,
+   "topic": null,
+   "page": 216,
+   "label": "Section 6.2",
+   "title": "Sum of Exterior Angles of a Convex Polygon"
+  },
+  {
+   "id": "s6.3",
+   "kind": "section",
+   "num": "6.3",
+   "section": null,
+   "topic": null,
+   "page": 221,
+   "label": "Section 6.3",
+   "title": "Measures of Each Interior Angle and Exterior Angle of a Regular Polygon"
+  },
+  {
+   "id": "s6.4",
+   "kind": "section",
+   "num": "6.4",
+   "section": null,
+   "topic": null,
+   "page": 224,
+   "label": "Section 6.4",
+   "title": "Properties of Regular Polygons"
+  }
+ ],
+ "glossary": {
+  "convex": {
+   "simple_en": "bulging out; every corner points outwards",
+   "example": "A square is convex. A star shape is not.",
+   "forms": [
+    "convex"
+   ],
+   "am": "ወደ ውጭ የተወጠረ",
+   "am_status": "draft"
+  },
+  "interior": {
+   "simple_en": "inside",
+   "example": "The interior angles are the angles inside the shape at each corner.",
+   "forms": [
+    "interior"
+   ],
+   "am": "ውስጣዊ",
+   "am_status": "draft"
+  },
+  "exterior": {
+   "simple_en": "outside",
+   "example": "An exterior angle is between one side and the next side extended outwards.",
+   "forms": [
+    "exterior"
+   ],
+   "am": "ውጫዊ",
+   "am_status": "draft"
+  },
+  "polygon": {
+   "simple_en": "a flat shape with straight sides",
+   "example": "Triangles, squares and hexagons are polygons. A circle is not.",
+   "forms": [
+    "polygon",
+    "polygons"
+   ],
+   "am": "ብዙ ጎን",
+   "am_status": "draft"
+  },
+  "inscribed": {
+   "simple_en": "drawn inside, touching",
+   "example": "A regular hexagon inscribed in a circle has all six corners on the circle.",
+   "forms": [
+    "inscribed"
+   ],
+   "am": "ውስጥ የተሳለ",
+   "am_status": "draft"
+  }
+ },
+ "concepts": [
+  {
+   "id": "c6_interior_sum",
+   "term": "Sum of interior angles",
+   "definition": "A convex polygon with n sides can be cut into **n − 2 triangles** from one corner, so its interior angles add up to **(n − 2) × 180°**.",
+   "page": 208,
+   "book_refs": [
+    "s6.1"
+   ],
+   "notation": "(n − 2) × 180°",
+   "am": "n ጎኖች ያሉት ብዙ ጎን ውስጣዊ ማዕዘኖች ድምር (n − 2) × 180° ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c6_exterior_sum",
+   "term": "Sum of exterior angles",
+   "definition": "Walking once round any convex polygon, you turn through a full circle, so the exterior angles always add up to **360°**, whatever the number of sides.",
+   "page": 216,
+   "book_refs": [
+    "s6.2"
+   ],
+   "am": "የማንኛውም convex ብዙ ጎን ውጫዊ ማዕዘኖች ድምር 360° ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c6_regular_angles",
+   "term": "Angles of a regular polygon",
+   "definition": "A **regular** polygon has equal sides and equal angles. Each exterior angle is **360° ÷ n**, and each interior angle is **180° − exterior**.",
+   "page": 221,
+   "book_refs": [
+    "s6.3"
+   ],
+   "am": "Regular ብዙ ጎን፦ እያንዳንዱ ውጫዊ ማዕዘን 360° ÷ n፣ ውስጣዊው 180° ሲቀነስ ውጫዊው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c6_diagonals",
+   "term": "Diagonals",
+   "definition": "A diagonal joins two corners that are not next to each other. An n-sided polygon has **n(n − 3)/2** diagonals.",
+   "page": 224,
+   "book_refs": [
+    "s6.4"
+   ],
+   "notation": "n(n − 3)/2",
+   "am": "n ጎኖች ያሉት ብዙ ጎን n(n − 3)/2 diagonals አሉት።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c6_measures",
+   "term": "Side, apothem, perimeter and area",
+   "definition": "For a regular n-gon in a circle of radius r: side **s = 2r sin(180°/n)**, apothem (centre to the middle of a side) **a = r cos(180°/n)**, perimeter **P = ns**, area **A = ½ × P × a**.",
+   "page": 224,
+   "book_refs": [
+    "s6.4"
+   ],
+   "am": "ጎን s = 2r sin(180°/n)፣ apothem a = r cos(180°/n)፣ ስፋት = ½ × perimeter × apothem።",
+   "am_status": "draft"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s6.1",
+   "num": "6.1",
+   "title": "Sum of Interior Angles of a Convex Polygon",
+   "pages": [
+    208,
+    215
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "This unit's lessons follow the book's sections and pages. Links to its numbered definitions, examples and exercises will be added once the unit's pages have been checked."
+    },
+    {
+     "type": "para",
+     "text": "A polygon is a flat shape with straight sides. It is **convex** when every interior angle is less than 180°: no corner points inwards."
+    },
+    {
+     "type": "key",
+     "text": "From one corner of an n-sided convex polygon, the diagonals cut it into **n − 2 triangles**. So the interior angles add up to **(n − 2) × 180°**.",
+     "concept": "c6_interior_sum"
+    },
+    {
+     "type": "para",
+     "text": "Check with shapes you know: a triangle (n = 3) gives 180°, a quadrilateral (n = 4) gives 360°, a pentagon gives 540°."
+    },
+    {
+     "type": "try",
+     "lesson": "l6.1",
+     "text": "Practise: angle sums"
+    }
+   ]
+  },
+  {
+   "id": "s6.2",
+   "num": "6.2",
+   "title": "Sum of Exterior Angles of a Convex Polygon",
+   "pages": [
+    216,
+    220
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "At each corner, the exterior angle is the turn you make when you walk along one side and turn onto the next. Going all the way round, you turn once: the exterior angles add up to **360°**.",
+     "concept": "c6_exterior_sum"
+    },
+    {
+     "type": "para",
+     "text": "This is true for a triangle, a hexagon or a 100-sided shape. The interior and exterior angle at a corner always add up to 180°, because together they make a straight line."
+    },
+    {
+     "type": "try",
+     "lesson": "l6.2",
+     "text": "Practise: regular polygon angles"
+    }
+   ]
+  },
+  {
+   "id": "s6.3",
+   "num": "6.3",
+   "title": "Measures of Each Interior Angle and Exterior Angle of a Regular Polygon",
+   "pages": [
+    221,
+    223
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "A **regular** polygon has all sides equal and all angles equal. Each exterior angle = **360° ÷ n**. Each interior angle = **180° − exterior angle** = (n − 2) × 180° ÷ n.",
+     "concept": "c6_regular_angles"
+    },
+    {
+     "type": "para",
+     "text": "Going backwards: if each exterior angle is 40°, the polygon has 360 ÷ 40 = 9 sides. If you are given the interior angle, find the exterior one first."
+    }
+   ]
+  },
+  {
+   "id": "s6.4",
+   "num": "6.4",
+   "title": "Properties of Regular Polygons",
+   "pages": [
+    224,
+    238
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "A **diagonal** joins two corners that are not neighbours. An n-gon has **n(n − 3)/2** diagonals.",
+     "concept": "c6_diagonals"
+    },
+    {
+     "type": "key",
+     "text": "A regular polygon fits exactly in a circle (its corners lie on the circle, radius r). The **apothem** is the distance from the centre to the middle of a side. Then s = 2r sin(180°/n), a = r cos(180°/n), and area = ½ × perimeter × apothem.",
+     "concept": "c6_measures"
+    },
+    {
+     "type": "para",
+     "text": "Why ½ × perimeter × apothem? Joining the centre to every corner cuts the polygon into n triangles, each with base s and height a. Their total area is n × ½ × s × a = ½ × (ns) × a."
+    },
+    {
+     "type": "try",
+     "lesson": "l6.3",
+     "text": "Practise: diagonals, sides and areas"
+    },
+    {
+     "type": "try",
+     "lesson": "l6.4",
+     "text": "Unit 6 review"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l6.1",
+   "title": "Angle sums",
+   "section": "s6.1",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c6_interior_sum",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "Pick one corner of a hexagon and draw lines to every corner you can reach. You get 4 triangles. 4 × 180° = 720°.",
+       "visual": {
+        "type": "polygon",
+        "n": 6,
+        "diagonals": true
+       }
+      },
+      {
+       "angle": "word",
+       "text": "Number of triangles = sides − 2. So the angle sum is (n − 2) × 180°.\n\nn = 5: 3 × 180° = 540°. n = 8: 6 × 180° = 1080°."
+      },
+      {
+       "angle": "contrast",
+       "text": "Why not n triangles? The two sides next to your starting corner don't get their own triangle. That's why it's n − 2."
+      }
+     ],
+     "practice": {
+      "gen": "angle_sum"
+     },
+     "misconceptions": [
+      {
+       "id": "n_times",
+       "detect": "num:n_times",
+       "say": "That's n × 180°. From one corner you only get n − 2 triangles."
+      },
+      {
+       "id": "minus_one",
+       "detect": "num:minus_one",
+       "say": "Count the triangles again: it's n − 2, not n − 1."
+      },
+      {
+       "id": "exterior",
+       "detect": "num:exterior",
+       "say": "360° is the sum of the **exterior** angles. Interior angles add up to (n − 2) × 180°."
+      }
+     ],
+     "title": "Interior angle sum"
+    }
+   ]
+  },
+  {
+   "id": "l6.2",
+   "title": "Angles of regular polygons",
+   "section": "s6.2",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c6_regular_angles",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "Walk round a regular hexagonal shape painted on the school ground. At each corner you turn the same amount. After 6 turns you face the way you started: a full turn, 360°. Each turn is 360° ÷ 6 = 60°. That's the exterior angle.",
+       "visual": {
+        "type": "polygon",
+        "n": 6
+       }
+      },
+      {
+       "angle": "word",
+       "text": "Exterior angle = 360° ÷ n.\nInterior angle = 180° − exterior angle.\n\nFor a regular octagon: 360 ÷ 8 = 45°, so each interior angle is 135°."
+      }
+     ],
+     "practice": {
+      "gen": "regular_angles"
+     },
+     "misconceptions": [
+      {
+       "id": "other_angle",
+       "detect": "num:other_angle",
+       "say": "That's the other angle. Exterior = 360° ÷ n; interior = 180° − exterior."
+      },
+      {
+       "id": "sum",
+       "detect": "num:sum",
+       "say": "That's the total for all the angles. Divide by the number of sides to get each one."
+      }
+     ],
+     "title": "Each angle"
+    },
+    {
+     "kind": "concept",
+     "concept": "c6_exterior_sum",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Going backwards: n = 360° ÷ (each exterior angle).\n\nIf you're given the interior angle, first take it from 180° to get the exterior angle."
+      },
+      {
+       "angle": "story",
+       "text": "Each interior angle of a regular polygon is 150°. Exterior angle = 180° − 150° = 30°. Number of sides = 360 ÷ 30 = 12."
+      }
+     ],
+     "practice": {
+      "gen": "sides_from_angle"
+     },
+     "misconceptions": [
+      {
+       "id": "used_interior",
+       "detect": "num:used_interior",
+       "say": "Divide 360° by the **exterior** angle, not the interior one."
+      }
+     ],
+     "title": "How many sides?"
+    }
+   ]
+  },
+  {
+   "id": "l6.3",
+   "title": "Diagonals, sides and areas",
+   "section": "s6.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c6_diagonals",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "In a heptagon, each corner joins to 4 others with diagonals (not itself, not its 2 neighbours). 7 × 4 = 28, but each diagonal was counted from both ends: 28 ÷ 2 = 14.",
+       "visual": {
+        "type": "polygon",
+        "n": 7,
+        "allDiagonals": true
+       }
+      },
+      {
+       "angle": "word",
+       "text": "From each corner: n − 3 diagonals. All corners: n(n − 3). Each counted twice: **n(n − 3)/2**."
+      }
+     ],
+     "practice": {
+      "gen": "diagonals"
+     },
+     "misconceptions": [
+      {
+       "id": "not_halved",
+       "detect": "num:not_halved",
+       "say": "Each diagonal has two ends, so you counted each one twice. Divide by 2."
+      },
+      {
+       "id": "from_one",
+       "detect": "num:from_one",
+       "say": "That's the number from one corner. Do it for every corner, then halve."
+      }
+     ],
+     "title": "Counting diagonals"
+    },
+    {
+     "kind": "concept",
+     "concept": "c6_measures",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "Join the centre to two neighbouring corners: an isosceles triangle with sides r, r and top angle 360°/n. Cut it in half: a right triangle with angle 180°/n, hypotenuse r, half a side opposite, and the apothem adjacent.",
+       "visual": {
+        "type": "polygon",
+        "n": 6,
+        "radius": true
+       }
+      },
+      {
+       "angle": "word",
+       "text": "s = 2r sin(180°/n)\napothem a = r cos(180°/n)\nperimeter P = n × s\narea A = ½ × P × a\n\nA regular hexagon is special: its side equals the radius, because 2 sin 30° = 1."
+      }
+     ],
+     "practice": {
+      "gen": "regular_measures"
+     },
+     "misconceptions": [],
+     "title": "Side, apothem, perimeter, area"
+    }
+   ]
+  },
+  {
+   "id": "l6.4",
+   "title": "Unit 6 review",
+   "section": "s6.4",
+   "blocks": [
+    {
+     "kind": "mixed",
+     "title": "Polygons mix",
+     "count": 5,
+     "practice": [
+      {
+       "gen": "angle_sum"
+      },
+      {
+       "gen": "regular_angles"
+      },
+      {
+       "gen": "sides_from_angle"
+      },
+      {
+       "gen": "diagonals"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [],
+ "errata": [],
+ "to_check": [
+  "This unit's numbered definitions, examples and exercises are not linked yet: the book's pages for this unit could not be read here. Section titles and start pages come from the book's contents page.",
+  "Check that the lessons follow the book's methods and wording for each section.",
+  "Amharic in the glossary and concept notes (all marked draft)."
+ ]
+}

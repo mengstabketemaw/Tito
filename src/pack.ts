@@ -3,10 +3,12 @@ import u1 from "../content/g9-math-u1.json";
 import u2 from "../content/g9-math-u2.json";
 import u3 from "../content/g9-math-u3.json";
 import u4 from "../content/g9-math-u4.json";
+import u5 from "../content/g9-math-u5.json";
+import u6 from "../content/g9-math-u6.json";
 import type { BookItem, Pack, Section } from "./content/types";
 
 /** Units that have lessons. Add a new unit's pack here. */
-export const packs = [u1, u2, u3, u4] as unknown as Pack[];
+export const packs = [u1, u2, u3, u4, u5, u6] as unknown as Pack[];
 
 export interface UnitInfo { num: number; title: string; page: number; sections: [string, string, number][]; pack?: Pack }
 export const course = courseJson as unknown as { id: string; title: string; book: string; units: UnitInfo[] };

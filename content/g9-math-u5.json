@@ -1,0 +1,484 @@
+{
+ "schema_version": 2,
+ "pack": {
+  "id": "g9-math",
+  "subject": "Mathematics",
+  "grade": 9,
+  "lang": "en",
+  "book": "Mathematics Student Textbook, Grade 9 (MoE, 2023)"
+ },
+ "unit": {
+  "id": "u5",
+  "num": 5,
+  "title": "Introduction to Trigonometry",
+  "pages": [
+   185,
+   206
+  ],
+  "intro": "Right triangles hide useful ratios. This unit revises Pythagoras' theorem and introduces sine, cosine and tangent, the exact values for 30°, 45° and 60°, and how to find heights you can't measure.",
+  "outcomes": [
+   "Use Pythagoras' theorem to find a missing side",
+   "Name the sine, cosine and tangent of an angle in a right triangle",
+   "Know the exact ratios for 30°, 45° and 60°",
+   "Find sides and heights using trigonometric ratios and angles of elevation"
+  ]
+ },
+ "bookmap": [
+  {
+   "id": "s5.1",
+   "kind": "section",
+   "num": "5.1",
+   "section": null,
+   "topic": null,
+   "page": 186,
+   "label": "Section 5.1",
+   "title": "Revision on Right-angled Triangles"
+  },
+  {
+   "id": "s5.2",
+   "kind": "section",
+   "num": "5.2",
+   "section": null,
+   "topic": null,
+   "page": 190,
+   "label": "Section 5.2",
+   "title": "Trigonometric Ratios"
+  }
+ ],
+ "glossary": {
+  "opposite": {
+   "simple_en": "on the other side, facing",
+   "example": "In a right triangle, the side opposite an angle is the side across from it, not touching it.",
+   "forms": [
+    "opposite"
+   ],
+   "am": "ተቃራኒ",
+   "am_status": "draft"
+  },
+  "adjacent": {
+   "simple_en": "next to; touching",
+   "example": "The adjacent side touches the angle (and is not the hypotenuse).",
+   "forms": [
+    "adjacent"
+   ],
+   "am": "አጎራባች",
+   "am_status": "draft"
+  },
+  "elevation": {
+   "simple_en": "looking up; how high",
+   "example": "The angle of elevation is how far you tilt your eyes up from the flat ground to see the top.",
+   "forms": [
+    "elevation"
+   ],
+   "am": "ከፍታ",
+   "am_status": "draft"
+  },
+  "depression": {
+   "simple_en": "looking down",
+   "example": "The angle of depression is how far you look down from a flat line, like from a tower to a car below.",
+   "forms": [
+    "depression"
+   ],
+   "am": "ዝቅታ",
+   "am_status": "draft"
+  }
+ },
+ "concepts": [
+  {
+   "id": "c5_pythagoras",
+   "term": "Pythagoras' theorem",
+   "definition": "In a right triangle with legs a and b and hypotenuse c (the side opposite the right angle): **a² + b² = c²**.",
+   "page": 186,
+   "book_refs": [
+    "s5.1"
+   ],
+   "notation": "a² + b² = c²",
+   "am": "በቀኝ ማዕዘን ሦስት ማዕዘን a² + b² = c² ነው፤ c ከቀኙ ማዕዘን ትይዩ ያለው ረጅሙ ጎን ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c5_ratios",
+   "term": "Trigonometric ratios",
+   "definition": "For an angle θ in a right triangle: **sin θ = opposite/hypotenuse**, **cos θ = adjacent/hypotenuse**, **tan θ = opposite/adjacent** (SOH CAH TOA).",
+   "page": 190,
+   "book_refs": [
+    "s5.2"
+   ],
+   "notation": "sin, cos, tan",
+   "am": "sin = ተቃራኒ/hypotenuse፣ cos = አጎራባች/hypotenuse፣ tan = ተቃራኒ/አጎራባች።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c5_special",
+   "term": "Special angles",
+   "definition": "Exact values: sin 30° = cos 60° = 1/2, sin 45° = cos 45° = √2/2, sin 60° = cos 30° = √3/2, tan 30° = √3/3, tan 45° = 1, tan 60° = √3.",
+   "page": 190,
+   "book_refs": [
+    "s5.2"
+   ],
+   "am": "ለ 30°፣ 45° እና 60° ትክክለኛ ዋጋዎች አሉ፤ ከካሬ እና ከ equilateral triangle ይገኛሉ።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c5_solve",
+   "term": "Finding sides with trigonometry",
+   "definition": "If you know an angle and one side, pick the ratio that links them to the side you want, then multiply or divide. Angles of **elevation** (looking up) and **depression** (looking down) make right triangles with the ground.",
+   "page": 190,
+   "book_refs": [
+    "s5.2"
+   ],
+   "am": "አንድ ማዕዘንና አንድ ጎን ካወቅን ሌላውን ጎን በ sin፣ cos ወይም tan እናገኛለን።",
+   "am_status": "draft"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s5.1",
+   "num": "5.1",
+   "title": "Revision on Right-angled Triangles",
+   "pages": [
+    186,
+    189
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "This unit's lessons follow the book's sections and pages. Links to its numbered definitions, examples and exercises will be added once the unit's pages have been checked."
+    },
+    {
+     "type": "para",
+     "text": "A right-angled triangle has one 90° angle. The side across from it is the longest, the **hypotenuse**. The other two sides are the **legs**."
+    },
+    {
+     "type": "key",
+     "text": "**Pythagoras' theorem:** a² + b² = c², where c is the hypotenuse. Use it to find a missing side when you know the other two.",
+     "concept": "c5_pythagoras"
+    },
+    {
+     "type": "para",
+     "text": "3, 4, 5 is the most famous example: 9 + 16 = 25. Builders use a 3-4-5 rope to check a wall is square."
+    },
+    {
+     "type": "try",
+     "lesson": "l5.1",
+     "text": "Practise: Pythagoras' theorem"
+    }
+   ]
+  },
+  {
+   "id": "s5.2",
+   "num": "5.2",
+   "title": "Trigonometric Ratios",
+   "pages": [
+    190,
+    206
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Every right triangle with the same angle θ has the same shape, so the ratios of its sides are the same, however big it is. These ratios get names."
+    },
+    {
+     "type": "key",
+     "text": "**sin θ = opposite / hypotenuse**, **cos θ = adjacent / hypotenuse**, **tan θ = opposite / adjacent**. Remember SOH CAH TOA.",
+     "concept": "c5_ratios"
+    },
+    {
+     "type": "para",
+     "text": "Opposite and adjacent depend on which angle you look from: the opposite side faces the angle, the adjacent side touches it."
+    },
+    {
+     "type": "key",
+     "text": "For 30°, 45° and 60° the ratios have exact values, found from half a square and half an equilateral triangle.",
+     "concept": "c5_special"
+    },
+    {
+     "type": "key",
+     "text": "To find a side: choose the ratio that uses the side you know and the side you want, then solve. To find a height you can't measure, use the angle of elevation and the distance along the ground.",
+     "concept": "c5_solve"
+    },
+    {
+     "type": "try",
+     "lesson": "l5.2",
+     "text": "Practise: sin, cos and tan"
+    },
+    {
+     "type": "try",
+     "lesson": "l5.3",
+     "text": "Practise: finding sides and heights"
+    },
+    {
+     "type": "try",
+     "lesson": "l5.4",
+     "text": "Unit 5 review"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l5.1",
+   "title": "Pythagoras' theorem",
+   "section": "s5.1",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c5_pythagoras",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "Draw a square on each side of a right triangle. The two small squares together have exactly the same area as the big one: a² + b² = c².",
+       "visual": {
+        "type": "triangle",
+        "a": "3",
+        "b": "4",
+        "c": "5",
+        "angle": false
+       }
+      },
+      {
+       "angle": "word",
+       "text": "Finding the hypotenuse: **add** the squares, then take the root.\nFinding a leg: **subtract**: b² = c² − a², then take the root.\n\nThe hypotenuse is always the longest side, so check your answer."
+      },
+      {
+       "angle": "everyday",
+       "text": "A 5 m ladder leans on a wall with its foot 3 m from the wall. How high does it reach? 5² − 3² = 25 − 9 = 16, and √16 = 4 m."
+      }
+     ],
+     "practice": {
+      "gen": "pythagoras"
+     },
+     "misconceptions": [
+      {
+       "id": "added",
+       "detect": "num:added",
+       "say": "You added the sides. Pythagoras adds the **squares**: a² + b² = c²."
+      },
+      {
+       "id": "no_root",
+       "detect": "num:no_root",
+       "say": "That is c². Take the square root to get c."
+      },
+      {
+       "id": "added_squares",
+       "detect": "num:added_squares",
+       "say": "You're finding a leg, not the hypotenuse, so **subtract**: b² = c² − a²."
+      },
+      {
+       "id": "subtracted",
+       "detect": "num:subtracted",
+       "say": "Subtract the **squares**, not the sides: b² = c² − a²."
+      }
+     ],
+     "title": "Finding a missing side"
+    }
+   ]
+  },
+  {
+   "id": "l5.2",
+   "title": "Sin, cos and tan",
+   "section": "s5.2",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c5_ratios",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Stand at the angle θ and look:\n**Opposite** is the side facing you.\n**Adjacent** is the side next to you (not the longest).\n**Hypotenuse** is the longest side.\n\nSOH: sin = O/H. CAH: cos = A/H. TOA: tan = O/A.",
+       "visual": {
+        "type": "triangle",
+        "a": "3",
+        "b": "4",
+        "c": "5",
+        "angle": true
+       }
+      },
+      {
+       "angle": "contrast",
+       "text": "Change the angle and the names change. From the other sharp angle, the old \"opposite\" becomes \"adjacent\". Always find θ first, then name the sides."
+      }
+     ],
+     "practice": {
+      "gen": "trig_ratio"
+     },
+     "misconceptions": [
+      {
+       "id": "mixed_sides",
+       "detect": "pick:mixed_sides",
+       "say": "Check which sides {ratio} uses: SOH CAH TOA."
+      }
+     ],
+     "title": "Naming the ratios"
+    },
+    {
+     "kind": "concept",
+     "concept": "c5_special",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "Cut a square of side 1 along its diagonal: two 45°-45°-90° triangles with legs 1 and hypotenuse √2. So sin 45° = 1/√2 = √2/2, and tan 45° = 1.",
+       "visual": {
+        "type": "triangle",
+        "a": "1",
+        "b": "1",
+        "c": "√2",
+        "angle": true,
+        "angleLabel": "45°"
+       }
+      },
+      {
+       "angle": "word",
+       "text": "Cut an equilateral triangle of side 2 in half: angles 30°, 60°, 90° with sides 1, √3, 2. From the 30° angle: opposite 1, adjacent √3, hypotenuse 2. So sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3.",
+       "visual": {
+        "type": "triangle",
+        "a": "1",
+        "b": "√3",
+        "c": "2",
+        "angle": true,
+        "angleLabel": "30°"
+       }
+      }
+     ],
+     "practice": {
+      "gen": "special_angles"
+     },
+     "misconceptions": [
+      {
+       "id": "mixed_up",
+       "detect": "pick:mixed_up",
+       "say": "Draw the half square (for 45°) or half equilateral triangle (for 30° and 60°) and read the ratio off it."
+      }
+     ],
+     "title": "Exact values"
+    }
+   ]
+  },
+  {
+   "id": "l5.3",
+   "title": "Finding sides and heights",
+   "section": "s5.2",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c5_solve",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "1. Mark the side you know and the side you want.\n2. Pick the ratio that uses both (SOH CAH TOA).\n3. Write it as an equation and solve: side = hypotenuse × sin θ, and so on."
+      },
+      {
+       "angle": "story",
+       "text": "A ramp is 12 m long and rises at 30°. How high is the top? Hypotenuse 12, want opposite: sin 30° = height/12, so height = 12 × 1/2 = 6 m.",
+       "visual": {
+        "type": "triangle",
+        "a": "?",
+        "b": "",
+        "c": "12",
+        "angle": true,
+        "angleLabel": "30°"
+       }
+      }
+     ],
+     "practice": {
+      "gen": "trig_side"
+     },
+     "misconceptions": [
+      {
+       "id": "other_ratio",
+       "detect": "num:other_ratio",
+       "say": "You used the other ratio. Opposite goes with sin, adjacent with cos."
+      },
+      {
+       "id": "divided",
+       "detect": "num:divided",
+       "say": "Multiply, don't divide: side = hypotenuse × ratio."
+      }
+     ],
+     "title": "Finding a side"
+    },
+    {
+     "kind": "concept",
+     "concept": "c5_solve",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "You stand 30 m from a tall tree and tilt your head up 40° to see its top. The tree, the ground and your line of sight make a right triangle. Height = 30 × tan 40° ≈ 25.2 m.",
+       "visual": {
+        "type": "triangle",
+        "a": "?",
+        "b": "30 m",
+        "c": "",
+        "angle": true,
+        "angleLabel": "40°"
+       }
+      },
+      {
+       "angle": "word",
+       "text": "Angle of elevation: from the flat ground, **up** to the object. The height is opposite the angle, the distance along the ground is adjacent: use **tan**."
+      }
+     ],
+     "practice": {
+      "gen": "elevation",
+      "stories": [
+       "You stand {d} m from a tree. The angle of elevation to its top is {a}°. How tall is the tree, to the nearest tenth of a metre?",
+       "From a point {d} m from the foot of a minaret, the angle of elevation to the top is {a}°. How tall is it, to the nearest tenth of a metre?",
+       "A kite string makes an angle of {a}° with the ground, and the kite is straight above a point {d} m away. How high is the kite, to the nearest tenth of a metre?"
+      ]
+     },
+     "misconceptions": [
+      {
+       "id": "used_sin",
+       "detect": "num:used_sin",
+       "say": "Height is opposite the angle and the ground distance is adjacent, so use tan, not sin."
+      },
+      {
+       "id": "used_cos",
+       "detect": "num:used_cos",
+       "say": "Height is opposite the angle and the ground distance is adjacent, so use tan, not cos."
+      }
+     ],
+     "title": "Angles of elevation"
+    }
+   ]
+  },
+  {
+   "id": "l5.4",
+   "title": "Unit 5 review",
+   "section": "s5.2",
+   "blocks": [
+    {
+     "kind": "mixed",
+     "title": "Trigonometry mix",
+     "count": 5,
+     "practice": [
+      {
+       "gen": "pythagoras"
+      },
+      {
+       "gen": "trig_ratio"
+      },
+      {
+       "gen": "special_angles"
+      },
+      {
+       "gen": "trig_side"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [],
+ "errata": [],
+ "to_check": [
+  "This unit's numbered definitions, examples and exercises are not linked yet: the book's pages for this unit could not be read here. Section titles and start pages come from the book's contents page.",
+  "Check that the lessons follow the book's methods and wording for each section.",
+  "Amharic in the glossary and concept notes (all marked draft)."
+ ]
+}

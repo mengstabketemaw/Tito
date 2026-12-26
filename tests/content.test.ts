@@ -4,12 +4,14 @@ import u1 from "../content/g9-math-u1.json";
 import u2 from "../content/g9-math-u2.json";
 import u3 from "../content/g9-math-u3.json";
 import u4 from "../content/g9-math-u4.json";
+import u5 from "../content/g9-math-u5.json";
+import u6 from "../content/g9-math-u6.json";
 import type { Pack, TeachVisual } from "../src/content/types";
 import { makeProblem, type GenParams } from "../src/engine/problems";
 import { evaluate, parse, inter, diff } from "../src/engine/sets";
 import { makeRng } from "../src/engine/rng";
 
-const PACKS = [u1, u2, u3, u4] as unknown as Pack[];
+const PACKS = [u1, u2, u3, u4, u5, u6] as unknown as Pack[];
 
 describe("across units", () => {
   it("ids are unique across all units", () => {

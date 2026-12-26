@@ -56,7 +56,9 @@ export interface Section {
 export type TeachVisual =
   | { type: "venn"; sets: Record<string, (string | number)[]>; labels?: Record<string, string>; shade?: string; U?: (string | number)[] }
   | { type: "grid"; rows: (string | number)[]; cols: (string | number)[]; rowName: string; colName: string }
-  | { type: "venn_count"; labels: [string, string]; aOnly: number; both: number; bOnly: number; neither?: number };
+  | { type: "venn_count"; labels: [string, string]; aOnly: number; both: number; bOnly: number; neither?: number }
+  | { type: "triangle"; a: string; b: string; c: string; angle?: boolean; angleLabel?: string }
+  | { type: "polygon"; n: number; diagonals?: boolean; allDiagonals?: boolean; radius?: boolean };
 
 export interface Teach {
   angle: "story" | "everyday" | "word" | "visual" | "contrast" | "book";

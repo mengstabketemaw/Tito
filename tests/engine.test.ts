@@ -98,6 +98,7 @@ const SPECS = [
   { gen: "gcf_lcm" },
   ...["linear_eq", "system_eq", "system_kind", "discriminant", "abs_eq", "linear_ineq", "abs_ineq", "quad_ineq", "ineq_point"].map((gen) => ({ gen })),
   { gen: "quad_factor" },
+  ...["pythagoras", "trig_ratio", "special_angles", "trig_side", "elevation", "angle_sum", "regular_angles", "sides_from_angle", "diagonals", "regular_measures"].map((gen) => ({ gen })),
   { gen: "ineq_word", stories: [{ text: "{f} {r} {b}", unit: "km" }] },
   { gen: "quad_factor", leading: true },
   { gen: "eq_word", stories: [{ text: "{k} {sum}", kind: "consecutive" }, { text: "{m} {y} {s}", kind: "age" }, { text: "{d} {A}", kind: "rectangle" }, { text: "{a} {s} {n} {T}", kind: "tickets" }] },

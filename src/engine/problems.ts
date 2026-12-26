@@ -9,20 +9,23 @@ import { int, pick, range, shuffle, makeRng, type Rng } from "./rng";
 import * as P from "./props";
 import { NUMBER_GENERATORS } from "./numbers";
 import { ALGEBRA_GENERATORS } from "./algebra";
+import { GEOMETRY_GENERATORS } from "./geometry";
 
 export interface Step { text: string; ok?: boolean }
 
 export type Visual =
   | { type: "venn"; sets: [string, string]; env: Env; labels?: Record<string, string>; shade?: string }
   | { type: "venn_count"; labels: [string, string]; aOnly: number; both: number; bOnly: number; neither?: number; hide?: ("aOnly" | "both" | "bOnly" | "neither")[] }
-  | { type: "grid"; rows: SetVal; cols: SetVal; rowName: string; colName: string };
+  | { type: "grid"; rows: SetVal; cols: SetVal; rowName: string; colName: string }
+  | { type: "triangle"; a: string; b: string; c: string; angle?: boolean; angleLabel?: string }
+  | { type: "polygon"; n: number; diagonals?: boolean; allDiagonals?: boolean; radius?: boolean };
 
 export interface Choice { label: string; key?: string }
 
 export type Answer =
   | { type: "build"; value: SetVal; pool: { label?: string; items: Elem[] }[]; resultName: string }
   | { type: "choice"; choices: Choice[]; correct: number }
-  | { type: "number"; value: number; unit?: string; alts: { key: string; value: number }[]; simplest?: boolean; hint?: string }
+  | { type: "number"; value: number; unit?: string; alts: { key: string; value: number }[]; simplest?: boolean; hint?: string; tol?: number }
   // several numbers at once, e.g. quotient and remainder, or a and b in a√b
   | { type: "fields"; fields: { label: string; value: number; before?: string; after?: string }[]; alts: { key: string; values: number[] }[] };
 
@@ -520,6 +523,7 @@ function genBank(r: Rng, p: GenParams): Problem {
 export const GENERATORS: Record<string, (r: Rng, p: GenParams) => Problem> = {
   ...NUMBER_GENERATORS,
   ...ALGEBRA_GENERATORS,
+  ...GEOMETRY_GENERATORS,
   sets: genSets,
   cartesian: genCartesian,
   cartesian_count: (r) => genCartesianCount(r),
@@ -547,7 +551,8 @@ export function makeProblem(p: GenParams, rng: Rng = makeRng()): Problem {
   if (prob.answer.type === "number") {
     const v = prob.answer.value;
     const seen = new Set<number>();
-    prob.answer.alts = prob.answer.alts.filter((a) => Number.isFinite(a.value) && Math.abs(a.value - v) > 1e-9 && !seen.has(a.value) && (seen.add(a.value), true));
+    const tol = prob.answer.tol ?? 1e-9;
+    prob.answer.alts = prob.answer.alts.filter((a) => Number.isFinite(a.value) && Math.abs(a.value - v) > tol && !seen.has(a.value) && (seen.add(a.value), true));
   }
   return prob;
 }

@@ -66,7 +66,8 @@ export function diagnose(p: Problem, r: Response, ms: Misconception[] = []): Ver
   }
 
   if (p.answer.type === "number" && r.type === "number") {
-    if (close(r.value, p.answer.value)) {
+    const near = (x: number, y: number) => (p.answer.type === "number" && p.answer.tol ? Number.isFinite(y) && Math.abs(x - y) <= p.answer.tol : close(x, y));
+    if (near(p.answer.value, r.value)) {
       if (p.answer.simplest && r.text && !isSimplest(r.text))
         return { correct: false, misconception: "not_simplest", message: "Right value, but write it in simplest form: divide the top and bottom by their greatest common factor." };
       return { correct: true };
@@ -74,7 +75,7 @@ export function diagnose(p: Problem, r: Response, ms: Misconception[] = []): Ver
     for (const m of ms) {
       if (!m.detect.startsWith("num:")) continue;
       const alt = p.answer.alts.find((a) => a.key === m.detect.slice(4));
-      if (alt && close(alt.value, r.value)) return say(m);
+      if (alt && near(alt.value, r.value)) return say(m);
     }
     return { correct: false, message: r.value > p.answer.value ? "That's too many." : "That's too few." };
   }
