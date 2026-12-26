@@ -8,11 +8,31 @@ export interface Misconception { id: string; detect: string; say: string }
 export type Response =
   | { type: "build"; items: Elem[] } // may hold repeats: the student can tap a shared element twice
   | { type: "choice"; index: number }
-  | { type: "number"; value: number };
+  | { type: "number"; value: number; text?: string }
+  | { type: "fields"; values: number[] };
 
 export interface Verdict { correct: boolean; message?: string; misconception?: string }
 
 const list = (xs: Elem[]) => (xs.length === 1 ? String(xs[0]) : xs.slice(0, -1).join(", ") + " and " + xs[xs.length - 1]);
+
+export const close = (a: number, b: number) => Number.isFinite(b) && Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(a));
+
+const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : Math.abs(a));
+function isSimplest(text: string): boolean {
+  const m = text.replace(/\s+/g, "").match(/^-?(\d+)\/(\d+)$/);
+  return !m || gcd(+m[1], +m[2]) === 1;
+}
+
+/** Reads what a student typed: "-3", "3/4", "1 1/2", "0.75", "2,574". NaN if it can't. */
+export function parseNumber(s: string): number {
+  const t = s.trim().replace(/,/g, "").replace(/−/g, "-");
+  if (!t) return NaN;
+  let m = t.match(/^(-?)(\d+)\s+(\d+)\/(\d+)$/);
+  if (m) return (m[1] ? -1 : 1) * (+m[2] + +m[3] / +m[4]);
+  m = t.match(/^(-?\d+(?:\.\d+)?)\s*\/\s*(-?\d+(?:\.\d+)?)$/);
+  if (m) return +m[2] === 0 ? NaN : +m[1] / +m[2];
+  return /^-?(\d+\.?\d*|\.\d+)(e-?\d+)?$/i.test(t) ? +t : NaN;
+}
 
 export function fill(text: string, vars: Record<string, string> = {}): string {
   return text.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
@@ -33,12 +53,28 @@ export function diagnose(p: Problem, r: Response, ms: Misconception[] = []): Ver
     return { correct: false };
   }
 
+  if (p.answer.type === "fields" && r.type === "fields") {
+    const f = p.answer.fields;
+    if (f.every((x, i) => close(x.value, r.values[i]))) return { correct: true };
+    for (const m of ms) {
+      if (!m.detect.startsWith("fields:")) continue;
+      const alt = p.answer.alts.find((a) => a.key === m.detect.slice(7));
+      if (alt && alt.values.every((v, i) => close(v, r.values[i]))) return say(m);
+    }
+    const wrong = f.filter((x, i) => !close(x.value, r.values[i])).map((x) => x.label);
+    return { correct: false, message: `Check ${wrong.join(" and ")}.` };
+  }
+
   if (p.answer.type === "number" && r.type === "number") {
-    if (r.value === p.answer.value) return { correct: true };
+    if (close(r.value, p.answer.value)) {
+      if (p.answer.simplest && r.text && !isSimplest(r.text))
+        return { correct: false, misconception: "not_simplest", message: "Right value, but write it in simplest form: divide the top and bottom by their greatest common factor." };
+      return { correct: true };
+    }
     for (const m of ms) {
       if (!m.detect.startsWith("num:")) continue;
       const alt = p.answer.alts.find((a) => a.key === m.detect.slice(4));
-      if (alt && alt.value === r.value) return say(m);
+      if (alt && close(alt.value, r.value)) return say(m);
     }
     return { correct: false, message: r.value > p.answer.value ? "That's too many." : "That's too few." };
   }

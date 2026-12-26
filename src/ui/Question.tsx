@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { Problem } from "../engine/problems";
-import { diagnose, type Misconception, type Verdict } from "../engine/diagnose";
+import { diagnose, parseNumber, type Misconception, type Verdict } from "../engine/diagnose";
 import { fmt, type Elem } from "../engine/sets";
 import { Inline } from "./Text";
 import { Visual } from "./Visual";
@@ -17,23 +17,30 @@ export function Question({ problem, misconceptions = [], onChecked }: Props) {
   const [picked, setPicked] = useState<Elem[]>([]);
   const [choice, setChoice] = useState<number | null>(null);
   const [num, setNum] = useState("");
+  const [fields, setFields] = useState<string[]>([]);
   const [verdict, setVerdict] = useState<Verdict | null>(null);
   const numRef = useRef<HTMLInputElement>(null);
   const a = problem.answer;
 
   useEffect(() => {
     setPicked([]); setChoice(null); setNum(""); setVerdict(null);
+    setFields(a.type === "fields" ? a.fields.map(() => "") : []);
     if (a.type === "number") setTimeout(() => numRef.current?.focus(), 50);
   }, [problem, a.type]);
 
-  const ready = a.type === "build" ? true : a.type === "choice" ? choice !== null : num.trim() !== "" && !isNaN(+num);
+  const ready =
+    a.type === "build" ? true
+    : a.type === "choice" ? choice !== null
+    : a.type === "fields" ? fields.length === a.fields.length && fields.every((f) => !isNaN(parseNumber(f)))
+    : !isNaN(parseNumber(num));
 
   const check = () => {
     if (verdict || !ready) return;
     const v =
       a.type === "build" ? diagnose(problem, { type: "build", items: picked }, misconceptions)
       : a.type === "choice" ? diagnose(problem, { type: "choice", index: choice! }, misconceptions)
-      : diagnose(problem, { type: "number", value: +num }, misconceptions);
+      : a.type === "fields" ? diagnose(problem, { type: "fields", values: fields.map(parseNumber) }, misconceptions)
+      : diagnose(problem, { type: "number", value: parseNumber(num), text: num }, misconceptions);
     setVerdict(v);
     onChecked(v);
   };
@@ -113,7 +120,31 @@ export function Question({ problem, misconceptions = [], onChecked }: Props) {
 
       {a.type === "number" && (
         <div className="number">
-          <input ref={numRef} type="number" inputMode="numeric" value={num} disabled={!!verdict} onChange={(e) => setNum(e.target.value)} aria-label="your answer" />
+          <input ref={numRef} type="text" inputMode="decimal" autoComplete="off" value={num} disabled={!!verdict} onChange={(e) => setNum(e.target.value)} aria-label="your answer" placeholder={a.hint ?? "your answer"} />
+          {!verdict && (
+            <span className="keys">
+              {["−", "/", "."].map((k) => (
+                <button key={k} className="chip small" onClick={() => { setNum((n) => n + (k === "−" ? "-" : k)); numRef.current?.focus(); }}>{k}</button>
+              ))}
+            </span>
+          )}
+          {a.unit && <span className="unit">{a.unit}</span>}
+        </div>
+      )}
+
+      {a.type === "fields" && (
+        <div className="fields">
+          {a.fields.map((f, i) => (
+            <label key={i} className="field">
+              {f.before && <span className="fx">{f.before}</span>}
+              <input
+                type="text" inputMode="decimal" autoComplete="off" aria-label={f.label} placeholder={f.label} disabled={!!verdict}
+                value={fields[i] ?? ""}
+                onChange={(e) => setFields((fs) => fs.map((x, k) => (k === i ? e.target.value : x)))}
+              />
+              {f.after && <span className="fx">{f.after}</span>}
+            </label>
+          ))}
         </div>
       )}
 

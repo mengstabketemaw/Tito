@@ -88,6 +88,17 @@ main { max-width: 760px; margin: 0 auto; padding: 16px 18px 120px; }
 .sec-meta { grid-area: m; color: var(--muted); font-size: 13px; }
 .bar { grid-area: b; align-self: center; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
 .bar i { display: block; height: 100%; background: var(--sun); }
+.unit-row {
+  display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; grid-template-areas: "n t p" "n b m";
+  gap: 2px 12px; width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); padding: 14px 0;
+}
+.unit-row.soon { cursor: default; opacity: 0.75; }
+.unit-row.soon .sec-num { color: var(--muted); }
+.sec-meta.wide { grid-column: 2 / 4; }
+.small { font-size: 14px; }
+.unit-head { margin-top: 4px; }
+.outcomes { margin: 10px 0; }
+.outcomes summary { cursor: pointer; font-weight: 600; color: var(--blue-ink); min-height: 32px; }
 .foot { margin-top: 32px; font-size: 14px; color: var(--muted); }
 
 /* go to */
@@ -225,6 +236,14 @@ details.def summary { cursor: pointer; font-weight: 600; color: var(--blue-ink);
 .choice.on { border-color: var(--blue-ink); background: var(--sky-soft); }
 .choice.correct { border-color: var(--ok); background: var(--ok-soft); }
 .choice.picked-wrong { border-color: var(--bad); background: var(--bad-soft); }
+.number { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.keys { display: flex; gap: 6px; }
+.chip.small { min-width: 44px; min-height: 44px; padding: 4px 10px; }
+.unit { color: var(--muted); }
+.fields { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 10px 0; font-size: 20px; }
+.field { display: inline-flex; align-items: center; gap: 6px; }
+.field input { width: 92px; font: inherit; font-size: 20px; padding: 8px 10px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg); color: var(--ink); text-align: center; }
+.fx { white-space: pre; }
 .number input { width: 160px; font: inherit; font-size: 24px; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg); color: var(--ink); }
 .question > .primary { margin-top: 14px; width: 100%; }
 .feedback { margin-top: 14px; padding: 12px 16px; border-radius: 14px; }

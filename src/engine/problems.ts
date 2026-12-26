@@ -7,6 +7,7 @@ import {
 } from "./sets";
 import { int, pick, range, shuffle, makeRng, type Rng } from "./rng";
 import * as P from "./props";
+import { NUMBER_GENERATORS } from "./numbers";
 
 export interface Step { text: string; ok?: boolean }
 
@@ -20,7 +21,9 @@ export interface Choice { label: string; key?: string }
 export type Answer =
   | { type: "build"; value: SetVal; pool: { label?: string; items: Elem[] }[]; resultName: string }
   | { type: "choice"; choices: Choice[]; correct: number }
-  | { type: "number"; value: number; unit?: string; alts: { key: string; value: number }[] };
+  | { type: "number"; value: number; unit?: string; alts: { key: string; value: number }[]; simplest?: boolean; hint?: string }
+  // several numbers at once, e.g. quotient and remainder, or a and b in a√b
+  | { type: "fields"; fields: { label: string; value: number; before?: string; after?: string }[]; alts: { key: string; values: number[] }[] };
 
 export interface Problem {
   gen: string;
@@ -514,6 +517,7 @@ function genBank(r: Rng, p: GenParams): Problem {
 }
 
 export const GENERATORS: Record<string, (r: Rng, p: GenParams) => Problem> = {
+  ...NUMBER_GENERATORS,
   sets: genSets,
   cartesian: genCartesian,
   cartesian_count: (r) => genCartesianCount(r),
@@ -534,10 +538,14 @@ export function makeProblem(p: GenParams, rng: Rng = makeRng()): Problem {
   const prob = g(rng, p);
   // A "wrong answer pattern" that happens to equal the right answer this time is not a mistake.
   if (prob.alts) prob.alts = prob.alts.filter((a) => prob.answer.type !== "build" || !equal(a.value, prob.answer.value));
+  if (prob.answer.type === "fields") {
+    const want = prob.answer.fields.map((f) => f.value).join();
+    prob.answer.alts = prob.answer.alts.filter((a) => a.values.join() !== want);
+  }
   if (prob.answer.type === "number") {
     const v = prob.answer.value;
     const seen = new Set<number>();
-    prob.answer.alts = prob.answer.alts.filter((a) => a.value !== v && !seen.has(a.value) && (seen.add(a.value), true));
+    prob.answer.alts = prob.answer.alts.filter((a) => Number.isFinite(a.value) && Math.abs(a.value - v) > 1e-9 && !seen.has(a.value) && (seen.add(a.value), true));
   }
   return prob;
 }

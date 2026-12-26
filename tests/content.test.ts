@@ -1,17 +1,38 @@
 // Checks the content pack. Run after every content edit: npm run check:content
 import { describe, expect, it } from "vitest";
-import packJson from "../content/g9-math-u1.json";
+import u1 from "../content/g9-math-u1.json";
+import u2 from "../content/g9-math-u2.json";
 import type { Pack, TeachVisual } from "../src/content/types";
 import { makeProblem, type GenParams } from "../src/engine/problems";
 import { evaluate, parse, inter, diff } from "../src/engine/sets";
 import { makeRng } from "../src/engine/rng";
 
-const pack = packJson as unknown as Pack;
+const PACKS = [u1, u2] as unknown as Pack[];
+
+describe("across units", () => {
+  it("ids are unique across all units", () => {
+    for (const key of ["bookmap", "concepts", "sections", "lessons"] as const) {
+      const ids = PACKS.flatMap((p) => (p[key] as { id: string }[]).map((x) => x.id));
+      expect(ids.length, key).toBe(new Set(ids).size);
+    }
+  });
+  it("glossary word forms are unique across all units", () => {
+    const seen = new Map<string, string>();
+    for (const p of PACKS)
+      for (const [w, g] of Object.entries(p.glossary))
+        for (const f of g.forms) {
+          expect(seen.has(f.toLowerCase()), `${f} in ${w} and ${seen.get(f.toLowerCase())}`).toBe(false);
+          seen.set(f.toLowerCase(), w);
+        }
+  });
+});
+
+for (const pack of PACKS) describe(`Unit ${pack.unit.num}`, () => {
 const book = new Map(pack.bookmap.map((b) => [b.id, b]));
 const concepts = new Map(pack.concepts.map((c) => [c.id, c]));
 const lessons = new Map(pack.lessons.map((l) => [l.id, l]));
 
-function allPractice(): GenParams[] {
+function allPractice(pack: Pack): GenParams[] {
   const out: GenParams[] = [];
   for (const l of pack.lessons)
     for (const b of l.blocks) b.kind === "concept" ? out.push(b.practice) : out.push(...b.practice);
@@ -111,12 +132,13 @@ describe("lessons", () => {
             const p = makeProblem(spec, r);
             if (p.answer.type === "choice") p.answer.choices.forEach((c) => c.key && keys.add(`pick:${c.key}`));
             if (p.answer.type === "number") p.answer.alts.forEach((a) => keys.add(`num:${a.key}`));
+            if (p.answer.type === "fields") p.answer.alts.forEach((a) => keys.add(`fields:${a.key}`));
             p.alts?.forEach((a) => keys.add(`alt:${a.key}`));
           }
         for (const m of ms) {
           const d = m.detect;
           if (d.startsWith("equals:")) expect(() => parse(d.slice(7)), where).not.toThrow();
-          else if (/^(pick|num|alt):/.test(d)) expect(keys.has(d), `${where}: ${d} can never happen`).toBe(true);
+          else if (/^(pick|num|alt|fields):/.test(d)) expect(keys.has(d), `${where}: ${d} can never happen`).toBe(true);
           else expect(["duplicates", "missing", "extra", "equals_one_side"], `${where}: ${d}`).toContain(d);
           expect(m.say.length).toBeGreaterThan(5);
         }
@@ -126,7 +148,7 @@ describe("lessons", () => {
 
   it("every practice spec makes problems", () => {
     const r = makeRng(1);
-    for (const spec of allPractice()) for (let i = 0; i < 100; i++) expect(() => makeProblem(spec, r), JSON.stringify(spec)).not.toThrow();
+    for (const spec of allPractice(pack)) for (let i = 0; i < 100; i++) expect(() => makeProblem(spec, r), JSON.stringify(spec)).not.toThrow();
   });
 });
 
@@ -143,13 +165,4 @@ describe("exercise helpers", () => {
   });
 });
 
-describe("glossary", () => {
-  it("has each word form once", () => {
-    const seen = new Map<string, string>();
-    for (const [w, g] of Object.entries(pack.glossary))
-      for (const f of g.forms) {
-        expect(seen.has(f.toLowerCase()), `${f} in ${w} and ${seen.get(f)}`).toBe(false);
-        seen.set(f.toLowerCase(), w);
-      }
-  });
 });

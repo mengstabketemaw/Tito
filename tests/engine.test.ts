@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { evaluate, fmt, norm, parse, show, trace, product } from "../src/engine/sets";
 import { GENERATORS, makeProblem } from "../src/engine/problems";
-import { diagnose } from "../src/engine/diagnose";
+import { diagnose, parseNumber } from "../src/engine/diagnose";
+import { decimal, factorize } from "../src/engine/numbers";
 import { makeRng } from "../src/engine/rng";
 import * as P from "../src/engine/props";
 
@@ -91,6 +92,11 @@ const SPECS = [
   { gen: "subset_count", proper: "random", n: [1, 5] },
   { gen: "count_union", mode: ["find_both", "find_union", "survey", "neither"] },
   { gen: "bank", items: [{ text: "x", correct: 1, why: "y" }] },
+  ...["division_lemma", "prime_composite", "divisibility", "prime_factorization", "fraction_to_decimal", "decimal_to_fraction",
+    "repeating_to_fraction", "classify_number", "sqrt_eval", "simplify_radical", "like_radicals", "multiply_radicals", "compare_roots",
+    "absolute", "exponents", "rounding", "bounds", "scientific", "rationalize", "inverses", "intervals"].map((gen) => ({ gen })),
+  { gen: "gcf_lcm" },
+  { gen: "gcf_lcm_word", stories: [{ text: "{a} and {b}", what: "gcf" }, { text: "{a} or {b}", what: "lcm" }] },
 ];
 
 describe("generators", () => {
@@ -115,11 +121,13 @@ describe("generators", () => {
         expect(a.correct).toBeLessThan(a.choices.length);
         expect(new Set(a.choices.map((c) => c.label)).size).toBe(a.choices.length);
         expect(diagnose(p, { type: "choice", index: a.correct }).correct).toBe(true);
-      } else {
-        expect(Number.isInteger(a.value)).toBe(true);
-        expect(a.value).toBeGreaterThanOrEqual(0);
+      } else if (a.type === "number") {
+        expect(Number.isFinite(a.value)).toBe(true);
         for (const alt of a.alts) expect(alt.value).not.toBe(a.value);
         expect(diagnose(p, { type: "number", value: a.value }).correct).toBe(true);
+      } else {
+        expect(a.fields.every((f) => Number.isFinite(f.value))).toBe(true);
+        expect(diagnose(p, { type: "fields", values: a.fields.map((f) => f.value) }).correct).toBe(true);
       }
     }
   });
@@ -163,5 +171,34 @@ describe("diagnosis", () => {
   });
   it("explains even with no misconceptions written", () => {
     expect(diagnose(p, { type: "build", items: [99] }).message).toMatch(/should/);
+  });
+});
+
+describe("number helpers", () => {
+  it("reads what students type", () => {
+    expect(parseNumber("3/4")).toBe(0.75);
+    expect(parseNumber("-2/5")).toBe(-0.4);
+    expect(parseNumber("−6")).toBe(-6);
+    expect(parseNumber("1 1/2")).toBe(1.5);
+    expect(parseNumber("2,574")).toBe(2574);
+    expect(parseNumber(".5")).toBe(0.5);
+    expect(parseNumber("abc")).toBeNaN();
+    expect(parseNumber("3/0")).toBeNaN();
+  });
+  it("writes decimals the book's way", () => {
+    expect(decimal(1, 3).text).toBe("0.3\u0305");
+    expect(decimal(1, 6).text).toBe("0.16\u0305");
+    expect(decimal(23, 99).text).toBe("0.2\u03053\u0305");
+    expect(decimal(3, 8).text).toBe("0.375");
+    expect(decimal(-9, 50).text).toBe("-0.18");
+  });
+  it("factorizes like Example 2 on page 38", () => {
+    expect(factorize(456)).toEqual([[2, 3], [3, 1], [19, 1]]);
+    expect(factorize(72)).toEqual([[2, 3], [3, 2]]);
+  });
+  it("checks simplest form", () => {
+    const p = makeProblem({ gen: "decimal_to_fraction" }, makeRng(2));
+    const v = (p.answer as { value: number }).value;
+    expect(diagnose(p, { type: "number", value: v, text: String(v) }).correct).toBe(true);
   });
 });

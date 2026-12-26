@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { exerciseByRef, lessonById, sectionById, unslug } from "./pack";
+import { exerciseByRef, lessonById, packs, sectionById, unslug } from "./pack";
 import { useRoute, go } from "./router";
-import { Home } from "./screens/Home";
+import { Home, UnitHome } from "./screens/Home";
 import { Reader } from "./screens/Reader";
 import { LessonPlayer } from "./screens/LessonPlayer";
 import { Notebook } from "./screens/Notebook";
@@ -13,7 +13,10 @@ export function App() {
   const [word, setWord] = useState<string | null>(null);
   let screen = <Home />;
 
-  if (route.startsWith("read-")) {
+  if (route.startsWith("unit-")) {
+    const p = packs.find((x) => String(x.unit.num) === route.slice(5));
+    if (p) screen = <UnitHome key={p.unit.num} p={p} />;
+  } else if (route.startsWith("read-")) {
     const m = route.slice(5).match(/^(.+?)(?:-b(\d+))?$/)!;
     const id = unslug(m[1], sectionById.keys());
     if (id) screen = <Reader key={id} id={id} block={m[2] ? +m[2] : undefined} onWord={setWord} />;

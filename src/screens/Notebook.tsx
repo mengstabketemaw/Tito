@@ -10,7 +10,7 @@ export function Notebook({ onWord }: { onWord: (w: string) => void }) {
     .filter((x) => x.hs.length);
   return (
     <div className="notebook">
-      <button className="link back" onClick={() => go("home")}>← Unit {pack.unit.num}</button>
+      <button className="link back" onClick={() => go("home")}>← All units</button>
       <h1>My notebook</h1>
       <p className="muted">Your highlights, notes and saved words. Select any text while reading to add more.</p>
 

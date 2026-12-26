@@ -1,7 +1,27 @@
-import packJson from "../content/g9-math-u1.json";
+import courseJson from "../content/g9-math.json";
+import u1 from "../content/g9-math-u1.json";
+import u2 from "../content/g9-math-u2.json";
 import type { BookItem, Pack, Section } from "./content/types";
 
-export const pack = packJson as unknown as Pack;
+/** Units that have lessons. Add a new unit's pack here. */
+export const packs = [u1, u2] as unknown as Pack[];
+
+export interface UnitInfo { num: number; title: string; page: number; sections: [string, string, number][]; pack?: Pack }
+export const course = courseJson as unknown as { id: string; title: string; book: string; units: UnitInfo[] };
+for (const u of course.units) u.pack = packs.find((p) => p.unit.num === u.num);
+
+/** Everything from all units, merged (ids are unique across units). */
+export const pack = {
+  bookmap: packs.flatMap((p) => p.bookmap),
+  concepts: packs.flatMap((p) => p.concepts),
+  sections: packs.flatMap((p) => p.sections),
+  lessons: packs.flatMap((p) => p.lessons),
+  exercises: packs.flatMap((p) => p.exercises),
+  glossary: Object.assign({}, ...packs.map((p) => p.glossary)) as Pack["glossary"],
+};
+
+export const unitOfSection = (sid: string) => packs.find((p) => p.sections.some((s) => s.id === sid))!;
+export const unitOfLesson = (lid: string) => packs.find((p) => p.lessons.some((l) => l.id === lid))!;
 
 export const bookById = new Map(pack.bookmap.map((b) => [b.id, b]));
 export const conceptById = new Map(pack.concepts.map((c) => [c.id, c]));
@@ -53,7 +73,14 @@ export const unslug = (s: string, ids: Iterable<string>) => {
 
 export interface GoResult { item: BookItem; route: string }
 
-export function goTo(q: string): GoResult[] {
+export function goTo(q: string, unit?: number): GoResult[] {
+  const all = search(q);
+  // A bare "Exercise 1.5" names its unit; "page 15" or "Example 2" is looked up in the open unit first.
+  return unit ? [...all.filter((r) => unitNum(r.item) === unit), ...all.filter((r) => unitNum(r.item) !== unit)] : all;
+}
+const unitNum = (b: BookItem) => packs.find((p) => p.bookmap.includes(b))?.unit.num;
+
+function search(q: string): GoResult[] {
   const s = q.toLowerCase().replace(/\s+/g, " ").trim();
   if (!s) return [];
   const out: BookItem[] = [];

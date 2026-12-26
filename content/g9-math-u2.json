@@ -1,0 +1,4174 @@
+{
+ "schema_version": 2,
+ "pack": {
+  "id": "g9-math",
+  "subject": "Mathematics",
+  "grade": 9,
+  "lang": "en",
+  "book": "Mathematics Student Textbook, Grade 9 (MoE, 2023)"
+ },
+ "unit": {
+  "id": "u2",
+  "num": 2,
+  "title": "The Number System",
+  "pages": [
+   27,
+   104
+  ],
+  "intro": "From counting numbers to every point on the number line: integers, fractions, repeating decimals, square roots and irrational numbers, then the tools for working with them, like exponents, rounding and scientific notation.",
+  "outcomes": [
+   "Use Euclid's division lemma, primes, divisibility tests and prime factorization",
+   "Find the GCF and LCM and use them in word problems",
+   "Change fractions to decimals and repeating decimals back to fractions",
+   "Tell rational from irrational numbers and simplify, multiply and combine roots",
+   "Use intervals, absolute value and the laws of exponents",
+   "Round numbers, find upper and lower bounds, use scientific notation and rationalize denominators"
+  ]
+ },
+ "bookmap": [
+  {
+   "id": "s2.1",
+   "kind": "section",
+   "num": "2.1",
+   "section": null,
+   "topic": null,
+   "page": 28,
+   "label": "Section 2.1",
+   "title": "Revision on Natural Numbers and Integers"
+  },
+  {
+   "id": "act2.1",
+   "kind": "activity",
+   "num": "2.1",
+   "section": "2.1",
+   "topic": null,
+   "page": 28,
+   "label": "Activity 2.1"
+  },
+  {
+   "id": "s2.1-p29-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.1",
+   "topic": "Natural numbers and integers",
+   "page": 29,
+   "label": "Example, page 29"
+  },
+  {
+   "id": "exe2.1",
+   "kind": "exercise",
+   "num": "2.1",
+   "section": "2.1",
+   "topic": null,
+   "page": 29,
+   "label": "Exercise 2.1"
+  },
+  {
+   "id": "act2.2",
+   "kind": "activity",
+   "num": "2.2",
+   "section": "2.1",
+   "topic": "Euclid's division lemma",
+   "page": 30,
+   "label": "Activity 2.2"
+  },
+  {
+   "id": "thm2.1",
+   "kind": "theorem",
+   "num": "2.1",
+   "section": "2.1",
+   "topic": "Euclid's division lemma",
+   "page": 30,
+   "label": "Theorem 2.1"
+  },
+  {
+   "id": "s2.1-p31-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.1",
+   "topic": "Euclid's division lemma",
+   "page": 31,
+   "label": "Example, page 31"
+  },
+  {
+   "id": "exe2.2",
+   "kind": "exercise",
+   "num": "2.2",
+   "section": "2.1",
+   "topic": null,
+   "page": 31,
+   "label": "Exercise 2.2"
+  },
+  {
+   "id": "act2.3",
+   "kind": "activity",
+   "num": "2.3",
+   "section": "2.1",
+   "topic": "Prime and composite numbers",
+   "page": 32,
+   "label": "Activity 2.3"
+  },
+  {
+   "id": "def2.1",
+   "kind": "definition",
+   "num": "2.1",
+   "section": "2.1",
+   "topic": "Prime and composite numbers",
+   "page": 33,
+   "label": "Definition 2.1"
+  },
+  {
+   "id": "s2.1-p34-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.1",
+   "topic": "Prime and composite numbers",
+   "page": 34,
+   "label": "Example 1, page 34"
+  },
+  {
+   "id": "s2.1-p34-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.1",
+   "topic": "Prime and composite numbers",
+   "page": 34,
+   "label": "Example 2, page 34"
+  },
+  {
+   "id": "exe2.3",
+   "kind": "exercise",
+   "num": "2.3",
+   "section": "2.1",
+   "topic": null,
+   "page": 34,
+   "label": "Exercise 2.3"
+  },
+  {
+   "id": "act2.4",
+   "kind": "activity",
+   "num": "2.4",
+   "section": "2.1",
+   "topic": "Divisibility tests",
+   "page": 35,
+   "label": "Activity 2.4"
+  },
+  {
+   "id": "s2.1-p36-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.1",
+   "topic": "Divisibility tests",
+   "page": 36,
+   "label": "Example, page 36"
+  },
+  {
+   "id": "exe2.4",
+   "kind": "exercise",
+   "num": "2.4",
+   "section": "2.1",
+   "topic": null,
+   "page": 36,
+   "label": "Exercise 2.4"
+  },
+  {
+   "id": "def2.2",
+   "kind": "definition",
+   "num": "2.2",
+   "section": "2.1",
+   "topic": "Prime factorization",
+   "page": 37,
+   "label": "Definition 2.2"
+  },
+  {
+   "id": "s2.1-p37-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.1",
+   "topic": "Prime factorization",
+   "page": 37,
+   "label": "Example 1, page 37"
+  },
+  {
+   "id": "thm2.2",
+   "kind": "theorem",
+   "num": "2.2",
+   "section": "2.1",
+   "topic": "Fundamental theorem of arithmetic",
+   "page": 38,
+   "label": "Theorem 2.2"
+  },
+  {
+   "id": "s2.1-p38-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.1",
+   "topic": "Prime factorization",
+   "page": 38,
+   "label": "Example 2, page 38"
+  },
+  {
+   "id": "exe2.5",
+   "kind": "exercise",
+   "num": "2.5",
+   "section": "2.1",
+   "topic": null,
+   "page": 38,
+   "label": "Exercise 2.5"
+  },
+  {
+   "id": "act2.5",
+   "kind": "activity",
+   "num": "2.5",
+   "section": "2.1",
+   "topic": "GCF",
+   "page": 39,
+   "label": "Activity 2.5"
+  },
+  {
+   "id": "def2.3",
+   "kind": "definition",
+   "num": "2.3",
+   "section": "2.1",
+   "topic": "GCF",
+   "page": 39,
+   "label": "Definition 2.3"
+  },
+  {
+   "id": "s2.1-p39-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.1",
+   "topic": "GCF",
+   "page": 39,
+   "label": "Example 1, page 39"
+  },
+  {
+   "id": "act2.6",
+   "kind": "activity",
+   "num": "2.6",
+   "section": "2.1",
+   "topic": "GCF",
+   "page": 40,
+   "label": "Activity 2.6"
+  },
+  {
+   "id": "s2.1-p41-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.1",
+   "topic": "GCF",
+   "page": 41,
+   "label": "Example 2, page 41"
+  },
+  {
+   "id": "exe2.6",
+   "kind": "exercise",
+   "num": "2.6",
+   "section": "2.1",
+   "topic": null,
+   "page": 41,
+   "label": "Exercise 2.6"
+  },
+  {
+   "id": "act2.7",
+   "kind": "activity",
+   "num": "2.7",
+   "section": "2.1",
+   "topic": "LCM",
+   "page": 42,
+   "label": "Activity 2.7"
+  },
+  {
+   "id": "def2.4",
+   "kind": "definition",
+   "num": "2.4",
+   "section": "2.1",
+   "topic": "LCM",
+   "page": 42,
+   "label": "Definition 2.4"
+  },
+  {
+   "id": "s2.1-p42-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.1",
+   "topic": "LCM",
+   "page": 42,
+   "label": "Example 1, page 42"
+  },
+  {
+   "id": "s2.1-p42-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.1",
+   "topic": "LCM",
+   "page": 42,
+   "label": "Example 2, page 42"
+  },
+  {
+   "id": "s2.1-p43-ex3",
+   "kind": "example",
+   "num": "3",
+   "section": "2.1",
+   "topic": "LCM",
+   "page": 43,
+   "label": "Example 3, page 43"
+  },
+  {
+   "id": "s2.1-p43-ex4",
+   "kind": "example",
+   "num": "4",
+   "section": "2.1",
+   "topic": "LCM",
+   "page": 43,
+   "label": "Example 4, page 43"
+  },
+  {
+   "id": "act2.8",
+   "kind": "activity",
+   "num": "2.8",
+   "section": "2.1",
+   "topic": "GCF × LCM",
+   "page": 43,
+   "label": "Activity 2.8"
+  },
+  {
+   "id": "s2.1-p43-ex5",
+   "kind": "example",
+   "num": "5",
+   "section": "2.1",
+   "topic": "GCF × LCM",
+   "page": 43,
+   "label": "Example 5, page 43"
+  },
+  {
+   "id": "exe2.7",
+   "kind": "exercise",
+   "num": "2.7",
+   "section": "2.1",
+   "topic": null,
+   "page": 44,
+   "label": "Exercise 2.7"
+  },
+  {
+   "id": "s2.2",
+   "kind": "section",
+   "num": "2.2",
+   "section": null,
+   "topic": null,
+   "page": 45,
+   "label": "Section 2.2",
+   "title": "Rational Numbers"
+  },
+  {
+   "id": "act2.9",
+   "kind": "activity",
+   "num": "2.9",
+   "section": "2.2",
+   "topic": null,
+   "page": 45,
+   "label": "Activity 2.9"
+  },
+  {
+   "id": "def2.5",
+   "kind": "definition",
+   "num": "2.5",
+   "section": "2.2",
+   "topic": "Rational numbers",
+   "page": 45,
+   "label": "Definition 2.5"
+  },
+  {
+   "id": "s2.2-p45-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.2",
+   "topic": "Kinds of fractions",
+   "page": 45,
+   "label": "Example 1, page 45"
+  },
+  {
+   "id": "s2.2-p46-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.2",
+   "topic": "Mixed numbers",
+   "page": 46,
+   "label": "Example 2, page 46"
+  },
+  {
+   "id": "exe2.8",
+   "kind": "exercise",
+   "num": "2.8",
+   "section": "2.2",
+   "topic": null,
+   "page": 46,
+   "label": "Exercise 2.8"
+  },
+  {
+   "id": "act2.10",
+   "kind": "activity",
+   "num": "2.10",
+   "section": "2.2",
+   "topic": "Decimal representation",
+   "page": 47,
+   "label": "Activity 2.10"
+  },
+  {
+   "id": "s2.2-p48-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.2",
+   "topic": "Repeating decimals",
+   "page": 48,
+   "label": "Example 1, page 48"
+  },
+  {
+   "id": "s2.2-p48-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.2",
+   "topic": "Decimals to fractions",
+   "page": 48,
+   "label": "Example 2, page 48"
+  },
+  {
+   "id": "exe2.9",
+   "kind": "exercise",
+   "num": "2.9",
+   "section": "2.2",
+   "topic": null,
+   "page": 48,
+   "label": "Exercise 2.9"
+  },
+  {
+   "id": "s2.2-p49-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.2",
+   "topic": "Rational numbers on the number line",
+   "page": 49,
+   "label": "Example 1, page 49"
+  },
+  {
+   "id": "s2.2-p49-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.2",
+   "topic": "Repeating decimals to fractions",
+   "page": 49,
+   "label": "Example 2, page 49"
+  },
+  {
+   "id": "s2.2-p50-ex3",
+   "kind": "example",
+   "num": "3",
+   "section": "2.2",
+   "topic": "Repeating decimals to fractions",
+   "page": 50,
+   "label": "Example 3, page 50"
+  },
+  {
+   "id": "exe2.10",
+   "kind": "exercise",
+   "num": "2.10",
+   "section": "2.2",
+   "topic": null,
+   "page": 51,
+   "label": "Exercise 2.10"
+  },
+  {
+   "id": "s2.3",
+   "kind": "section",
+   "num": "2.3",
+   "section": null,
+   "topic": null,
+   "page": 51,
+   "label": "Section 2.3",
+   "title": "Irrational Numbers"
+  },
+  {
+   "id": "s2.3-p52-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.3",
+   "topic": "Square roots",
+   "page": 52,
+   "label": "Example 1, page 52"
+  },
+  {
+   "id": "s2.3-p53-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.3",
+   "topic": "Comparing square roots",
+   "page": 53,
+   "label": "Example 2, page 53"
+  },
+  {
+   "id": "exe2.11",
+   "kind": "exercise",
+   "num": "2.11",
+   "section": "2.3",
+   "topic": null,
+   "page": 53,
+   "label": "Exercise 2.11"
+  },
+  {
+   "id": "def2.6",
+   "kind": "definition",
+   "num": "2.6",
+   "section": "2.3",
+   "topic": "Irrational numbers",
+   "page": 54,
+   "label": "Definition 2.6"
+  },
+  {
+   "id": "s2.3-p54-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.3",
+   "topic": "Rational or irrational",
+   "page": 54,
+   "label": "Example, page 54"
+  },
+  {
+   "id": "exe2.12",
+   "kind": "exercise",
+   "num": "2.12",
+   "section": "2.3",
+   "topic": null,
+   "page": 55,
+   "label": "Exercise 2.12"
+  },
+  {
+   "id": "s2.3-p55-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.3",
+   "topic": "√2 on the number line",
+   "page": 55,
+   "label": "Example, page 55"
+  },
+  {
+   "id": "exe2.13",
+   "kind": "exercise",
+   "num": "2.13",
+   "section": "2.3",
+   "topic": null,
+   "page": 56,
+   "label": "Exercise 2.13"
+  },
+  {
+   "id": "act2.11",
+   "kind": "activity",
+   "num": "2.11",
+   "section": "2.3",
+   "topic": "Operations on irrational numbers",
+   "page": 57,
+   "label": "Activity 2.11"
+  },
+  {
+   "id": "s2.3-p57-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.3",
+   "topic": "Multiplying roots",
+   "page": 57,
+   "label": "Example, page 57"
+  },
+  {
+   "id": "exe2.14",
+   "kind": "exercise",
+   "num": "2.14",
+   "section": "2.3",
+   "topic": null,
+   "page": 58,
+   "label": "Exercise 2.14"
+  },
+  {
+   "id": "s2.3-p58-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.3",
+   "topic": "Dividing roots",
+   "page": 58,
+   "label": "Example 1, page 58"
+  },
+  {
+   "id": "act2.12",
+   "kind": "activity",
+   "num": "2.12",
+   "section": "2.3",
+   "topic": "Dividing roots",
+   "page": 58,
+   "label": "Activity 2.12"
+  },
+  {
+   "id": "s2.3-p58-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.3",
+   "topic": "a√b as one root",
+   "page": 58,
+   "label": "Example 2, page 58"
+  },
+  {
+   "id": "exe2.15",
+   "kind": "exercise",
+   "num": "2.15",
+   "section": "2.3",
+   "topic": null,
+   "page": 59,
+   "label": "Exercise 2.15"
+  },
+  {
+   "id": "act2.13",
+   "kind": "activity",
+   "num": "2.13",
+   "section": "2.3",
+   "topic": "Adding irrational numbers",
+   "page": 59,
+   "label": "Activity 2.13"
+  },
+  {
+   "id": "s2.3-p60-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.3",
+   "topic": "Adding and subtracting roots",
+   "page": 60,
+   "label": "Example, page 60"
+  },
+  {
+   "id": "exe2.16",
+   "kind": "exercise",
+   "num": "2.16",
+   "section": "2.3",
+   "topic": null,
+   "page": 60,
+   "label": "Exercise 2.16"
+  },
+  {
+   "id": "s2.4",
+   "kind": "section",
+   "num": "2.4",
+   "section": null,
+   "topic": null,
+   "page": 61,
+   "label": "Section 2.4",
+   "title": "Real Numbers"
+  },
+  {
+   "id": "act2.14",
+   "kind": "activity",
+   "num": "2.14",
+   "section": "2.4",
+   "topic": null,
+   "page": 61,
+   "label": "Activity 2.14"
+  },
+  {
+   "id": "def2.7",
+   "kind": "definition",
+   "num": "2.7",
+   "section": "2.4",
+   "topic": "Real numbers",
+   "page": 62,
+   "label": "Definition 2.7"
+  },
+  {
+   "id": "s2.4-p63-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Comparing real numbers",
+   "page": 63,
+   "label": "Example, page 63"
+  },
+  {
+   "id": "exe2.17",
+   "kind": "exercise",
+   "num": "2.17",
+   "section": "2.4",
+   "topic": null,
+   "page": 63,
+   "label": "Exercise 2.17"
+  },
+  {
+   "id": "s2.4-p64-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Numbers between numbers",
+   "page": 64,
+   "label": "Example, page 64"
+  },
+  {
+   "id": "exe2.18",
+   "kind": "exercise",
+   "num": "2.18",
+   "section": "2.4",
+   "topic": null,
+   "page": 64,
+   "label": "Exercise 2.18"
+  },
+  {
+   "id": "act2.15",
+   "kind": "activity",
+   "num": "2.15",
+   "section": "2.4",
+   "topic": "Intervals",
+   "page": 64,
+   "label": "Activity 2.15"
+  },
+  {
+   "id": "s2.4-p66-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Intervals",
+   "page": 66,
+   "label": "Example, page 66"
+  },
+  {
+   "id": "exe2.19",
+   "kind": "exercise",
+   "num": "2.19",
+   "section": "2.4",
+   "topic": null,
+   "page": 67,
+   "label": "Exercise 2.19"
+  },
+  {
+   "id": "def2.8",
+   "kind": "definition",
+   "num": "2.8",
+   "section": "2.4",
+   "topic": "Absolute value",
+   "page": 68,
+   "label": "Definition 2.8"
+  },
+  {
+   "id": "act2.16",
+   "kind": "activity",
+   "num": "2.16",
+   "section": "2.4",
+   "topic": "Absolute value",
+   "page": 68,
+   "label": "Activity 2.16"
+  },
+  {
+   "id": "s2.4-p68-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Absolute value",
+   "page": 68,
+   "label": "Example, page 68"
+  },
+  {
+   "id": "exe2.20",
+   "kind": "exercise",
+   "num": "2.20",
+   "section": "2.4",
+   "topic": null,
+   "page": 69,
+   "label": "Exercise 2.20"
+  },
+  {
+   "id": "act2.17",
+   "kind": "activity",
+   "num": "2.17",
+   "section": "2.4",
+   "topic": "Exponents",
+   "page": 69,
+   "label": "Activity 2.17"
+  },
+  {
+   "id": "def2.9",
+   "kind": "definition",
+   "num": "2.9",
+   "section": "2.4",
+   "topic": "Exponents",
+   "page": 70,
+   "label": "Definition 2.9"
+  },
+  {
+   "id": "def2.10",
+   "kind": "definition",
+   "num": "2.10",
+   "section": "2.4",
+   "topic": "Roots",
+   "page": 71,
+   "label": "Definition 2.10"
+  },
+  {
+   "id": "def2.11",
+   "kind": "definition",
+   "num": "2.11",
+   "section": "2.4",
+   "topic": "Roots",
+   "page": 71,
+   "label": "Definition 2.11"
+  },
+  {
+   "id": "def2.12",
+   "kind": "definition",
+   "num": "2.12",
+   "section": "2.4",
+   "topic": "Fractional exponents",
+   "page": 71,
+   "label": "Definition 2.12"
+  },
+  {
+   "id": "s2.4-p71-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Roots and exponents",
+   "page": 71,
+   "label": "Example, page 71"
+  },
+  {
+   "id": "exe2.21",
+   "kind": "exercise",
+   "num": "2.21",
+   "section": "2.4",
+   "topic": null,
+   "page": 72,
+   "label": "Exercise 2.21"
+  },
+  {
+   "id": "act2.18",
+   "kind": "activity",
+   "num": "2.18",
+   "section": "2.4",
+   "topic": "Laws of exponents",
+   "page": 73,
+   "label": "Activity 2.18"
+  },
+  {
+   "id": "s2.4-p74-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Laws of exponents",
+   "page": 74,
+   "label": "Example, page 74"
+  },
+  {
+   "id": "exe2.22",
+   "kind": "exercise",
+   "num": "2.22",
+   "section": "2.4",
+   "topic": null,
+   "page": 75,
+   "label": "Exercise 2.22"
+  },
+  {
+   "id": "def2.13",
+   "kind": "definition",
+   "num": "2.13",
+   "section": "2.4",
+   "topic": "Like radicals",
+   "page": 75,
+   "label": "Definition 2.13"
+  },
+  {
+   "id": "act2.19",
+   "kind": "activity",
+   "num": "2.19",
+   "section": "2.4",
+   "topic": "Like radicals",
+   "page": 75,
+   "label": "Activity 2.19"
+  },
+  {
+   "id": "s2.4-p76-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Like radicals",
+   "page": 76,
+   "label": "Example, page 76"
+  },
+  {
+   "id": "exe2.23",
+   "kind": "exercise",
+   "num": "2.23",
+   "section": "2.4",
+   "topic": null,
+   "page": 76,
+   "label": "Exercise 2.23"
+  },
+  {
+   "id": "act2.20",
+   "kind": "activity",
+   "num": "2.20",
+   "section": "2.4",
+   "topic": "Operations on real numbers",
+   "page": 76,
+   "label": "Activity 2.20"
+  },
+  {
+   "id": "s2.4-p77-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Operations on real numbers",
+   "page": 77,
+   "label": "Example, page 77"
+  },
+  {
+   "id": "exe2.24",
+   "kind": "exercise",
+   "num": "2.24",
+   "section": "2.4",
+   "topic": null,
+   "page": 79,
+   "label": "Exercise 2.24"
+  },
+  {
+   "id": "s2.4-p80-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Inverses",
+   "page": 80,
+   "label": "Example, page 80"
+  },
+  {
+   "id": "act2.22",
+   "kind": "activity",
+   "num": "2.22",
+   "section": "2.4",
+   "topic": "Rounding",
+   "page": 82,
+   "label": "Activity 2.22"
+  },
+  {
+   "id": "s2.4-p83-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.4",
+   "topic": "Decimal places",
+   "page": 83,
+   "label": "Example 1, page 83"
+  },
+  {
+   "id": "s2.4-p83-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.4",
+   "topic": "Decimal places",
+   "page": 83,
+   "label": "Example 2, page 83"
+  },
+  {
+   "id": "s2.4-p84-ex3",
+   "kind": "example",
+   "num": "3",
+   "section": "2.4",
+   "topic": "Significant figures",
+   "page": 84,
+   "label": "Example 3, page 84"
+  },
+  {
+   "id": "exe2.25",
+   "kind": "exercise",
+   "num": "2.25",
+   "section": "2.4",
+   "topic": null,
+   "page": 85,
+   "label": "Exercise 2.25"
+  },
+  {
+   "id": "exe2.26",
+   "kind": "exercise",
+   "num": "2.26",
+   "section": "2.4",
+   "topic": null,
+   "page": 85,
+   "label": "Exercise 2.26"
+  },
+  {
+   "id": "act2.23",
+   "kind": "activity",
+   "num": "2.23",
+   "section": "2.4",
+   "topic": "Accuracy",
+   "page": 85,
+   "label": "Activity 2.23"
+  },
+  {
+   "id": "def2.14",
+   "kind": "definition",
+   "num": "2.14",
+   "section": "2.4",
+   "topic": "Lower and upper bounds",
+   "page": 86,
+   "label": "Definition 2.14"
+  },
+  {
+   "id": "s2.4-p86-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.4",
+   "topic": "Bounds",
+   "page": 86,
+   "label": "Example 1, page 86"
+  },
+  {
+   "id": "s2.4-p87-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.4",
+   "topic": "Bounds",
+   "page": 87,
+   "label": "Example 2, page 87"
+  },
+  {
+   "id": "exe2.27",
+   "kind": "exercise",
+   "num": "2.27",
+   "section": "2.4",
+   "topic": null,
+   "page": 87,
+   "label": "Exercise 2.27"
+  },
+  {
+   "id": "s2.4-p88-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Accuracy after operations",
+   "page": 88,
+   "label": "Example, page 88"
+  },
+  {
+   "id": "act2.24",
+   "kind": "activity",
+   "num": "2.24",
+   "section": "2.4",
+   "topic": "Accuracy after operations",
+   "page": 88,
+   "label": "Activity 2.24"
+  },
+  {
+   "id": "exe2.28",
+   "kind": "exercise",
+   "num": "2.28",
+   "section": "2.4",
+   "topic": null,
+   "page": 89,
+   "label": "Exercise 2.28"
+  },
+  {
+   "id": "act2.25",
+   "kind": "activity",
+   "num": "2.25",
+   "section": "2.4",
+   "topic": "Scientific notation",
+   "page": 90,
+   "label": "Activity 2.25"
+  },
+  {
+   "id": "def2.15",
+   "kind": "definition",
+   "num": "2.15",
+   "section": "2.4",
+   "topic": "Scientific notation",
+   "page": 91,
+   "label": "Definition 2.15"
+  },
+  {
+   "id": "s2.4-p91-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.4",
+   "topic": "Scientific notation",
+   "page": 91,
+   "label": "Example 1, page 91"
+  },
+  {
+   "id": "s2.4-p92-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.4",
+   "topic": "Scientific notation",
+   "page": 92,
+   "label": "Example 2, page 92"
+  },
+  {
+   "id": "exe2.29",
+   "kind": "exercise",
+   "num": "2.29",
+   "section": "2.4",
+   "topic": null,
+   "page": 92,
+   "label": "Exercise 2.29"
+  },
+  {
+   "id": "s2.4-p93-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Rationalizing the denominator",
+   "page": 93,
+   "label": "Example, page 93"
+  },
+  {
+   "id": "exe2.30",
+   "kind": "exercise",
+   "num": "2.30",
+   "section": "2.4",
+   "topic": null,
+   "page": 94,
+   "label": "Exercise 2.30"
+  },
+  {
+   "id": "act2.26",
+   "kind": "activity",
+   "num": "2.26",
+   "section": "2.4",
+   "topic": "Rationalizing the denominator",
+   "page": 94,
+   "label": "Activity 2.26"
+  },
+  {
+   "id": "s2.4-p95-ex",
+   "kind": "example",
+   "num": "",
+   "section": "2.4",
+   "topic": "Rationalizing with two terms",
+   "page": 95,
+   "label": "Example, page 95"
+  },
+  {
+   "id": "exe2.31",
+   "kind": "exercise",
+   "num": "2.31",
+   "section": "2.4",
+   "topic": null,
+   "page": 95,
+   "label": "Exercise 2.31"
+  },
+  {
+   "id": "s2.5",
+   "kind": "section",
+   "num": "2.5",
+   "section": null,
+   "topic": null,
+   "page": 95,
+   "label": "Section 2.5",
+   "title": "Application"
+  },
+  {
+   "id": "s2.5-p95-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "2.5",
+   "topic": "Using division",
+   "page": 95,
+   "label": "Example 1, page 95"
+  },
+  {
+   "id": "s2.5-p96-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "2.5",
+   "topic": "Using the GCF",
+   "page": 96,
+   "label": "Example 2, page 96"
+  },
+  {
+   "id": "exe2.32",
+   "kind": "exercise",
+   "num": "2.32",
+   "section": "2.5",
+   "topic": null,
+   "page": 97,
+   "label": "Exercise 2.32"
+  },
+  {
+   "id": "u2-summary",
+   "kind": "summary",
+   "page": 98,
+   "label": "Unit Summary"
+  },
+  {
+   "id": "u2-review",
+   "kind": "review",
+   "page": 99,
+   "label": "Review Exercise"
+  }
+ ],
+ "glossary": {
+  "unique": {
+   "simple_en": "only one; there is no other",
+   "example": "The remainder is unique: there is only one right remainder.",
+   "forms": [
+    "unique",
+    "uniquely"
+   ],
+   "am": "ብቸኛ፣ አንድ ብቻ",
+   "am_status": "draft"
+  },
+  "non-negative": {
+   "simple_en": "zero or more; not below zero",
+   "example": "Non-negative numbers: 0, 1, 2.5, ... but not −1.",
+   "forms": [
+    "non-negative",
+    "nonnegative"
+   ],
+   "am": "አሉታዊ ያልሆነ (ዜሮ ወይም ከዚያ በላይ)",
+   "am_status": "draft"
+  },
+  "exceed": {
+   "simple_en": "be more than",
+   "example": "The remainder cannot exceed the divisor: it must be smaller.",
+   "forms": [
+    "exceed",
+    "exceeds",
+    "exceeding"
+   ],
+   "am": "መብለጥ",
+   "am_status": "draft"
+  },
+  "approximate": {
+   "simple_en": "close to the real value, but not exact",
+   "example": "π is approximately 3.14.",
+   "forms": [
+    "approximate",
+    "approximately",
+    "approximation"
+   ],
+   "am": "ግምታዊ፣ በግምት",
+   "am_status": "draft"
+  },
+  "nearest": {
+   "simple_en": "closest",
+   "example": "Round 47 to the nearest ten: the closest ten is 50.",
+   "forms": [
+    "nearest"
+   ],
+   "am": "በጣም ቅርብ የሆነው",
+   "am_status": "draft"
+  },
+  "estimate": {
+   "simple_en": "a careful guess, close to the real value",
+   "example": "Estimate 49 × 21 as 50 × 20 = 1000.",
+   "forms": [
+    "estimate",
+    "estimates",
+    "estimated"
+   ],
+   "am": "ግምት",
+   "am_status": "draft"
+  },
+  "accuracy": {
+   "simple_en": "how close a value is to the real, exact value",
+   "example": "Weighing on a better scale gives more accuracy.",
+   "forms": [
+    "accuracy",
+    "accurate"
+   ],
+   "am": "ትክክለኛነት",
+   "am_status": "draft"
+  },
+  "express": {
+   "simple_en": "write in a certain form",
+   "example": "Express 0.5 as a fraction: write it as 1/2.",
+   "forms": [
+    "express",
+    "expressed"
+   ],
+   "am": "መግለጽ (በሌላ መልክ መጻፍ)",
+   "am_status": "draft"
+  },
+  "evaluate": {
+   "simple_en": "work out the value",
+   "example": "Evaluate 3²: work it out, 9.",
+   "forms": [
+    "evaluate",
+    "evaluated"
+   ],
+   "am": "ዋጋውን ማስላት",
+   "am_status": "draft"
+  },
+  "simplify": {
+   "simple_en": "write in a shorter, simpler form with the same value",
+   "example": "Simplify 6/8 to 3/4.",
+   "forms": [
+    "simplify",
+    "simplified",
+    "simplest"
+   ],
+   "am": "ማቃለል",
+   "am_status": "draft"
+  },
+  "identify": {
+   "simple_en": "find and name",
+   "example": "Identify the prime numbers: pick them out and say which they are.",
+   "forms": [
+    "identify",
+    "identified"
+   ],
+   "am": "መለየት",
+   "am_status": "draft"
+  },
+  "remainder": {
+   "simple_en": "what is left over after dividing",
+   "example": "17 ÷ 5 = 3, remainder 2: two are left over.",
+   "forms": [
+    "remainder",
+    "remainders"
+   ],
+   "am": "ቀሪ",
+   "am_status": "draft"
+  },
+  "consecutive": {
+   "simple_en": "following one after another, with no gap",
+   "example": "4, 5, 6 are consecutive numbers.",
+   "forms": [
+    "consecutive"
+   ],
+   "am": "ተከታታይ",
+   "am_status": "draft"
+  },
+  "suppose": {
+   "simple_en": "imagine that this is true, to see what follows",
+   "example": "Suppose x = 3. Then 2x = 6.",
+   "forms": [
+    "suppose"
+   ],
+   "am": "እንበል",
+   "am_status": "draft"
+  }
+ },
+ "concepts": [
+  {
+   "id": "c2_integers",
+   "term": "Natural numbers and integers",
+   "definition": "**ℕ** = {1, 2, 3, ...} and **ℤ** = {..., −2, −1, 0, 1, 2, ...}. Every natural number is an integer: ℕ ⊂ ℤ.",
+   "page": 28,
+   "book_refs": [
+    "s2.1",
+    "act2.1",
+    "s2.1-p29-ex",
+    "exe2.1"
+   ],
+   "notation": "ℕ ⊂ ℤ",
+   "am": "ℕ = {1, 2, 3, ...} (natural numbers) እና ℤ = {..., −1, 0, 1, ...} (integers)። ሁሉም natural numbers integers ናቸው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_division",
+   "term": "Euclid's division lemma",
+   "definition": "For a whole number a and a positive whole number b, there are **unique** whole numbers q and r with **a = bq + r** and **0 ≤ r < b**. q is the quotient and r the remainder. If r = 0, a is **divisible** by b.",
+   "page": 30,
+   "book_refs": [
+    "act2.2",
+    "thm2.1",
+    "s2.1-p31-ex",
+    "exe2.2"
+   ],
+   "notation": "a = bq + r",
+   "ref": "Theorem 2.1",
+   "am": "a ን በ b ስንካፍል a = bq + r ይሆናል፤ q (quotient) እና r (remainder) አንድ ብቻ ናቸው፣ 0 ≤ r < b።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_prime",
+   "term": "Prime and composite numbers",
+   "definition": "A **prime** number has exactly two different factors: 1 and itself. A **composite** number has more than two factors. 1 is neither, and 2 is the only even prime.",
+   "page": 33,
+   "book_refs": [
+    "act2.3",
+    "def2.1",
+    "s2.1-p34-ex1",
+    "s2.1-p34-ex2",
+    "exe2.3"
+   ],
+   "ref": "Definition 2.1",
+   "am": "Prime number ሁለት factors ብቻ አሉት፤ 1 እና ራሱ። Composite ከሁለት በላይ factors አሉት። 1 ሁለቱም አይደለም።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_divisibility",
+   "term": "Divisibility tests",
+   "definition": "Quick checks without dividing: by **2** if the last digit is even; **3** if the digit sum is divisible by 3; **4** if the last two digits are; **5** if it ends in 0 or 5; **6** if by 2 and 3; **8** if the last three digits are; **9** if the digit sum is; **10** if it ends in 0.",
+   "page": 35,
+   "book_refs": [
+    "act2.4",
+    "s2.1-p36-ex",
+    "exe2.4"
+   ],
+   "am": "ሳንካፍል የምንፈትሽባቸው ደንቦች፦ ለ 3 እና 9 የ digits ድምር፣ ለ 2፣ 5፣ 10 የመጨረሻው digit።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_factorization",
+   "term": "Prime factorization",
+   "definition": "Writing a composite number as a product of primes, like 72 = 2³ × 3². The **Fundamental Theorem of Arithmetic** says there is only one way to do it (apart from the order).",
+   "page": 37,
+   "book_refs": [
+    "def2.2",
+    "s2.1-p37-ex1",
+    "thm2.2",
+    "s2.1-p38-ex2",
+    "exe2.5"
+   ],
+   "ref": "Definition 2.2",
+   "am": "Composite ቁጥርን በ primes ብዜት መጻፍ፤ ለምሳሌ 72 = 2³ × 3²። ይህ የሚጻፈው በአንድ መንገድ ብቻ ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_gcf",
+   "term": "Greatest common factor (GCF)",
+   "definition": "A **common factor** divides all the given numbers. The **GCF** (or HCF) is the biggest one. With prime factors: take the shared primes, each with its **smallest** power.",
+   "page": 39,
+   "book_refs": [
+    "act2.5",
+    "def2.3",
+    "s2.1-p39-ex1",
+    "act2.6",
+    "s2.1-p41-ex2",
+    "exe2.6"
+   ],
+   "notation": "GCF(a, b)",
+   "ref": "Definition 2.3",
+   "am": "GCF ሁሉንም ቁጥሮች የሚከፍል ትልቁ ቁጥር ነው። የጋራ primes ን በትንሹ power እንወስዳለን።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_lcm",
+   "term": "Least common multiple (LCM)",
+   "definition": "The **LCM** is the smallest positive number that all the given numbers divide into. With prime factors: take every prime that appears, each with its **biggest** power. For two numbers, GCF × LCM = a × b.",
+   "page": 42,
+   "book_refs": [
+    "act2.7",
+    "def2.4",
+    "s2.1-p42-ex1",
+    "s2.1-p42-ex2",
+    "s2.1-p43-ex3",
+    "s2.1-p43-ex4",
+    "act2.8",
+    "s2.1-p43-ex5",
+    "exe2.7"
+   ],
+   "notation": "LCM(a, b)",
+   "ref": "Definition 2.4",
+   "am": "LCM ሁሉም ቁጥሮች የሚከፍሉት ትንሹ ቁጥር ነው። ሁሉንም primes በትልቁ power እንወስዳለን።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_rational",
+   "term": "Rational numbers",
+   "definition": "A **rational number** can be written as a/b with a and b integers and b ≠ 0. The set is **ℚ**. Every integer is rational (5 = 5/1). Simplest form: a and b share no factor.",
+   "page": 45,
+   "book_refs": [
+    "s2.2",
+    "act2.9",
+    "def2.5",
+    "s2.2-p45-ex1",
+    "s2.2-p46-ex2",
+    "exe2.8"
+   ],
+   "notation": "ℚ",
+   "ref": "Definition 2.5",
+   "am": "Rational number በ a/b መልክ የሚጻፍ ቁጥር ነው (a እና b integers፣ b ≠ 0)።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_decimals",
+   "term": "Decimals of rational numbers",
+   "definition": "Dividing a/b gives either a **terminating** decimal (it stops, like 3/8 = 0.375) or a **repeating** decimal (a block repeats forever, like 1/3 = 0.3̅). A bar marks the repeating block.",
+   "page": 47,
+   "book_refs": [
+    "act2.10",
+    "s2.2-p48-ex1",
+    "s2.2-p48-ex2",
+    "exe2.9",
+    "s2.2-p49-ex1"
+   ],
+   "am": "Rational number በ decimal ሲጻፍ ወይ ያበቃል (terminating) ወይ አንድ ክፍል ይደጋገማል (repeating)።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_repeating",
+   "term": "Repeating decimals to fractions",
+   "definition": "Call the decimal x. Multiply by 10, 100, ... so the repeating parts line up, then subtract to remove them. 0.5̅: 10x − x = 5, so x = 5/9.",
+   "page": 49,
+   "book_refs": [
+    "s2.2-p49-ex2",
+    "s2.2-p50-ex3",
+    "exe2.10"
+   ],
+   "am": "x ብለን እንሰይመው፣ በ 10 ወይም 100 አባዝተን እንቀንሳለን፤ የሚደጋገመው ክፍል ይጠፋል።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_roots",
+   "term": "Square roots",
+   "definition": "√a is the non-negative number whose square is a: √49 = 7 because 7² = 49. If 0 < a < b, then √a < √b.",
+   "page": 51,
+   "book_refs": [
+    "s2.3",
+    "s2.3-p52-ex1",
+    "s2.3-p53-ex2",
+    "exe2.11"
+   ],
+   "notation": "√a",
+   "am": "√a ማለት ራሱን ሲባዛ a የሚሰጥ አሉታዊ ያልሆነ ቁጥር ነው። √49 = 7።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_irrational",
+   "term": "Irrational numbers",
+   "definition": "An **irrational number** has a decimal that never ends and never repeats, like √2, π and 0.1010010001... If n is a natural number that is not a perfect square, √n is irrational.",
+   "page": 54,
+   "book_refs": [
+    "def2.6",
+    "s2.3-p54-ex",
+    "exe2.12",
+    "s2.3-p55-ex",
+    "exe2.13"
+   ],
+   "ref": "Definition 2.6",
+   "am": "Irrational number decimal ው የማያልቅም የማይደጋገምም ነው፤ ለምሳሌ √2 እና π።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_radical_ops",
+   "term": "Multiplying and dividing roots",
+   "definition": "For a, b > 0: **√a × √b = √(ab)** and **√a ÷ √b = √(a/b)**. Also a√b = √(a²b), so 3√2 = √18.",
+   "page": 57,
+   "book_refs": [
+    "act2.11",
+    "s2.3-p57-ex",
+    "exe2.14",
+    "s2.3-p58-ex1",
+    "act2.12",
+    "s2.3-p58-ex2",
+    "exe2.15"
+   ],
+   "am": "√a × √b = √(ab) እና √a ÷ √b = √(a/b)።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_like_radicals",
+   "term": "Like radicals",
+   "definition": "Radicals with the same index and the same number inside are **like radicals**: 2√3 and 5√3. Only like radicals can be added or subtracted: 2√3 + 5√3 = 7√3. √2 + √3 is **not** √5.",
+   "page": 75,
+   "book_refs": [
+    "act2.13",
+    "s2.3-p60-ex",
+    "exe2.16",
+    "def2.13",
+    "act2.19",
+    "s2.4-p76-ex",
+    "exe2.23"
+   ],
+   "ref": "Definition 2.13",
+   "am": "ውስጣቸው አንድ አይነት ቁጥር ያላቸው radicals ብቻ ይደመራሉ፤ 2√3 + 5√3 = 7√3።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_real",
+   "term": "Real numbers",
+   "definition": "The **real numbers ℝ** are all the rational and irrational numbers together: every point on the number line. Between any two real numbers there are infinitely many others.",
+   "page": 62,
+   "book_refs": [
+    "s2.4",
+    "act2.14",
+    "def2.7",
+    "s2.4-p63-ex",
+    "exe2.17",
+    "s2.4-p64-ex",
+    "exe2.18"
+   ],
+   "notation": "ℝ = ℚ ∪ irrationals",
+   "ref": "Definition 2.7",
+   "am": "ℝ ሁሉንም rational እና irrational ቁጥሮች ይይዛል፤ በ number line ላይ ያለ እያንዳንዱ ነጥብ።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_intervals",
+   "term": "Intervals",
+   "definition": "An interval is all the real numbers between two ends. **[ ]** includes the end, **( )** leaves it out: [2, 5) = {x | 2 ≤ x < 5}. ∞ always gets a round bracket.",
+   "page": 64,
+   "book_refs": [
+    "act2.15",
+    "s2.4-p66-ex",
+    "exe2.19"
+   ],
+   "notation": "[a, b), (a, ∞)",
+   "am": "[ ] መጨረሻውን ያካትታል፣ ( ) አያካትትም። [2, 5) = {x | 2 ≤ x < 5}።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_absolute",
+   "term": "Absolute value",
+   "definition": "**|x|** is the distance of x from 0: |x| = x if x ≥ 0, and |x| = −x if x < 0. It is never negative. The distance between a and b is |a − b|.",
+   "page": 68,
+   "book_refs": [
+    "def2.8",
+    "act2.16",
+    "s2.4-p68-ex",
+    "exe2.20"
+   ],
+   "notation": "|x|",
+   "ref": "Definition 2.8",
+   "am": "|x| የ x ከ 0 ያለው ርቀት ነው፤ ፈጽሞ አሉታዊ አይሆንም።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_exponents",
+   "term": "Exponents and roots",
+   "definition": "aⁿ means n copies of a multiplied. **a⁰ = 1**, **a⁻ⁿ = 1/aⁿ**, and **a^(1/n) = ⁿ√a**. Laws: aᵐ·aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ, (ab)ⁿ = aⁿbⁿ.",
+   "page": 69,
+   "book_refs": [
+    "act2.17",
+    "def2.9",
+    "def2.10",
+    "def2.11",
+    "def2.12",
+    "s2.4-p71-ex",
+    "exe2.21",
+    "act2.18",
+    "s2.4-p74-ex",
+    "exe2.22"
+   ],
+   "ref": "Definitions 2.9 to 2.12",
+   "am": "aⁿ ማለት a ን n ጊዜ ማባዛት ነው። a⁰ = 1፣ a⁻ⁿ = 1/aⁿ።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_properties",
+   "term": "Properties of real numbers",
+   "definition": "Addition and multiplication of reals are closed, commutative and associative, and × distributes over +. 0 and 1 are identities. Every a has an **opposite** −a (a + (−a) = 0), and every a ≠ 0 has a **reciprocal** 1/a (a × 1/a = 1).",
+   "page": 76,
+   "book_refs": [
+    "act2.20",
+    "s2.4-p77-ex",
+    "exe2.24",
+    "s2.4-p80-ex"
+   ],
+   "am": "የ a additive inverse −a ነው (ድምራቸው 0)፤ reciprocal 1/a ነው (ብዜታቸው 1)።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_rounding",
+   "term": "Rounding",
+   "definition": "To round, keep the digits you need and look at the next one: 5 or more rounds up, less than 5 rounds down. **Decimal places** count digits after the point; **significant figures** count from the first non-zero digit.",
+   "page": 81,
+   "book_refs": [
+    "act2.22",
+    "s2.4-p83-ex1",
+    "s2.4-p83-ex2",
+    "s2.4-p84-ex3",
+    "exe2.25",
+    "exe2.26",
+    "act2.23"
+   ],
+   "am": "ቁጥርን ስናጠጋጋ ቀጣዩን digit እንመለከታለን፤ 5 ወይም ከዚያ በላይ ከሆነ ወደ ላይ እናጠጋጋለን።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_bounds",
+   "term": "Upper and lower bounds",
+   "definition": "A rounded value hides the true value. If it was rounded to the nearest u, the true value is at least **value − u/2** (lower bound) and less than **value + u/2** (upper bound).",
+   "page": 86,
+   "book_refs": [
+    "def2.14",
+    "s2.4-p86-ex1",
+    "s2.4-p87-ex2",
+    "exe2.27",
+    "s2.4-p88-ex",
+    "act2.24",
+    "exe2.28"
+   ],
+   "ref": "Definition 2.14",
+   "am": "የተጠጋጋ ቁጥር እውነተኛ ዋጋ በ lower bound እና upper bound መካከል ነው፤ ልዩነቱ የ unit ግማሽ ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_scientific",
+   "term": "Scientific notation",
+   "definition": "A number in **scientific (standard) notation** is a × 10ⁿ with 1 ≤ a < 10 and n an integer: 1,856,700,000 = 1.8567 × 10⁹, and 0.000000314 = 3.14 × 10⁻⁷.",
+   "page": 90,
+   "book_refs": [
+    "act2.25",
+    "def2.15",
+    "s2.4-p91-ex1",
+    "s2.4-p92-ex2",
+    "exe2.29"
+   ],
+   "notation": "a × 10ⁿ",
+   "ref": "Definition 2.15",
+   "am": "በጣም ትልቅ ወይም ትንሽ ቁጥሮችን a × 10ⁿ ብለን እንጽፋለን (1 ≤ a < 10)።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_rationalize",
+   "term": "Rationalizing the denominator",
+   "definition": "To remove a root from the bottom of a fraction, multiply top and bottom by that root: 2/√3 = 2√3/3. For a bottom like √5 − √3, multiply by √5 + √3.",
+   "page": 93,
+   "book_refs": [
+    "s2.4-p93-ex",
+    "exe2.30",
+    "act2.26",
+    "s2.4-p95-ex",
+    "exe2.31"
+   ],
+   "am": "ከ fraction ታች ያለውን root ለማስወገድ ላይና ታች በዚያው root እናባዛለን።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c2_application",
+   "term": "Using GCF and LCM",
+   "definition": "Problems about splitting things into the **largest equal groups** use the GCF. Problems about when things **happen together again** use the LCM.",
+   "page": 95,
+   "book_refs": [
+    "s2.5",
+    "s2.5-p95-ex1",
+    "s2.5-p96-ex2",
+    "exe2.32",
+    "u2-summary",
+    "u2-review"
+   ],
+   "am": "ትልቁ እኩል ክፍፍል ሲጠየቅ GCF፣ እንደገና አብረው የሚሆኑበት ጊዜ ሲጠየቅ LCM እንጠቀማለን።",
+   "am_status": "draft"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s2.1",
+   "num": "2.1",
+   "title": "Revision on Natural Numbers and Integers",
+   "pages": [
+    28,
+    44
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "This unit builds the whole number system step by step: natural numbers, integers, rational numbers, irrational numbers, and finally all the real numbers together. Section 2.1 revises the whole numbers and the tools for working with them: division with remainder, primes, factors and multiples."
+    },
+    {
+     "type": "activity",
+     "ref": "act2.1",
+     "text": "The activity asks you to sort numbers like 6, 0 and −25 into ℕ and ℤ, and to say how the two sets are related."
+    },
+    {
+     "type": "key",
+     "text": "**ℕ** = {1, 2, 3, ...} is the set of natural numbers. **ℤ** = {..., −2, −1, 0, 1, 2, ...} is the set of integers. Every natural number is an integer, so ℕ ⊂ ℤ.",
+     "concept": "c2_integers"
+    },
+    {
+     "type": "para",
+     "text": "0 and the negative whole numbers are integers but not natural numbers."
+    },
+    {
+     "type": "example",
+     "ref": "s2.1-p29-ex",
+     "text": "The book sorts a list of numbers into natural numbers and integers. A twin:",
+     "practice": {
+      "gen": "classify_number"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.1"
+    },
+    {
+     "type": "heading",
+     "text": "Euclid's division lemma",
+     "ref": "thm2.1"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.2",
+     "text": "The activity shares 115 books among 8 students. How many does each get, and how many are left over?"
+    },
+    {
+     "type": "key",
+     "text": "For a whole number a and a positive whole number b, there is exactly one pair of whole numbers q and r with **a = bq + r** and **0 ≤ r < b**.",
+     "concept": "c2_division",
+     "ref": "thm2.1"
+    },
+    {
+     "type": "para",
+     "text": "q is the **quotient** (how many times b fits) and r is the **remainder** (what is left). The remainder is always smaller than b. When r = 0, b divides a exactly, and a is divisible by b."
+    },
+    {
+     "type": "example",
+     "ref": "s2.1-p31-ex",
+     "text": "The book finds q and r for several divisions. A twin:",
+     "practice": {
+      "gen": "division_lemma"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.2"
+    },
+    {
+     "type": "heading",
+     "text": "Prime and composite numbers",
+     "ref": "def2.1"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.3",
+     "text": "The activity practises the words factor, multiple and divisible: 3 is a factor of 12, 12 is a multiple of 3, 12 is divisible by 3."
+    },
+    {
+     "type": "key",
+     "text": "A **prime number** has exactly two different factors, 1 and itself. A **composite number** has more than two factors.",
+     "concept": "c2_prime",
+     "ref": "def2.1"
+    },
+    {
+     "type": "para",
+     "text": "1 has only one factor, so it is neither prime nor composite. 2 is the only even prime, because every other even number has 2 as a factor. To test a number, try dividing by the primes up to its square root."
+    },
+    {
+     "type": "example",
+     "ref": "s2.1-p34-ex1",
+     "text": "The book shows that 18 is composite by listing its factor pairs, then finds the prime between 50 and 55. A twin:",
+     "practice": {
+      "gen": "prime_composite"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.3"
+    },
+    {
+     "type": "heading",
+     "text": "Divisibility tests"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.4",
+     "text": "The activity asks you to decide whether big numbers are divisible by 2, 4, 5, 6 or 9 without dividing."
+    },
+    {
+     "type": "key",
+     "text": "Divisible by **2**: last digit even. **3**: digit sum divisible by 3. **4**: last two digits divisible by 4. **5**: last digit 0 or 5. **6**: divisible by 2 and 3. **8**: last three digits divisible by 8. **9**: digit sum divisible by 9. **10**: last digit 0.",
+     "concept": "c2_divisibility"
+    },
+    {
+     "type": "example",
+     "ref": "s2.1-p36-ex",
+     "text": "The book checks one number against every test. A twin:",
+     "practice": {
+      "gen": "divisibility"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.4"
+    },
+    {
+     "type": "heading",
+     "text": "Prime factorization",
+     "ref": "def2.2"
+    },
+    {
+     "type": "key",
+     "text": "**Prime factorization** writes a composite number as a product of primes: 72 = 2 × 2 × 2 × 3 × 3 = 2³ × 3².",
+     "concept": "c2_factorization",
+     "ref": "def2.2"
+    },
+    {
+     "type": "para",
+     "text": "Divide by the smallest prime that works, again and again, until you reach 1. A factor tree does the same job. The **Fundamental Theorem of Arithmetic** (Theorem 2.2) says that every composite number has only one prime factorization, whichever way you start.",
+     "ref": "thm2.2"
+    },
+    {
+     "type": "example",
+     "ref": "s2.1-p38-ex2",
+     "text": "The book factorizes a three-digit number by repeated division. A twin:",
+     "practice": {
+      "gen": "prime_factorization"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.5"
+    },
+    {
+     "type": "heading",
+     "text": "GCF and LCM",
+     "ref": "def2.3"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.5",
+     "text": "The activity lists the common factors of 12 and 16 to find the greatest one."
+    },
+    {
+     "type": "key",
+     "text": "A **common factor** divides each of the numbers. The **greatest common factor (GCF)** is the largest common factor.",
+     "concept": "c2_gcf",
+     "ref": "def2.3"
+    },
+    {
+     "type": "para",
+     "text": "Fast way: write the prime factorizations, then multiply the primes that appear in **all** of them, each with its **smallest** power. 36 = 2² × 3² and 56 = 2³ × 7 share only 2, smallest power 2², so GCF = 4."
+    },
+    {
+     "type": "example",
+     "ref": "s2.1-p39-ex1",
+     "text": "The book finds a GCF by listing factors, and also with a Venn diagram of the two factor sets. A twin:",
+     "practice": {
+      "gen": "gcf_lcm",
+      "what": "gcf"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.6"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.7",
+     "text": "The activity marks the multiples of 6 and 8 up to 60 to find the first one they share."
+    },
+    {
+     "type": "key",
+     "text": "The **least common multiple (LCM)** of a and b is the smallest positive number that is a multiple of both.",
+     "concept": "c2_lcm",
+     "ref": "def2.4"
+    },
+    {
+     "type": "para",
+     "text": "Fast way: multiply **every** prime that appears, each with its **biggest** power. 6 = 2 × 3, 10 = 2 × 5, 16 = 2⁴, so LCM = 2⁴ × 3 × 5 = 240. For two numbers, **GCF × LCM = a × b**.",
+     "ref": "act2.8"
+    },
+    {
+     "type": "example",
+     "ref": "s2.1-p43-ex4",
+     "text": "The book finds the LCM of three numbers using highest powers. A twin:",
+     "practice": {
+      "gen": "gcf_lcm",
+      "what": "lcm"
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l2.1",
+     "text": "Practise: division, primes and divisibility"
+    },
+    {
+     "type": "try",
+     "lesson": "l2.2",
+     "text": "Practise: prime factors, GCF and LCM"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.7"
+    }
+   ]
+  },
+  {
+   "id": "s2.2",
+   "num": "2.2",
+   "title": "Rational Numbers",
+   "pages": [
+    45,
+    51
+   ],
+   "blocks": [
+    {
+     "type": "activity",
+     "ref": "act2.9",
+     "text": "The activity divides integers by each other. Some answers are integers, some are not. The ones that are not still belong somewhere: the rational numbers."
+    },
+    {
+     "type": "key",
+     "text": "A **rational number** is a number that can be written as **a/b**, where a and b are integers and b ≠ 0. The set of rational numbers is **ℚ**.",
+     "concept": "c2_rational",
+     "ref": "def2.5"
+    },
+    {
+     "type": "para",
+     "text": "Every integer is rational: 5 = 5/1 and −3 = −3/1. So ℕ ⊂ ℤ ⊂ ℚ. A fraction is **proper** when the top is smaller than the bottom (2/9), **improper** when it is not (7/3), and a **mixed number** is a whole number plus a proper fraction (5¼ = 21/4)."
+    },
+    {
+     "type": "example",
+     "ref": "s2.2-p46-ex2",
+     "text": "The book turns a mixed number into an improper fraction: 3¼ = (3 × 4 + 1)/4 = 13/4."
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.8"
+    },
+    {
+     "type": "heading",
+     "text": "Decimals of rational numbers"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.10",
+     "text": "The activity divides 3 by 5 and 5 by 9 and watches what happens to the remainders."
+    },
+    {
+     "type": "key",
+     "text": "Every rational number has a decimal that either **terminates** (3/5 = 0.6) or **repeats** forever (5/9 = 0.555...). We write the repeating block with a bar: 0.5̅, 0.2̅3̅.",
+     "concept": "c2_decimals"
+    },
+    {
+     "type": "para",
+     "text": "Why must it repeat? When you divide by b, the remainder can only be 0, 1, ..., b − 1. Sooner or later a remainder comes back, and from then on the digits repeat."
+    },
+    {
+     "type": "example",
+     "ref": "s2.2-p48-ex1",
+     "text": "The book writes fractions with bar notation. A twin:",
+     "practice": {
+      "gen": "fraction_to_decimal"
+     }
+    },
+    {
+     "type": "example",
+     "ref": "s2.2-p48-ex2",
+     "text": "The book turns a terminating decimal into a fraction: count the decimal places to get the bottom, then simplify. A twin:",
+     "practice": {
+      "gen": "decimal_to_fraction"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.9"
+    },
+    {
+     "type": "heading",
+     "text": "Repeating decimals to fractions"
+    },
+    {
+     "type": "key",
+     "text": "To turn a repeating decimal into a fraction, call it x, multiply by 10, 100, ... so the repeating parts line up, and subtract.",
+     "concept": "c2_repeating"
+    },
+    {
+     "type": "para",
+     "text": "For 0.5̅: x = 0.555..., 10x = 5.555..., so 10x − x = 5 and x = 5/9. Two repeating digits need 100x. A digit before the repeat needs one extra step."
+    },
+    {
+     "type": "example",
+     "ref": "s2.2-p49-ex2",
+     "text": "The book converts 0.5̅ and 2.12̅ this way. A twin:",
+     "practice": {
+      "gen": "repeating_to_fraction"
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l2.3",
+     "text": "Practise: fractions and decimals"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.10"
+    }
+   ]
+  },
+  {
+   "id": "s2.3",
+   "num": "2.3",
+   "title": "Irrational Numbers",
+   "pages": [
+    51,
+    60
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "A square with area 2 cm² has a side of length √2 cm. Is √2 a fraction? The book squeezes it: 1.4² < 2 < 1.5², then 1.41² < 2 < 1.42², and so on. The decimals never stop and never repeat."
+    },
+    {
+     "type": "key",
+     "text": "**√a** is the non-negative number that gives a when squared: √49 = 7, √0.04 = 0.2. If 0 < a < b, then √a < √b.",
+     "concept": "c2_roots"
+    },
+    {
+     "type": "example",
+     "ref": "s2.3-p52-ex1",
+     "text": "The book evaluates square roots of whole numbers and decimals. A twin:",
+     "practice": {
+      "gen": "sqrt_eval"
+     }
+    },
+    {
+     "type": "example",
+     "ref": "s2.3-p53-ex2",
+     "text": "The book compares two square roots. A twin:",
+     "practice": {
+      "gen": "compare_roots"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.11"
+    },
+    {
+     "type": "key",
+     "text": "An **irrational number** is a number whose decimal neither terminates nor repeats. Examples: √2, √5, π, 0.1010010001...",
+     "concept": "c2_irrational",
+     "ref": "def2.6"
+    },
+    {
+     "type": "para",
+     "text": "Rule of thumb: if n is a natural number that is **not** a perfect square, √n is irrational. But √25 = 5 is rational, and 22/7 is rational (it is only close to π)."
+    },
+    {
+     "type": "example",
+     "ref": "s2.3-p54-ex",
+     "text": "The book sorts numbers like √25, π and 22/7 into rational and irrational. A twin:",
+     "practice": {
+      "gen": "classify_number"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.12"
+    },
+    {
+     "type": "example",
+     "ref": "s2.3-p55-ex",
+     "text": "The book places √2 on the number line: draw a right triangle with legs 1 and 1, and swing its long side down with a compass. The long side is √2 by Pythagoras."
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.13"
+    },
+    {
+     "type": "heading",
+     "text": "Operations on irrational numbers"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.11",
+     "text": "The activity asks whether 1 + √2 is rational, and whether multiplying two irrational numbers always gives an irrational one. (It doesn't: √2 × √2 = 2.)"
+    },
+    {
+     "type": "key",
+     "text": "For a, b > 0: **√a × √b = √(ab)** and **√a ÷ √b = √(a/b)**. Also **a√b = √(a²b)**, so 3√2 = √18.",
+     "concept": "c2_radical_ops"
+    },
+    {
+     "type": "example",
+     "ref": "s2.3-p57-ex",
+     "text": "The book multiplies roots. A twin:",
+     "practice": {
+      "gen": "multiply_radicals"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.14"
+    },
+    {
+     "type": "example",
+     "ref": "s2.3-p58-ex1",
+     "text": "The book divides roots, for example √18 ÷ √2 = √9 = 3."
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.15"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.13",
+     "text": "The activity looks for sums of irrational numbers that come out rational, like (1 + √2) + (1 − √2) = 2."
+    },
+    {
+     "type": "para",
+     "text": "You can only add or subtract roots with the **same number inside**, just like adding apples to apples: 2√3 + 4√3 = 6√3. First simplify each root: √8 + √2 = 2√2 + √2 = 3√2."
+    },
+    {
+     "type": "example",
+     "ref": "s2.3-p60-ex",
+     "text": "The book simplifies sums like √18 + √50 by writing each as a multiple of √2 first. A twin:",
+     "practice": {
+      "gen": "like_radicals"
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l2.4",
+     "text": "Practise: square roots and irrational numbers"
+    },
+    {
+     "type": "try",
+     "lesson": "l2.5",
+     "text": "Practise: simplifying and combining roots"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.16"
+    }
+   ]
+  },
+  {
+   "id": "s2.4",
+   "num": "2.4",
+   "title": "Real Numbers",
+   "pages": [
+    61,
+    95
+   ],
+   "blocks": [
+    {
+     "type": "activity",
+     "ref": "act2.14",
+     "text": "The activity asks how points on the number line match up with decimals, rational and irrational."
+    },
+    {
+     "type": "key",
+     "text": "A **real number** is a number that is rational or irrational. The set of real numbers ℝ is their union, and it fills the whole number line.",
+     "concept": "c2_real",
+     "ref": "def2.7"
+    },
+    {
+     "type": "para",
+     "text": "For any two real numbers exactly one is true: a < b, a = b or a > b. To compare, write both as decimals, or square them if they are positive. Between any two different real numbers there are infinitely many more; their average is always one of them."
+    },
+    {
+     "type": "example",
+     "ref": "s2.4-p63-ex",
+     "text": "The book compares pairs like 5/8 and 0.8, and √2/3 and 0.34. A twin:",
+     "practice": {
+      "gen": "compare_roots"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.17"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.18"
+    },
+    {
+     "type": "heading",
+     "text": "Intervals"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.15",
+     "text": "The activity lists real numbers between 2 and 6 and finds a short way to write \"all of them\"."
+    },
+    {
+     "type": "key",
+     "text": "An **interval** is every real number between two ends. A square bracket includes the end, a round bracket leaves it out: [3, 5] = {x | 3 ≤ x ≤ 5}, (3, 5) = {x | 3 < x < 5}, [0, ∞) = {x | x ≥ 0}.",
+     "concept": "c2_intervals"
+    },
+    {
+     "type": "para",
+     "text": "∞ is not a number you can reach, so it always gets a round bracket: (−∞, 2) or [0, ∞)."
+    },
+    {
+     "type": "example",
+     "ref": "s2.4-p66-ex",
+     "text": "The book writes sets as intervals and draws them on number lines. A twin:",
+     "practice": {
+      "gen": "intervals"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.19"
+    },
+    {
+     "type": "heading",
+     "text": "Absolute value",
+     "ref": "def2.8"
+    },
+    {
+     "type": "key",
+     "text": "The **absolute value** of x is |x| = x if x ≥ 0, and |x| = −x if x < 0. It is the distance of x from 0.",
+     "concept": "c2_absolute",
+     "ref": "def2.8"
+    },
+    {
+     "type": "para",
+     "text": "|−7| = 7 and |7| = 7: both are 7 steps from 0. The distance between a and b is |a − b|, which is the same as |b − a|."
+    },
+    {
+     "type": "example",
+     "ref": "s2.4-p68-ex",
+     "text": "The book finds absolute values of integers, fractions and decimals. A twin:",
+     "practice": {
+      "gen": "absolute"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.20"
+    },
+    {
+     "type": "heading",
+     "text": "Exponents and radicals"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.17",
+     "text": "The activity writes powers of 2 from 2⁴ down to 2⁻⁴. Each step divides by 2, which shows why 2⁰ = 1 and 2⁻¹ = 1/2."
+    },
+    {
+     "type": "key",
+     "text": "**aⁿ** means n copies of a multiplied together (Definition 2.9). Also **a⁰ = 1** (a ≠ 0) and **a⁻ⁿ = 1/aⁿ**. The **nth root** ⁿ√b is the number whose nth power is b, and **b^(1/n) = ⁿ√b** (Definitions 2.10 to 2.12).",
+     "concept": "c2_exponents",
+     "ref": "def2.9"
+    },
+    {
+     "type": "example",
+     "ref": "s2.4-p71-ex",
+     "text": "The book writes roots like ⁴√81 in exponent form. A twin:",
+     "practice": {
+      "gen": "exponents"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.21"
+    },
+    {
+     "type": "para",
+     "text": "The **laws of exponents** (same base): aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ, (ab)ⁿ = aⁿbⁿ, (a/b)ⁿ = aⁿ/bⁿ.",
+     "ref": "act2.18"
+    },
+    {
+     "type": "example",
+     "ref": "s2.4-p74-ex",
+     "text": "The book uses the laws to simplify expressions with fractional exponents. A twin:",
+     "practice": {
+      "gen": "exponents"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.22"
+    },
+    {
+     "type": "key",
+     "text": "Radicals with the same index and the same number inside are **like radicals**. Only like radicals can be added or subtracted.",
+     "concept": "c2_like_radicals",
+     "ref": "def2.13"
+    },
+    {
+     "type": "example",
+     "ref": "s2.4-p76-ex",
+     "text": "The book simplifies sums like 2√18 − √2 + √8. A twin:",
+     "practice": {
+      "gen": "like_radicals"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.23"
+    },
+    {
+     "type": "heading",
+     "text": "Operations on real numbers"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.20",
+     "text": "The activity decides whether results like π + 2 and (√5)² are rational or irrational."
+    },
+    {
+     "type": "key",
+     "text": "Adding and multiplying real numbers always gives a real number (closure), in any order (commutative, associative), and × spreads over + (distributive). **0** and **1** are the identities. The **opposite** of a is −a; the **reciprocal** of a ≠ 0 is 1/a.",
+     "concept": "c2_properties"
+    },
+    {
+     "type": "para",
+     "text": "Rational + irrational is always irrational. A non-zero rational times an irrational is always irrational."
+    },
+    {
+     "type": "example",
+     "ref": "s2.4-p80-ex",
+     "text": "The book finds the opposites and reciprocals of numbers like √2, 3/4 and 0.5. A twin:",
+     "practice": {
+      "gen": "inverses"
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l2.6",
+     "text": "Practise: intervals, absolute value and inverses"
+    },
+    {
+     "type": "try",
+     "lesson": "l2.7",
+     "text": "Practise: exponents and roots"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.24"
+    },
+    {
+     "type": "heading",
+     "text": "Limit of accuracy: rounding"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.22",
+     "text": "The activity rounds a town's population of 38,721 to the nearest 100, 1,000 and 10,000."
+    },
+    {
+     "type": "key",
+     "text": "To **round**, keep the digits you need and look at the next digit: 5 or more, round up; less than 5, round down. **Decimal places** count digits after the point. **Significant figures** count from the first non-zero digit.",
+     "concept": "c2_rounding"
+    },
+    {
+     "type": "para",
+     "text": "0.0062 has 2 significant figures (6 and 2). The zeros in front only show the place. 2.364 to 2 significant figures is 2.4."
+    },
+    {
+     "type": "example",
+     "ref": "s2.4-p84-ex3",
+     "text": "The book rounds numbers like 2.364 and 0.0062 to significant figures. A twin:",
+     "practice": {
+      "gen": "rounding"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.25"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.26"
+    },
+    {
+     "type": "heading",
+     "text": "Upper and lower bounds",
+     "ref": "def2.14"
+    },
+    {
+     "type": "key",
+     "text": "If a value was rounded to the nearest unit u, its **lower bound** is value − u/2 and its **upper bound** is value + u/2. The true value is at least the lower bound and less than the upper bound.",
+     "concept": "c2_bounds",
+     "ref": "def2.14"
+    },
+    {
+     "type": "example",
+     "ref": "s2.4-p86-ex1",
+     "text": "The book finds the bounds of a tree's mass given to the nearest kilogram. A twin:",
+     "practice": {
+      "gen": "bounds"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.27"
+    },
+    {
+     "type": "para",
+     "text": "When you add or multiply rounded values, use the bounds to see how far off the answer can be: the smallest area uses both lower bounds, the largest uses both upper bounds.",
+     "ref": "s2.4-p88-ex"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.28"
+    },
+    {
+     "type": "heading",
+     "text": "Scientific notation",
+     "ref": "def2.15"
+    },
+    {
+     "type": "activity",
+     "ref": "act2.25",
+     "text": "The activity writes huge and tiny measurements, like the distance to the Moon, as multiples of powers of 10."
+    },
+    {
+     "type": "key",
+     "text": "A number is in **scientific notation** when it is written **a × 10ⁿ** with 1 ≤ a < 10 and n an integer.",
+     "concept": "c2_scientific",
+     "ref": "def2.15"
+    },
+    {
+     "type": "para",
+     "text": "Big numbers get a positive n: 1,856,700,000 = 1.8567 × 10⁹. Small numbers get a negative n: 0.000000314 = 3.14 × 10⁻⁷. n counts how many places the decimal point moved."
+    },
+    {
+     "type": "example",
+     "ref": "s2.4-p91-ex1",
+     "text": "The book writes a very large and a very small number in scientific notation. A twin:",
+     "practice": {
+      "gen": "scientific"
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.29"
+    },
+    {
+     "type": "heading",
+     "text": "Rationalizing the denominator"
+    },
+    {
+     "type": "key",
+     "text": "To **rationalize** a denominator, multiply the top and bottom by something that removes the root from the bottom: 2/√3 = (2 × √3)/(√3 × √3) = 2√3/3.",
+     "concept": "c2_rationalize"
+    },
+    {
+     "type": "para",
+     "text": "For a bottom with two terms like √5 − √3, multiply by √5 + √3. Then the bottom becomes (√5)² − (√3)² = 2, with no roots.",
+     "ref": "s2.4-p95-ex"
+    },
+    {
+     "type": "example",
+     "ref": "s2.4-p93-ex",
+     "text": "The book rationalizes fractions like 2/√3 and √2/√5. A twin:",
+     "practice": {
+      "gen": "rationalize"
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l2.8",
+     "text": "Practise: rounding and bounds"
+    },
+    {
+     "type": "try",
+     "lesson": "l2.9",
+     "text": "Practise: scientific notation and rationalizing"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.30"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.31"
+    }
+   ]
+  },
+  {
+   "id": "s2.5",
+   "num": "2.5",
+   "title": "Application",
+   "pages": [
+    95,
+    97
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "If a problem asks for the **largest equal groups or pieces** that fit exactly, use the **GCF**. If it asks **when things will happen together again**, use the **LCM**.",
+     "concept": "c2_application"
+    },
+    {
+     "type": "para",
+     "text": "The book plants 530 flower pots in rows using division with remainder, and finds the biggest square tile that covers a 20 cm by 50 cm board exactly: GCF(20, 50) = 10 cm."
+    },
+    {
+     "type": "example",
+     "ref": "s2.5-p96-ex2",
+     "text": "A twin of the tile problem:",
+     "practice": {
+      "gen": "gcf_lcm_word",
+      "stories": [
+       {
+        "text": "A board is {a} cm by {b} cm. What is the side of the **largest** square tile that covers it exactly, with no cutting?",
+        "what": "gcf"
+       }
+      ]
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l2.10",
+     "text": "Practise: word problems with GCF and LCM"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe2.32"
+    },
+    {
+     "type": "heading",
+     "text": "End of unit"
+    },
+    {
+     "type": "para",
+     "text": "The Unit Summary is on page 98 and the Review Exercise starts on page 99. The review lesson mixes everything from this unit."
+    },
+    {
+     "type": "try",
+     "lesson": "l2.11",
+     "text": "Unit 2 review: a bit of everything"
+    },
+    {
+     "type": "exercise",
+     "ref": "u2-review"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l2.1",
+   "title": "Division, primes and divisibility",
+   "section": "s2.1",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c2_division",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "Abebe shares **115** books among **8** students. Each gets 14 books (8 × 14 = 112), and **3** are left over.\n\nSo 115 = 8 × 14 + 3. The **quotient** is 14 and the **remainder** is 3. The remainder must be smaller than 8, or every student could get one more book."
+      },
+      {
+       "angle": "word",
+       "text": "Euclid's division lemma: **a = bq + r** with **0 ≤ r < b**.\n\nTo find q: how many whole b's fit in a? To find r: what is left after taking away b × q? Always check that r is smaller than b."
+      },
+      {
+       "angle": "contrast",
+       "text": "If a is smaller than b, then b fits **zero** times: 5 ÷ 14 gives q = 0 and r = 5, because 5 = 14 × 0 + 5.\n\nIf b divides a exactly, the remainder is 0: 12 = 3 × 4 + 0."
+      }
+     ],
+     "practice": {
+      "gen": "division_lemma"
+     },
+     "misconceptions": [
+      {
+       "id": "swapped",
+       "detect": "fields:swapped",
+       "say": "You swapped them: q is how many times it fits, r is what is left over."
+      }
+     ],
+     "title": "Euclid's division lemma"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_prime",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "Try to arrange 12 chairs in a rectangle: 1 × 12, 2 × 6 or 3 × 4. Many ways, so 12 is **composite**.\n\nNow try 7 chairs: only 1 row of 7. Just two factors, 1 and 7, so 7 is **prime**."
+      },
+      {
+       "angle": "word",
+       "text": "A **prime** has exactly **two** different factors. 1 has only **one** factor, so it is neither prime nor composite.\n\nTo test n, divide by the primes 2, 3, 5, 7, ... up to √n. If none divides it, n is prime."
+      },
+      {
+       "angle": "contrast",
+       "text": "Odd does not mean prime: 9 = 3 × 3, 15 = 3 × 5, 51 = 3 × 17 and 91 = 7 × 13 are all odd and composite.\n\nEven does mean composite, with one exception: 2 is prime."
+      }
+     ],
+     "practice": {
+      "gen": "prime_composite"
+     },
+     "misconceptions": [
+      {
+       "id": "said_prime",
+       "detect": "pick:said_prime",
+       "say": "{n} can be split: {n} = {f}. So it has more than two factors."
+      },
+      {
+       "id": "said_composite",
+       "detect": "pick:said_composite",
+       "say": "Try dividing {n} by 2, 3, 5, 7, ... up to its square root. Nothing works, so its only factors are 1 and {n}."
+      },
+      {
+       "id": "said_neither",
+       "detect": "pick:said_neither",
+       "say": "Only the number 1 is neither prime nor composite."
+      }
+     ],
+     "title": "Prime or composite?"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_divisibility",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Last-digit tests: **2** (even last digit), **5** (ends in 0 or 5), **10** (ends in 0).\n\nDigit-sum tests: add the digits. **3** if the sum is divisible by 3, **9** if it is divisible by 9.\n\n**4**: last two digits. **8**: last three digits. **6**: passes both 2 and 3."
+      },
+      {
+       "angle": "story",
+       "text": "Is 2,334 divisible by 3? Add the digits: 2 + 3 + 3 + 4 = 12, and 12 is divisible by 3. Yes!\n\nBy 9? 12 is not divisible by 9. No.\nBy 4? The last two digits are 34, and 34 ÷ 4 doesn't divide evenly. No."
+      }
+     ],
+     "practice": {
+      "gen": "divisibility"
+     },
+     "misconceptions": [
+      {
+       "id": "missing",
+       "detect": "missing",
+       "say": "{x} also divides it. Use that number's test again."
+      },
+      {
+       "id": "extra",
+       "detect": "extra",
+       "say": "{x} doesn't divide it. Use that number's test again."
+      }
+     ],
+     "title": "Divisibility tests"
+    }
+   ]
+  },
+  {
+   "id": "l2.2",
+   "title": "Prime factors, GCF and LCM",
+   "section": "s2.1",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c2_factorization",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Divide by the smallest prime that works, again and again:\n72 ÷ 2 = 36, 36 ÷ 2 = 18, 18 ÷ 2 = 9, 9 ÷ 3 = 3, 3 ÷ 3 = 1.\n\nCount the primes you used: three 2s and two 3s. So **72 = 2³ × 3²**."
+      },
+      {
+       "angle": "visual",
+       "text": "A factor tree: split 72 into 8 × 9, then 8 into 2 × 4, 4 into 2 × 2, and 9 into 3 × 3. The leaves at the bottom are all primes: 2, 2, 2, 3, 3.\n\nAny tree you draw for 72 ends with the same leaves. That is the Fundamental Theorem of Arithmetic."
+      }
+     ],
+     "practice": {
+      "gen": "prime_factorization"
+     },
+     "misconceptions": [],
+     "title": "Prime factorization"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_gcf",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "Hana has 36 oranges and 56 mangoes. She wants equal bags, each with the same mix and nothing left over. The most bags she can make is the **GCF** of 36 and 56.\n\n36 = 2² × 3², 56 = 2³ × 7. They share only 2, and the smaller power is 2². So GCF = **4** bags."
+      },
+      {
+       "angle": "word",
+       "text": "GCF: write the prime factors and take what is **shared by all**, with the **smallest** power.\n\nIf they share no prime, the GCF is 1."
+      },
+      {
+       "angle": "visual",
+       "text": "List the factors in a Venn diagram: factors of 12 on the left, factors of 18 on the right. The middle holds 1, 2, 3, 6. The biggest in the middle, **6**, is the GCF.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          12
+         ],
+         "B": [
+          1,
+          2,
+          3,
+          6,
+          9,
+          18
+         ]
+        },
+        "labels": {
+         "A": "Factors of 12",
+         "B": "Factors of 18"
+        },
+        "shade": "A & B"
+       }
+      }
+     ],
+     "practice": {
+      "gen": "gcf_lcm",
+      "what": "gcf"
+     },
+     "misconceptions": [
+      {
+       "id": "swapped",
+       "detect": "num:swapped",
+       "say": "That's the {other}. The GCF is the **biggest number that divides** them; the LCM is the **smallest number they divide into**."
+      },
+      {
+       "id": "product",
+       "detect": "num:product",
+       "say": "Multiplying the numbers together gives *a* common multiple, but usually not the least one. Use the prime factors."
+      },
+      {
+       "id": "smallest",
+       "detect": "num:smallest",
+       "say": "The smallest of the numbers isn't always the answer. Check: does it really divide (or get divided by) every number?"
+      }
+     ],
+     "title": "GCF"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_lcm",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "One minibus leaves the station every 6 minutes, another every 8 minutes. They both leave now. When do they next leave together? List: 6, 12, 18, **24** and 8, 16, **24**. After **24** minutes: the LCM."
+      },
+      {
+       "angle": "word",
+       "text": "LCM: write the prime factors and take **every** prime that appears, with the **biggest** power.\n\n6 = 2 × 3 and 8 = 2³. Biggest powers: 2³ and 3. LCM = 8 × 3 = **24**."
+      },
+      {
+       "angle": "contrast",
+       "text": "GCF is never bigger than the smallest number. LCM is never smaller than the biggest number.\n\nAnd for two numbers: **GCF × LCM = a × b**. For 6 and 8: 2 × 24 = 48 = 6 × 8."
+      }
+     ],
+     "practice": {
+      "gen": "gcf_lcm",
+      "what": "lcm"
+     },
+     "misconceptions": [
+      {
+       "id": "swapped",
+       "detect": "num:swapped",
+       "say": "That's the {other}. The GCF is the **biggest number that divides** them; the LCM is the **smallest number they divide into**."
+      },
+      {
+       "id": "product",
+       "detect": "num:product",
+       "say": "Multiplying the numbers together gives *a* common multiple, but usually not the least one. Use the prime factors."
+      },
+      {
+       "id": "smallest",
+       "detect": "num:smallest",
+       "say": "The smallest of the numbers isn't always the answer. Check: does it really divide (or get divided by) every number?"
+      }
+     ],
+     "title": "LCM"
+    },
+    {
+     "kind": "mixed",
+     "title": "Mix it up",
+     "count": 4,
+     "practice": [
+      {
+       "gen": "gcf_lcm"
+      },
+      {
+       "gen": "prime_factorization"
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "swapped",
+       "detect": "num:swapped",
+       "say": "That's the {other}. The GCF is the **biggest number that divides** them; the LCM is the **smallest number they divide into**."
+      },
+      {
+       "id": "product",
+       "detect": "num:product",
+       "say": "Multiplying the numbers together gives *a* common multiple, but usually not the least one. Use the prime factors."
+      },
+      {
+       "id": "smallest",
+       "detect": "num:smallest",
+       "say": "The smallest of the numbers isn't always the answer. Check: does it really divide (or get divided by) every number?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2.3",
+   "title": "Fractions and decimals",
+   "section": "s2.2",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c2_decimals",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "Share 3 injera among 8 people: each gets 3 ÷ 8 = **0.375**. The division stops. That is a **terminating** decimal.\n\nShare 1 injera among 3 people: 1 ÷ 3 = 0.3333... forever. That is a **repeating** decimal, written **0.3̅**."
+      },
+      {
+       "angle": "word",
+       "text": "When dividing, watch the **remainders**. If you get remainder 0, the decimal stops. If a remainder comes back that you have seen before, the digits from there repeat forever. Put a bar over the block that repeats."
+      },
+      {
+       "angle": "contrast",
+       "text": "Be careful where the bar starts. 1/6 = 0.1666... = **0.16̅** (only the 6 repeats). 1/11 = 0.0909... = **0.0̅9̅** (the block 09 repeats)."
+      }
+     ],
+     "practice": {
+      "gen": "fraction_to_decimal"
+     },
+     "misconceptions": [
+      {
+       "id": "cut_off",
+       "detect": "pick:cut_off",
+       "say": "That decimal stops, but the division never ends. Look for the repeating block and put a bar over it."
+      },
+      {
+       "id": "flipped",
+       "detect": "pick:flipped",
+       "say": "That's the bottom divided by the top. a/b means a ÷ b."
+      },
+      {
+       "id": "near",
+       "detect": "pick:near",
+       "say": "Close, but that is a different fraction. Do the division carefully."
+      }
+     ],
+     "title": "Fraction to decimal"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_rational",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Count the decimal places: that tells you the bottom. 0.36 has 2 places, so it is 36/100. Then simplify: divide top and bottom by their GCF, 4, to get **9/25**."
+      },
+      {
+       "angle": "story",
+       "text": "7.3 means 7 and 3 tenths: 73/10. It can't be simplified, because 73 and 10 share no factor.\n\n−0.18 = −18/100 = **−9/50**."
+      }
+     ],
+     "practice": {
+      "gen": "decimal_to_fraction"
+     },
+     "misconceptions": [],
+     "title": "Decimal to fraction"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_repeating",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Let x = 0.555...\nMultiply by 10: 10x = 5.555...\nSubtract: 10x − x = 5.555... − 0.555... = 5\nSo 9x = 5 and **x = 5/9**.\n\nThe trick: line up the repeating tails so they cancel."
+      },
+      {
+       "angle": "contrast",
+       "text": "Multiply by 10 if **one** digit repeats, by 100 if **two** repeat (0.2̅3̅ = 23/99).\n\nIf a digit comes before the repeat, like 0.12̅, first multiply by 10 to move it out: 10x = 1.222..., 100x = 12.222..., so 90x = 11 and x = 11/90."
+      }
+     ],
+     "practice": {
+      "gen": "repeating_to_fraction"
+     },
+     "misconceptions": [],
+     "title": "Repeating decimal to fraction"
+    }
+   ]
+  },
+  {
+   "id": "l2.4",
+   "title": "Square roots and irrational numbers",
+   "section": "s2.3",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c2_roots",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "A square plot of land has an area of **49 m²**. How long is each side? You need a number that times itself gives 49: **7 m**. So √49 = 7."
+      },
+      {
+       "angle": "word",
+       "text": "√a asks: what non-negative number squared gives a?\n\n√0.04 = 0.2 because 0.2 × 0.2 = 0.04.\n−√9 = −3: the minus is **outside** the root, so take the root first, then make it negative."
+      },
+      {
+       "angle": "contrast",
+       "text": "Bigger number, bigger root: since 5 < 6, √5 < √6.\n\nTo compare √a with a whole number n, square both: √20 vs 4 becomes 20 vs 16, so √20 > 4."
+      }
+     ],
+     "practice": {
+      "gen": "sqrt_eval"
+     },
+     "misconceptions": [
+      {
+       "id": "halved",
+       "detect": "num:halved",
+       "say": "That's half the number. A square root asks: what number **times itself** gives it?"
+      },
+      {
+       "id": "sign",
+       "detect": "num:sign",
+       "say": "Check the sign. A minus in front of the root makes the answer negative; no minus means positive."
+      }
+     ],
+     "title": "Square roots"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_roots",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Compare roots by comparing what is inside: √7 < √8 because 7 < 8.\n\nWith minus signs, the order flips: −√7 > −√8, just like −7 > −8."
+      },
+      {
+       "angle": "visual",
+       "text": "On the number line, √4 = 2 and √9 = 3, so √5, √6, √7 and √8 all sit between 2 and 3, in that order."
+      }
+     ],
+     "practice": {
+      "gen": "compare_roots"
+     },
+     "misconceptions": [
+      {
+       "id": "said_less",
+       "detect": "pick:said_less",
+       "say": "Square both sides and compare. Watch out for minus signs: they flip the order."
+      },
+      {
+       "id": "said_more",
+       "detect": "pick:said_more",
+       "say": "Square both sides and compare. Watch out for minus signs: they flip the order."
+      },
+      {
+       "id": "said_equal",
+       "detect": "pick:said_equal",
+       "say": "They are equal only if the squares are equal. Square both sides and check."
+      }
+     ],
+     "title": "Comparing roots"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_irrational",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Ask: can it be written as a fraction of integers?\n\n**Yes:** whole numbers, fractions, terminating decimals, repeating decimals, and roots of perfect squares (√25 = 5).\n**No:** decimals that never end and never repeat: √2, √7, π."
+      },
+      {
+       "angle": "contrast",
+       "text": "Look-alikes that are rational: **22/7** (just close to π), **0.4̅** (repeats, so it is 4/9), **√0.09** (= 0.3).\n\nLook-alikes that are irrational: **0.1010010001...** (the pattern grows, so no block repeats)."
+      },
+      {
+       "angle": "visual",
+       "text": "ℕ sits inside ℤ, which sits inside ℚ. The irrational numbers are outside ℚ. Together, ℚ and the irrationals make ℝ.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          "1/2",
+          "−3",
+          "7",
+          "0.3̅"
+         ],
+         "B": [
+          "√2",
+          "π"
+         ]
+        },
+        "labels": {
+         "A": "Rational ℚ",
+         "B": "Irrational"
+        }
+       }
+      }
+     ],
+     "practice": {
+      "gen": "classify_number"
+     },
+     "misconceptions": [
+      {
+       "id": "said_n",
+       "detect": "pick:said_n",
+       "say": "ℕ only has the counting numbers 1, 2, 3, ... Is this one of them?"
+      },
+      {
+       "id": "said_z",
+       "detect": "pick:said_z",
+       "say": "Integers are whole numbers (positive, negative or 0). Is this a whole number?"
+      },
+      {
+       "id": "said_q",
+       "detect": "pick:said_q",
+       "say": "Rational means it can be written as a fraction of integers. Can it? Or is it a whole number, which is a smaller set?"
+      },
+      {
+       "id": "said_irr",
+       "detect": "pick:said_irr",
+       "say": "An irrational number's decimal never ends and never repeats. This one can be written as a fraction or a whole number."
+      }
+     ],
+     "title": "Rational or irrational?"
+    }
+   ]
+  },
+  {
+   "id": "l2.5",
+   "title": "Simplifying and combining roots",
+   "section": "s2.3",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c2_radical_ops",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Look for the **biggest perfect square** that divides the number: 4, 9, 16, 25, 36, 49, ...\n\n√72 = √(36 × 2) = √36 × √2 = **6√2**."
+      },
+      {
+       "angle": "contrast",
+       "text": "√72 = √(4 × 18) = 2√18 is true but **not finished**: 18 still has a square factor, 9. Using the biggest square, 36, gets you there in one step: 6√2."
+      }
+     ],
+     "practice": {
+      "gen": "simplify_radical"
+     },
+     "misconceptions": [
+      {
+       "id": "not_simplest",
+       "detect": "fields:not_simplest",
+       "say": "True, but not finished: the number under the root still has a square factor. Use the biggest perfect square."
+      }
+     ],
+     "title": "Simplifying roots"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_radical_ops",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "√a × √b = √(ab). Multiply under one root, then simplify.\n\n√3 × √12 = √36 = 6. √2 × √10 = √20 = 2√5."
+      },
+      {
+       "angle": "contrast",
+       "text": "This works for × and ÷, but **not** for + and −: √2 + √3 is not √5. Check with decimals: 1.41 + 1.73 = 3.14, but √5 ≈ 2.24."
+      }
+     ],
+     "practice": {
+      "gen": "multiply_radicals"
+     },
+     "misconceptions": [
+      {
+       "id": "unsimplified",
+       "detect": "fields:unsimplified",
+       "say": "Right product, but simplify it: take the biggest perfect square out of the root."
+      }
+     ],
+     "title": "Multiplying roots"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_like_radicals",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "You can add 2 bananas and 5 bananas to get 7 bananas, but 2 bananas and 5 oranges stay separate.\n\nRoots work the same: 2√3 + 5√3 = 7√3, but √2 + √3 can't be combined."
+      },
+      {
+       "angle": "word",
+       "text": "First simplify every root. Then the ones with the same number inside can be added or subtracted.\n\n√18 + √50 = 3√2 + 5√2 = **8√2**."
+      }
+     ],
+     "practice": {
+      "gen": "like_radicals"
+     },
+     "misconceptions": [],
+     "title": "Like radicals"
+    }
+   ]
+  },
+  {
+   "id": "l2.6",
+   "title": "Intervals, absolute value and inverses",
+   "section": "s2.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c2_intervals",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "**[** or **]**: the end is included (≤, ≥).\n**(** or **)**: the end is not included (<, >).\n\n{x | 2 ≤ x < 5} = **[2, 5)**. Read it: from 2, including 2, up to 5, not including 5."
+      },
+      {
+       "angle": "visual",
+       "text": "On a number line, a filled dot ● means the end is included, an open dot ○ means it is not. A square bracket matches the filled dot."
+      },
+      {
+       "angle": "contrast",
+       "text": "Infinity has no last number, so it can never be included: always **(−∞** or **∞)**, never ∞]."
+      }
+     ],
+     "practice": {
+      "gen": "intervals"
+     },
+     "misconceptions": [
+      {
+       "id": "bracket",
+       "detect": "pick:bracket",
+       "say": "Check each end: ≤ or ≥ gives a square bracket, < or > gives a round one."
+      },
+      {
+       "id": "infinity_closed",
+       "detect": "pick:infinity_closed",
+       "say": "∞ can never be included, so it always gets a round bracket."
+      }
+     ],
+     "title": "Interval notation"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_absolute",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "Lideta is 3 km west of your school and Bole is 3 km east. Both are **3 km away**, even though they are on opposite sides. Absolute value is distance: |−3| = 3 and |3| = 3."
+      },
+      {
+       "angle": "word",
+       "text": "|x| = x when x ≥ 0, and |x| = −x when x < 0. That second part turns a negative into a positive: |−8| = −(−8) = 8.\n\nThe distance between a and b is |a − b|."
+      }
+     ],
+     "practice": {
+      "gen": "absolute"
+     },
+     "misconceptions": [
+      {
+       "id": "sign",
+       "detect": "num:sign",
+       "say": "Absolute value is a distance, so it is never negative."
+      },
+      {
+       "id": "no_abs",
+       "detect": "num:no_abs",
+       "say": "You subtracted, but a distance can't be negative. Take the absolute value: |a − b|."
+      },
+      {
+       "id": "added",
+       "detect": "num:added",
+       "say": "Count the steps between them on the number line, or work out |a − b|."
+      }
+     ],
+     "title": "Absolute value"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_properties",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "The **opposite** (additive inverse) of a is the number you add to get 0: the opposite of 3/4 is −3/4.\n\nThe **reciprocal** (multiplicative inverse) is the number you multiply by to get 1: the reciprocal of 3/4 is 4/3. Flip the fraction and keep the sign."
+      },
+      {
+       "angle": "contrast",
+       "text": "Don't mix them up: for −6, the opposite is **6**, but the reciprocal is **−1/6**. 0 has no reciprocal, because nothing times 0 makes 1."
+      }
+     ],
+     "practice": {
+      "gen": "inverses"
+     },
+     "misconceptions": [
+      {
+       "id": "other_inverse",
+       "detect": "num:other_inverse",
+       "say": "That's the other kind of inverse. Opposite: add to get 0. Reciprocal: multiply to get 1."
+      }
+     ],
+     "title": "Opposites and reciprocals"
+    }
+   ]
+  },
+  {
+   "id": "l2.7",
+   "title": "Exponents and roots",
+   "section": "s2.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c2_exponents",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Same base:\n× → **add** the exponents: 2³ × 2⁴ = 2⁷\n÷ → **subtract**: 2⁷ ÷ 2³ = 2⁴\npower of a power → **multiply**: (2³)⁴ = 2¹²"
+      },
+      {
+       "angle": "story",
+       "text": "Count the 2s. 2³ × 2⁴ = (2·2·2) × (2·2·2·2): that is seven 2s, so 2⁷. Nothing to memorise: just count.\n\n(2³)⁴ is four groups of three 2s: twelve 2s, so 2¹²."
+      },
+      {
+       "angle": "contrast",
+       "text": "Keep going down: 2³ = 8, 2² = 4, 2¹ = 2, 2⁰ = **1**, 2⁻¹ = **1/2**, 2⁻² = **1/4**. Each step divides by 2. A negative exponent means \"one over\", not a negative number.\n\nAnd 8^(1/3) = ∛8 = 2, so 8^(2/3) = 2² = 4."
+      }
+     ],
+     "practice": {
+      "gen": "exponents"
+     },
+     "misconceptions": [
+      {
+       "id": "multiplied",
+       "detect": "fields:multiplied",
+       "say": "When you multiply powers of the same base, **add** the exponents. Count the factors to check."
+      },
+      {
+       "id": "divided",
+       "detect": "fields:divided",
+       "say": "When you divide powers of the same base, **subtract** the exponents."
+      },
+      {
+       "id": "added",
+       "detect": "fields:added",
+       "say": "A power of a power **multiplies** the exponents: (aᵐ)ⁿ is n groups of m."
+      },
+      {
+       "id": "negative",
+       "detect": "num:negative",
+       "say": "A negative exponent doesn't make the number negative. It means \"one over\": a⁻ⁿ = 1/aⁿ."
+      },
+      {
+       "id": "zero",
+       "detect": "num:zero",
+       "say": "Any non-zero number to the power 0 is **1**, not 0."
+      },
+      {
+       "id": "base",
+       "detect": "num:base",
+       "say": "a⁰ = 1, whatever a is (as long as it isn't 0)."
+      },
+      {
+       "id": "times_fraction",
+       "detect": "num:times_fraction",
+       "say": "A fractional exponent is not multiplication. The bottom is a root, the top is a power."
+      }
+     ],
+     "title": "Laws of exponents"
+    }
+   ]
+  },
+  {
+   "id": "l2.8",
+   "title": "Rounding and bounds",
+   "section": "s2.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c2_rounding",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "A town has 38,721 people. The news says \"about 39,000\": that's rounded to the nearest 1,000. Look at the hundreds digit, 7: it is 5 or more, so round **up**."
+      },
+      {
+       "angle": "word",
+       "text": "Decimal places: count after the point. 8.426 to 1 d.p. is 8.4 (the next digit, 2, is less than 5).\n\nSignificant figures: start at the first non-zero digit. 0.003172 to 2 s.f. is 0.0032."
+      },
+      {
+       "angle": "contrast",
+       "text": "Rounding is not cutting off. 2.67 to 1 d.p. is **2.7**, not 2.6, because the next digit 7 rounds the 6 up."
+      }
+     ],
+     "practice": {
+      "gen": "rounding"
+     },
+     "misconceptions": [
+      {
+       "id": "truncated",
+       "detect": "num:truncated",
+       "say": "You cut the number off. Look at the next digit: if it is 5 or more, round up."
+      },
+      {
+       "id": "up",
+       "detect": "num:up",
+       "say": "Look at the next digit: if it is less than 5, round down."
+      },
+      {
+       "id": "used_dp",
+       "detect": "num:used_dp",
+       "say": "That's decimal places. Significant figures start counting at the first non-zero digit."
+      }
+     ],
+     "title": "Rounding"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_bounds",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "A tree weighs **872 kg** to the nearest kilogram. Its real weight could be anything that rounds to 872: from **871.5 kg** up to just under **872.5 kg**.\n\nThose are its lower and upper bounds."
+      },
+      {
+       "angle": "word",
+       "text": "Find the unit it was rounded to, then go **half a unit** each way.\n\nTo the nearest 10: ± 5. To 1 decimal place: ± 0.05. To 2 decimal places: ± 0.005."
+      }
+     ],
+     "practice": {
+      "gen": "bounds"
+     },
+     "misconceptions": [
+      {
+       "id": "full_unit",
+       "detect": "fields:full_unit",
+       "say": "Go only **half** a unit each way. Anything further would round to a different value."
+      }
+     ],
+     "title": "Upper and lower bounds"
+    }
+   ]
+  },
+  {
+   "id": "l2.9",
+   "title": "Scientific notation and rationalizing",
+   "section": "s2.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c2_scientific",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "The Earth is about 150,000,000 km from the Sun. That is a lot of zeros! Scientists write it **1.5 × 10⁸ km**: move the point 8 places.\n\nA virus might be 0.0000001 m wide: **1 × 10⁻⁷ m**. Tiny numbers get a negative power."
+      },
+      {
+       "angle": "word",
+       "text": "Step 1: place the point after the first non-zero digit (1 ≤ a < 10).\nStep 2: count how many places it moved. That's n.\nStep 3: moved left (big number) → n positive. Moved right (small number) → n negative."
+      }
+     ],
+     "practice": {
+      "gen": "scientific"
+     },
+     "misconceptions": [
+      {
+       "id": "sign",
+       "detect": "fields:sign",
+       "say": "Check the sign of n: big numbers get a positive power of 10, small numbers (less than 1) a negative one."
+      }
+     ],
+     "title": "Scientific notation"
+    },
+    {
+     "kind": "concept",
+     "concept": "c2_rationalize",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Multiply the top **and** the bottom by the root on the bottom. Since √3 × √3 = 3, the root disappears from the bottom:\n\n2/√3 = (2 × √3)/(√3 × √3) = **2√3/3**."
+      },
+      {
+       "angle": "contrast",
+       "text": "Multiplying top and bottom by the same thing is multiplying by 1, so the value doesn't change. Multiplying only the top would change the value."
+      }
+     ],
+     "practice": {
+      "gen": "rationalize"
+     },
+     "misconceptions": [
+      {
+       "id": "forgot_bottom",
+       "detect": "pick:forgot_bottom",
+       "say": "You multiplied the top by the root but forgot the bottom. Do both, then √k × √k = k on the bottom."
+      },
+      {
+       "id": "lost_root",
+       "detect": "pick:lost_root",
+       "say": "The root on the top doesn't disappear: only the bottom loses its root."
+      }
+     ],
+     "title": "Rationalizing the denominator"
+    }
+   ]
+  },
+  {
+   "id": "l2.10",
+   "title": "Word problems with GCF and LCM",
+   "section": "s2.5",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c2_application",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Ask what the problem wants:\n**Largest** equal groups, pieces or tiles that fit **exactly** → **GCF**.\n**First time** things happen **together again** → **LCM**."
+      },
+      {
+       "angle": "story",
+       "text": "Two runners go round a track. One takes 4 minutes a lap, the other 6. They start together. When are they next together at the start? Times for the first: 4, 8, **12**. For the second: 6, **12**. The **LCM**, 12 minutes."
+      }
+     ],
+     "practice": {
+      "gen": "gcf_lcm_word",
+      "stories": [
+       {
+        "text": "A board is {a} cm by {b} cm. What is the side, in cm, of the **largest** square tile that covers it exactly with no cutting?",
+        "what": "gcf"
+       },
+       {
+        "text": "A school has {a} exercise books and {b} pens. It makes identical packs with nothing left over. What is the **greatest** number of packs?",
+        "what": "gcf"
+       },
+       {
+        "text": "Two strings, {a} cm and {b} cm long, are cut into equal pieces as long as possible, with nothing left over. How long is each piece, in cm?",
+        "what": "gcf"
+       },
+       {
+        "text": "One bus leaves every {a} minutes and another every {b} minutes. They leave together now. After how many minutes do they **next** leave together?",
+        "what": "lcm"
+       },
+       {
+        "text": "Two runners take {a} seconds and {b} seconds per lap. They start together. After how many seconds are they **first** together at the start again?",
+        "what": "lcm"
+       }
+      ]
+     },
+     "misconceptions": [
+      {
+       "id": "swapped",
+       "detect": "num:swapped",
+       "say": "Check what the question asks: biggest equal groups means GCF; happening together again means LCM."
+      },
+      {
+       "id": "product",
+       "detect": "num:product",
+       "say": "Multiplying the two numbers works but gives a bigger number than needed. Use the prime factors."
+      }
+     ],
+     "title": "GCF or LCM?"
+    }
+   ]
+  },
+  {
+   "id": "l2.11",
+   "title": "Unit 2 review",
+   "section": "s2.5",
+   "blocks": [
+    {
+     "kind": "mixed",
+     "title": "Whole numbers",
+     "count": 4,
+     "practice": [
+      {
+       "gen": "division_lemma"
+      },
+      {
+       "gen": "prime_composite"
+      },
+      {
+       "gen": "gcf_lcm"
+      },
+      {
+       "gen": "prime_factorization"
+      }
+     ]
+    },
+    {
+     "kind": "mixed",
+     "title": "Rational and irrational",
+     "count": 4,
+     "practice": [
+      {
+       "gen": "fraction_to_decimal"
+      },
+      {
+       "gen": "repeating_to_fraction"
+      },
+      {
+       "gen": "classify_number"
+      },
+      {
+       "gen": "sqrt_eval"
+      }
+     ]
+    },
+    {
+     "kind": "mixed",
+     "title": "Roots and exponents",
+     "count": 4,
+     "practice": [
+      {
+       "gen": "simplify_radical"
+      },
+      {
+       "gen": "like_radicals"
+      },
+      {
+       "gen": "exponents"
+      },
+      {
+       "gen": "rationalize"
+      }
+     ]
+    },
+    {
+     "kind": "mixed",
+     "title": "Real numbers in use",
+     "count": 4,
+     "practice": [
+      {
+       "gen": "intervals"
+      },
+      {
+       "gen": "absolute"
+      },
+      {
+       "gen": "rounding"
+      },
+      {
+       "gen": "scientific"
+      },
+      {
+       "gen": "bounds"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "ref": "exe2.1",
+   "concepts": [
+    "c2_integers"
+   ],
+   "lesson": "l2.4",
+   "hints": [
+    "Natural numbers are 1, 2, 3, ... Integers add 0 and the negatives.",
+    "\"Always, sometimes or never\": try a few examples, and look for one that breaks the claim.",
+    "Closure: does adding (or subtracting) two natural numbers always give a natural number? Try 3 − 5."
+   ],
+   "practice": {
+    "gen": "classify_number"
+   }
+  },
+  {
+   "ref": "exe2.2",
+   "concepts": [
+    "c2_division"
+   ],
+   "lesson": "l2.1",
+   "hints": [
+    "Find how many whole times b fits into a: that's q.",
+    "r = a − b × q, and r must be smaller than b.",
+    "If a is smaller than b, then q = 0 and r = a."
+   ],
+   "practice": {
+    "gen": "division_lemma"
+   }
+  },
+  {
+   "ref": "exe2.3",
+   "concepts": [
+    "c2_prime"
+   ],
+   "lesson": "l2.1",
+   "hints": [
+    "List the factors: if there are exactly two (1 and itself), it's prime.",
+    "To test, divide by 2, 3, 5, 7, ... up to the square root.",
+    "Odd numbers can be composite: 9, 15, 21, ..."
+   ],
+   "practice": {
+    "gen": "prime_composite"
+   }
+  },
+  {
+   "ref": "exe2.4",
+   "concepts": [
+    "c2_divisibility"
+   ],
+   "lesson": "l2.1",
+   "hints": [
+    "Use the tests: last digit for 2, 5, 10; digit sum for 3 and 9; last two digits for 4; last three for 8.",
+    "For a missing digit, try each digit 0 to 9 in the test and see which ones work.",
+    "\"Smallest digit\" means try 0 first, then 1, 2, ..."
+   ],
+   "practice": {
+    "gen": "divisibility"
+   }
+  },
+  {
+   "ref": "exe2.5",
+   "concepts": [
+    "c2_factorization"
+   ],
+   "lesson": "l2.2",
+   "hints": [
+    "Divide by the smallest prime that works, again and again, until you reach 1.",
+    "Count how many times you used each prime: that's its power.",
+    "For 180 = 2ᵃ·3ᵇ·5ᶜ, factorize 180 and read off the powers."
+   ],
+   "practice": {
+    "gen": "prime_factorization"
+   }
+  },
+  {
+   "ref": "exe2.6",
+   "concepts": [
+    "c2_gcf"
+   ],
+   "lesson": "l2.2",
+   "hints": [
+    "Venn method: put the factors of each number in a circle; the GCF is the biggest number in the middle.",
+    "Prime method: shared primes, smallest powers.",
+    "For three numbers, the prime must appear in all three."
+   ],
+   "practice": {
+    "gen": "gcf_lcm",
+    "what": "gcf"
+   }
+  },
+  {
+   "ref": "exe2.7",
+   "concepts": [
+    "c2_gcf",
+    "c2_lcm"
+   ],
+   "lesson": "l2.2",
+   "hints": [
+    "Listing method: write multiples of each until one appears in every list.",
+    "Prime method: every prime, biggest power.",
+    "Check with GCF × LCM = a × b (for two numbers).",
+    "Word problem with rooms: equal groups with nothing left over is a GCF question."
+   ],
+   "practice": {
+    "gen": "gcf_lcm",
+    "what": "lcm"
+   }
+  },
+  {
+   "ref": "exe2.8",
+   "concepts": [
+    "c2_rational"
+   ],
+   "lesson": "l2.3",
+   "hints": [
+    "Any integer n can be written n/1.",
+    "To simplify, divide top and bottom by their GCF.",
+    "Mixed number to fraction: whole × bottom + top, over the bottom."
+   ],
+   "practice": {
+    "gen": "decimal_to_fraction"
+   }
+  },
+  {
+   "ref": "exe2.9",
+   "concepts": [
+    "c2_decimals"
+   ],
+   "lesson": "l2.3",
+   "hints": [
+    "Divide the top by the bottom; watch the remainders to spot the repeating block.",
+    "For a terminating decimal: the number of decimal places tells you the bottom (10, 100, 1000), then simplify.",
+    "Look at 1/7 = 0.1̅4̅2̅8̅5̅7̅: the other sevenths use the same six digits in a different start position."
+   ],
+   "practice": {
+    "gen": "fraction_to_decimal"
+   }
+  },
+  {
+   "ref": "exe2.10",
+   "concepts": [
+    "c2_decimals",
+    "c2_repeating"
+   ],
+   "lesson": "l2.3",
+   "hints": [
+    "To place a fraction on the number line, change it to a decimal first.",
+    "For a repeating decimal: x = ..., multiply by 10 or 100 so the tails line up, subtract.",
+    "If some digits come before the repeating block, move them in front of the point first."
+   ],
+   "practice": {
+    "gen": "repeating_to_fraction"
+   }
+  },
+  {
+   "ref": "exe2.11",
+   "concepts": [
+    "c2_roots"
+   ],
+   "lesson": "l2.4",
+   "hints": [
+    "Which number times itself gives the number under the root?",
+    "For decimals: √0.04 = 0.2 because 0.2 × 0.2 = 0.04.",
+    "To compare roots, compare what is under them. Minus signs flip the order."
+   ],
+   "practice": {
+    "gen": "sqrt_eval"
+   }
+  },
+  {
+   "ref": "exe2.12",
+   "concepts": [
+    "c2_irrational"
+   ],
+   "lesson": "l2.4",
+   "hints": [
+    "Is the number under the root a perfect square (or a perfect square decimal like 0.01)? Then the root is rational.",
+    "If not, the root is irrational.",
+    "Fractions of integers are always rational."
+   ],
+   "practice": {
+    "gen": "classify_number"
+   }
+  },
+  {
+   "ref": "exe2.13",
+   "concepts": [
+    "c2_irrational",
+    "c2_roots"
+   ],
+   "lesson": "l2.4",
+   "hints": [
+    "√2 is the long side of a right triangle with legs 1 and 1. For √5, use legs 1 and 2.",
+    "√3: build on √2, with a right triangle of legs √2 and 1.",
+    "To bound √5: 2² = 4 < 5 < 9 = 3², so 2 < √5 < 3."
+   ],
+   "practice": {
+    "gen": "compare_roots"
+   }
+  },
+  {
+   "ref": "exe2.14",
+   "concepts": [
+    "c2_radical_ops"
+   ],
+   "lesson": "l2.5",
+   "hints": [
+    "√a × √b = √(ab).",
+    "Expand brackets like (2 + √3)(−2 + √3) term by term, just like with letters.",
+    "(√7 + √3)(√7 − √3) = 7 − 3: the middle terms cancel."
+   ],
+   "practice": {
+    "gen": "multiply_radicals"
+   }
+  },
+  {
+   "ref": "exe2.15",
+   "concepts": [
+    "c2_radical_ops"
+   ],
+   "lesson": "l2.5",
+   "hints": [
+    "√a ÷ √b = √(a/b): divide under one root.",
+    "a√b = √(a²b): square the number in front and multiply it in."
+   ],
+   "practice": {
+    "gen": "simplify_radical"
+   }
+  },
+  {
+   "ref": "exe2.16",
+   "concepts": [
+    "c2_like_radicals"
+   ],
+   "lesson": "l2.5",
+   "hints": [
+    "Simplify each root first: √50 = 5√2.",
+    "Then add or subtract the numbers in front of matching roots.",
+    "For decimals, line up the repeating patterns and add digit by digit."
+   ],
+   "practice": {
+    "gen": "like_radicals"
+   }
+  },
+  {
+   "ref": "exe2.17",
+   "concepts": [
+    "c2_real"
+   ],
+   "lesson": "l2.4",
+   "hints": [
+    "Change both to decimals and compare.",
+    "For positive numbers you can square both sides.",
+    "π ≈ 3.14159 and 22/7 ≈ 3.14286."
+   ],
+   "practice": {
+    "gen": "compare_roots"
+   }
+  },
+  {
+   "ref": "exe2.18",
+   "concepts": [
+    "c2_real"
+   ],
+   "lesson": "l2.4",
+   "hints": [
+    "The average (a + b)/2 is always between a and b.",
+    "Take the average again to find another one."
+   ],
+   "practice": {
+    "gen": "compare_roots"
+   }
+  },
+  {
+   "ref": "exe2.19",
+   "concepts": [
+    "c2_intervals"
+   ],
+   "lesson": "l2.6",
+   "hints": [
+    "≤ or ≥: square bracket. < or >: round bracket.",
+    "∞ always gets a round bracket.",
+    "On the number line: filled dot for included, open dot for not included."
+   ],
+   "practice": {
+    "gen": "intervals"
+   }
+  },
+  {
+   "ref": "exe2.20",
+   "concepts": [
+    "c2_absolute"
+   ],
+   "lesson": "l2.6",
+   "hints": [
+    "|x| is the distance from 0, so it is never negative.",
+    "Distance between a and b is |a − b|.",
+    "|x| = k has two answers: x = k and x = −k (if k > 0)."
+   ],
+   "practice": {
+    "gen": "absolute"
+   }
+  },
+  {
+   "ref": "exe2.21",
+   "concepts": [
+    "c2_exponents"
+   ],
+   "lesson": "l2.7",
+   "hints": [
+    "ⁿ√b = b^(1/n).",
+    "A negative number has an odd root (∛−8 = −2) but no even real root.",
+    "Simplify by finding powers inside: ⁴√81 = 3 because 3⁴ = 81."
+   ],
+   "practice": {
+    "gen": "exponents"
+   }
+  },
+  {
+   "ref": "exe2.22",
+   "concepts": [
+    "c2_exponents"
+   ],
+   "lesson": "l2.7",
+   "hints": [
+    "Same base: add exponents when multiplying, subtract when dividing.",
+    "a^(m/n): take the nth root, then the mth power.",
+    "Write decimals as fractions or powers of 10 first."
+   ],
+   "practice": {
+    "gen": "exponents"
+   }
+  },
+  {
+   "ref": "exe2.23",
+   "concepts": [
+    "c2_like_radicals"
+   ],
+   "lesson": "l2.5",
+   "hints": [
+    "Simplify every root, then combine the ones with the same number inside.",
+    "√2 + √3 cannot be combined."
+   ],
+   "practice": {
+    "gen": "like_radicals"
+   }
+  },
+  {
+   "ref": "exe2.24",
+   "concepts": [
+    "c2_properties"
+   ],
+   "lesson": "l2.6",
+   "hints": [
+    "Opposite: add to make 0. Reciprocal: multiply to make 1.",
+    "To name a property, look at what moved: order (commutative), brackets (associative), or a number spread over a sum (distributive).",
+    "For a new operation like a * b = 2a + b, test with numbers: is 1 * 2 the same as 2 * 1?"
+   ],
+   "practice": {
+    "gen": "inverses"
+   }
+  },
+  {
+   "ref": "exe2.25",
+   "concepts": [
+    "c2_rounding"
+   ],
+   "lesson": "l2.8",
+   "hints": [
+    "Find the last digit you keep, then look at the next one: 5 or more rounds up.",
+    "Significant figures start at the first non-zero digit."
+   ],
+   "practice": {
+    "gen": "rounding"
+   }
+  },
+  {
+   "ref": "exe2.26",
+   "concepts": [
+    "c2_rounding"
+   ],
+   "lesson": "l2.8",
+   "hints": [
+    "Decide which place the answer should be rounded to before you start.",
+    "Keep extra digits while working; round only at the end."
+   ],
+   "practice": {
+    "gen": "rounding"
+   }
+  },
+  {
+   "ref": "exe2.27",
+   "concepts": [
+    "c2_bounds"
+   ],
+   "lesson": "l2.8",
+   "hints": [
+    "Find the unit it was rounded to.",
+    "Lower bound = value − half a unit; upper bound = value + half a unit."
+   ],
+   "practice": {
+    "gen": "bounds"
+   }
+  },
+  {
+   "ref": "exe2.28",
+   "concepts": [
+    "c2_bounds"
+   ],
+   "lesson": "l2.8",
+   "hints": [
+    "For the smallest possible sum or product, use both lower bounds. For the largest, both upper bounds.",
+    "For a difference, the largest is upper − lower, and the smallest is lower − upper."
+   ],
+   "practice": {
+    "gen": "bounds"
+   }
+  },
+  {
+   "ref": "exe2.29",
+   "concepts": [
+    "c2_scientific"
+   ],
+   "lesson": "l2.9",
+   "hints": [
+    "Move the point until one non-zero digit is in front of it.",
+    "Count the places moved: big numbers get +n, small numbers −n.",
+    "To multiply in standard form, multiply the front numbers and add the powers of 10."
+   ],
+   "practice": {
+    "gen": "scientific"
+   }
+  },
+  {
+   "ref": "exe2.30",
+   "concepts": [
+    "c2_rationalize"
+   ],
+   "lesson": "l2.9",
+   "hints": [
+    "Multiply top and bottom by the root on the bottom.",
+    "For a cube root like ∛2 on the bottom, multiply by ∛4 to make ∛8 = 2."
+   ],
+   "practice": {
+    "gen": "rationalize"
+   }
+  },
+  {
+   "ref": "exe2.31",
+   "concepts": [
+    "c2_rationalize"
+   ],
+   "lesson": "l2.9",
+   "hints": [
+    "For a bottom like a + √b, multiply top and bottom by a − √b.",
+    "The bottom becomes a² − b, with no root."
+   ],
+   "practice": {
+    "gen": "rationalize"
+   }
+  },
+  {
+   "ref": "exe2.32",
+   "concepts": [
+    "c2_application"
+   ],
+   "lesson": "l2.10",
+   "hints": [
+    "Largest equal pieces or groups that fit exactly: GCF.",
+    "Things happening together again: LCM.",
+    "Write both numbers as prime factors first."
+   ],
+   "practice": {
+    "gen": "gcf_lcm_word",
+    "stories": [
+     {
+      "text": "Two strings, {a} cm and {b} cm long, are cut into equal pieces as long as possible, with nothing left over. How long is each piece, in cm?",
+      "what": "gcf"
+     },
+     {
+      "text": "Two runners take {a} seconds and {b} seconds per lap. They start together. After how many seconds are they first together at the start again?",
+      "what": "lcm"
+     }
+    ]
+   }
+  },
+  {
+   "ref": "u2-review",
+   "concepts": [
+    "c2_division",
+    "c2_gcf",
+    "c2_lcm",
+    "c2_repeating",
+    "c2_irrational",
+    "c2_like_radicals",
+    "c2_exponents",
+    "c2_scientific"
+   ],
+   "lesson": "l2.11",
+   "hints": [
+    "Each question matches a section: whole numbers (2.1), fractions and decimals (2.2), roots (2.3), real numbers (2.4), word problems (2.5).",
+    "When a question mixes ideas, simplify one piece at a time.",
+    "Check answers with a quick estimate."
+   ],
+   "practice": {
+    "gen": "gcf_lcm"
+   }
+  }
+ ],
+ "errata": [],
+ "to_check": [
+  "Unit 2 page numbers come from a text-only read of the official PDF; some example numbers and the exact page of a few exercises may be off by one page. Check against the printed book.",
+  "Several Unit 2 examples have no number in the extracted text, so the app calls them \"Example, page N\". Add the number if the book prints one.",
+  "Activity 2.21 (around page 81) was not readable, so it is not in the book map yet.",
+  "Amharic in the glossary and concept notes (all marked draft)."
+ ]
+}

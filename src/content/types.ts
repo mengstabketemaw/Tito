@@ -3,7 +3,7 @@
 import type { GenParams } from "../engine/problems";
 import type { Misconception } from "../engine/diagnose";
 
-export type BookKind = "section" | "definition" | "example" | "activity" | "exercise" | "summary" | "review";
+export type BookKind = "section" | "definition" | "theorem" | "example" | "activity" | "exercise" | "summary" | "review";
 
 export interface BookItem {
   id: string;

@@ -1,0 +1,16 @@
+{
+ "id": "g9-math",
+ "title": "Grade 9 Mathematics",
+ "book": "Mathematics Student Textbook, Grade 9 (MoE, 2023)",
+ "units": [
+  {"num": 1, "title": "Further on Sets", "page": 1, "sections": [["1.1", "Sets and Elements", 2], ["1.2", "Set Description", 4], ["1.3", "The Notion of Sets", 7], ["1.4", "Operations on Sets", 12], ["1.5", "Application", 20]]},
+  {"num": 2, "title": "The Number System", "page": 27, "sections": [["2.1", "Revision on Natural Numbers and Integers", 28], ["2.2", "Rational Numbers", 45], ["2.3", "Irrational Numbers", 51], ["2.4", "Real Numbers", 61], ["2.5", "Application", 95]]},
+  {"num": 3, "title": "Solving Equations", "page": 105, "sections": [["3.1", "Revision on Linear Equation in One Variable", 106], ["3.2", "Systems of Linear Equations in Two Variables", 109], ["3.3", "Solving Non-linear Equations", 123], ["3.4", "Applications of Equations", 143]]},
+  {"num": 4, "title": "Solving Inequalities", "page": 151, "sections": [["4.1", "Revision on Linear Inequalities in One Variable", 152], ["4.2", "Systems of Linear Inequalities in Two Variables", 157], ["4.3", "Inequalities Involving Absolute Value", 166], ["4.4", "Quadratic Inequalities", 171], ["4.5", "Applications of Inequalities", 176]]},
+  {"num": 5, "title": "Introduction to Trigonometry", "page": 185, "sections": [["5.1", "Revision on Right-angled Triangles", 186], ["5.2", "Trigonometric Ratios", 190]]},
+  {"num": 6, "title": "Regular Polygons", "page": 207, "sections": [["6.1", "Sum of Interior Angles of a Convex Polygon", 208], ["6.2", "Sum of Exterior Angles of a Convex Polygon", 216], ["6.3", "Measures of Each Interior Angle and Exterior Angle of a Regular Polygon", 221], ["6.4", "Properties of Regular Polygons", 224]]},
+  {"num": 7, "title": "Congruency and Similarity", "page": 239, "sections": [["7.1", "Revision on Congruency of Triangles", 240], ["7.2", "Definition of Similar Figures", 245], ["7.3", "Theorems on Similar Plane Figures", 249], ["7.4", "Ratio of Perimeters of Similar Plane Figures", 259], ["7.5", "Ratio of Areas of Similar Plane Figures", 262], ["7.6", "Construction of Similar Plane Figure", 265], ["7.7", "Applications of Similarities", 267]]},
+  {"num": 8, "title": "Vectors in Two Dimensions", "page": 277, "sections": [["8.1", "Vector and Scalar Quantities", 279], ["8.2", "Representation of a Vector", 282], ["8.3", "Vectors Operations", 288], ["8.4", "Position Vector", 299], ["8.5", "Applications of Vectors in Two Dimensions", 303]]},
+  {"num": 9, "title": "Statistics and Probability", "page": 311, "sections": [["9.1", "Statistical Data", 313], ["9.2", "Probability", 346]]}
+ ]
+}

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { bookById, conceptById, lessonById, pack, sectionById, shortRef, slug } from "../pack";
+import { bookById, conceptById, lessonById, sectionById, shortRef, slug, unitOfSection } from "../pack";
 import { makeProblem, type GenParams, type Problem } from "../engine/problems";
 import { makeRng } from "../engine/rng";
 import type { SectionBlock } from "../content/types";
@@ -25,8 +25,9 @@ export function Reader({ id, block, onWord }: { id: string; block?: number; onWo
   const st = useStore();
   const [sel, setSel] = useState<Sel | null>(null);
   const [open, setOpen] = useState<Highlight | null>(null);
-  const idx = pack.sections.findIndex((s) => s.id === id);
-  const prev = pack.sections[idx - 1], nxt = pack.sections[idx + 1];
+  const unit = unitOfSection(id);
+  const idx = unit.sections.findIndex((s) => s.id === id);
+  const prev = unit.sections[idx - 1], nxt = unit.sections[idx + 1];
 
   useEffect(() => {
     if (block === undefined) { window.scrollTo({ top: 0 }); return; }
@@ -71,7 +72,7 @@ export function Reader({ id, block, onWord }: { id: string; block?: number; onWo
   return (
     <article className="reader">
       <header className="sec-head">
-        <button className="link back" onClick={() => go("home")}>← Unit {pack.unit.num}</button>
+        <button className="link back" onClick={() => go(`unit-${unit.unit.num}`)}>← Unit {unit.unit.num}: {unit.unit.title}</button>
         <p className="kicker">Section {sec.num} · pages {sec.pages[0]}–{sec.pages[1]}</p>
         <h1>{sec.title}</h1>
       </header>
