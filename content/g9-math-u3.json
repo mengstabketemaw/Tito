@@ -1,0 +1,700 @@
+{
+ "schema_version": 2,
+ "pack": {
+  "id": "g9-math",
+  "subject": "Mathematics",
+  "grade": 9,
+  "lang": "en",
+  "book": "Mathematics Student Textbook, Grade 9 (MoE, 2023)"
+ },
+ "unit": {
+  "id": "u3",
+  "num": 3,
+  "title": "Solving Equations",
+  "pages": [
+   105,
+   150
+  ],
+  "intro": "Equations are balances. This unit revises linear equations, then solves two equations at once, equations with x² and absolute value, and word problems.",
+  "outcomes": [
+   "Solve linear equations in one variable",
+   "Solve systems of two linear equations by substitution and elimination",
+   "Tell whether a system has one, no or infinitely many solutions",
+   "Solve quadratic equations by factoring and by the formula, and use the discriminant",
+   "Solve equations with absolute value",
+   "Use equations to solve word problems"
+  ]
+ },
+ "bookmap": [
+  {
+   "id": "s3.1",
+   "kind": "section",
+   "num": "3.1",
+   "section": null,
+   "topic": null,
+   "page": 106,
+   "label": "Section 3.1",
+   "title": "Revision on Linear Equation in One Variable"
+  },
+  {
+   "id": "s3.2",
+   "kind": "section",
+   "num": "3.2",
+   "section": null,
+   "topic": null,
+   "page": 109,
+   "label": "Section 3.2",
+   "title": "Systems of Linear Equations in Two Variables"
+  },
+  {
+   "id": "s3.3",
+   "kind": "section",
+   "num": "3.3",
+   "section": null,
+   "topic": null,
+   "page": 123,
+   "label": "Section 3.3",
+   "title": "Solving Non-linear Equations"
+  },
+  {
+   "id": "s3.4",
+   "kind": "section",
+   "num": "3.4",
+   "section": null,
+   "topic": null,
+   "page": 143,
+   "label": "Section 3.4",
+   "title": "Applications of Equations"
+  }
+ ],
+ "glossary": {
+  "solution": {
+   "simple_en": "a value that makes the equation true",
+   "example": "x = 4 is a solution of x + 1 = 5, because 4 + 1 = 5.",
+   "forms": [
+    "solution",
+    "solutions"
+   ],
+   "am": "መፍትሔ",
+   "am_status": "draft"
+  },
+  "variable": {
+   "simple_en": "a letter that stands for a number we don't know yet",
+   "example": "In 2x + 3 = 7, x is the variable.",
+   "forms": [
+    "variable",
+    "variables"
+   ],
+   "am": "ተለዋዋጭ",
+   "am_status": "draft"
+  },
+  "substitute": {
+   "simple_en": "put a value in place of a letter",
+   "example": "Substitute x = 2 into 3x: 3 × 2 = 6.",
+   "forms": [
+    "substitute",
+    "substituting",
+    "substitution"
+   ],
+   "am": "መተካት",
+   "am_status": "draft"
+  },
+  "eliminate": {
+   "simple_en": "remove; make disappear",
+   "example": "Add the two equations to eliminate y.",
+   "forms": [
+    "eliminate",
+    "elimination"
+   ],
+   "am": "ማስወገድ",
+   "am_status": "draft"
+  },
+  "simultaneous": {
+   "simple_en": "happening at the same time; true together",
+   "example": "Simultaneous equations must all be true for the same x and y.",
+   "forms": [
+    "simultaneous"
+   ],
+   "am": "በአንድ ጊዜ የሚሆኑ",
+   "am_status": "draft"
+  }
+ },
+ "concepts": [
+  {
+   "id": "c3_linear",
+   "term": "Linear equations in one variable",
+   "definition": "An equation like **ax + b = cx + d**. Do the same thing to both sides until x is alone: collect the x terms on one side and the numbers on the other, then divide.",
+   "page": 106,
+   "book_refs": [
+    "s3.1"
+   ],
+   "am": "በሁለቱም ወገን አንድ አይነት ስራ እየሰራን x ን ብቻውን እናስቀራለን።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c3_system",
+   "term": "Systems of two linear equations",
+   "definition": "Two equations in x and y that must both be true. Solve by **substitution** (solve one for a letter, put it in the other) or **elimination** (add or subtract the equations so one letter disappears).",
+   "page": 109,
+   "book_refs": [
+    "s3.2"
+   ],
+   "am": "ሁለቱንም equations የሚያሟሉ x እና y እንፈልጋለን፤ በ substitution ወይም በ elimination።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c3_system_kind",
+   "term": "How many solutions a system has",
+   "definition": "Each equation is a straight line. Lines that cross give **one** solution. Parallel lines give **none**. The same line twice gives **infinitely many**.",
+   "page": 109,
+   "book_refs": [
+    "s3.2"
+   ],
+   "am": "መስመሮቹ ከተቆራረጡ አንድ መፍትሔ፣ ትይዩ ከሆኑ ምንም፣ አንድ መስመር ከሆኑ ብዙ መፍትሔዎች።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c3_quadratic",
+   "term": "Quadratic equations",
+   "definition": "An equation with x² in it: **ax² + bx + c = 0** (a ≠ 0). Solve by factoring, by completing the square, or with the formula **x = (−b ± √(b² − 4ac)) / 2a**. It has at most two solutions.",
+   "page": 123,
+   "book_refs": [
+    "s3.3"
+   ],
+   "notation": "ax² + bx + c = 0",
+   "am": "x² ያለበት equation፤ በ factoring ወይም በ formula እንፈታዋለን። ቢበዛ ሁለት መፍትሔ አለው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c3_discriminant",
+   "term": "The discriminant",
+   "definition": "**D = b² − 4ac** tells how many real solutions ax² + bx + c = 0 has: D > 0 two, D = 0 one, D < 0 none.",
+   "page": 123,
+   "book_refs": [
+    "s3.3"
+   ],
+   "notation": "D = b² − 4ac",
+   "am": "D = b² − 4ac፤ D > 0 ሁለት፣ D = 0 አንድ፣ D < 0 ምንም መፍትሔ።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c3_abs_eq",
+   "term": "Equations with absolute value",
+   "definition": "**|A| = k** (k > 0) means A = k or A = −k, so there are usually two solutions. |A| = 0 means A = 0, and |A| = negative has no solution.",
+   "page": 123,
+   "book_refs": [
+    "s3.3"
+   ],
+   "am": "|A| = k ማለት A = k ወይም A = −k ማለት ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c3_apply",
+   "term": "Solving word problems with equations",
+   "definition": "Name the unknown with a letter, write the facts as an equation, solve it, and check the answer makes sense in the story (a length can't be negative).",
+   "page": 143,
+   "book_refs": [
+    "s3.4"
+   ],
+   "am": "ያልታወቀውን በፊደል እንሰይማለን፣ equation እንጽፋለን፣ እንፈታለን፣ መልሱን እናረጋግጣለን።",
+   "am_status": "draft"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s3.1",
+   "num": "3.1",
+   "title": "Revision on Linear Equation in One Variable",
+   "pages": [
+    106,
+    108
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "This unit's lessons follow the book's sections and pages. Links to its numbered definitions, examples and exercises will be added once the unit's pages have been checked."
+    },
+    {
+     "type": "para",
+     "text": "An equation is a balance: both sides have the same value. Whatever you do to one side, do to the other, and it stays balanced."
+    },
+    {
+     "type": "key",
+     "text": "To solve a **linear equation** like 5x − 3 = 2x + 9: collect the x terms on one side (3x − 3 = 9), the numbers on the other (3x = 12), then divide (x = 4). Check by putting x back in.",
+     "concept": "c3_linear"
+    },
+    {
+     "type": "try",
+     "lesson": "l3.1",
+     "text": "Practise: linear equations"
+    }
+   ]
+  },
+  {
+   "id": "s3.2",
+   "num": "3.2",
+   "title": "Systems of Linear Equations in Two Variables",
+   "pages": [
+    109,
+    122
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Sometimes there are two unknowns and two facts. Each fact is an equation, and we need the x and y that make **both** true at the same time."
+    },
+    {
+     "type": "key",
+     "text": "**Substitution:** solve one equation for one letter and put it into the other. **Elimination:** multiply the equations so one letter has the same number in front, then add or subtract to remove it.",
+     "concept": "c3_system"
+    },
+    {
+     "type": "para",
+     "text": "Example of our own: x + y = 10 and x − y = 4. Add them: 2x = 14, so x = 7, and then y = 3. Check: 7 + 3 = 10 and 7 − 3 = 4."
+    },
+    {
+     "type": "key",
+     "text": "Each equation is a line on a graph. Two lines can cross once (**one solution**), be parallel (**no solution**) or be the same line (**infinitely many solutions**).",
+     "concept": "c3_system_kind"
+    },
+    {
+     "type": "try",
+     "lesson": "l3.2",
+     "text": "Practise: systems of equations"
+    }
+   ]
+  },
+  {
+   "id": "s3.3",
+   "num": "3.3",
+   "title": "Solving Non-linear Equations",
+   "pages": [
+    123,
+    142
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Non-linear equations have x², or x inside an absolute value, or other shapes that are not straight lines. They can have more than one solution."
+    },
+    {
+     "type": "key",
+     "text": "A **quadratic equation** is ax² + bx + c = 0 with a ≠ 0. If the left side factors, use the rule: if a product is 0, one of the factors is 0.",
+     "concept": "c3_quadratic"
+    },
+    {
+     "type": "para",
+     "text": "x² − 5x + 6 = 0 factors as (x − 2)(x − 3) = 0, so x = 2 or x = 3. Find two numbers that multiply to c and add to b."
+    },
+    {
+     "type": "para",
+     "text": "When it doesn't factor easily, use the **quadratic formula**: x = (−b ± √(b² − 4ac)) / 2a. It comes from completing the square, and it always works."
+    },
+    {
+     "type": "key",
+     "text": "The **discriminant** D = b² − 4ac is the part under the root. D > 0: two real solutions. D = 0: one. D < 0: none.",
+     "concept": "c3_discriminant"
+    },
+    {
+     "type": "key",
+     "text": "**|A| = k** with k > 0 splits into two equations: A = k or A = −k.",
+     "concept": "c3_abs_eq"
+    },
+    {
+     "type": "try",
+     "lesson": "l3.3",
+     "text": "Practise: quadratic equations"
+    },
+    {
+     "type": "try",
+     "lesson": "l3.4",
+     "text": "Practise: absolute value equations"
+    }
+   ]
+  },
+  {
+   "id": "s3.4",
+   "num": "3.4",
+   "title": "Applications of Equations",
+   "pages": [
+    143,
+    150
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "To solve a word problem: name the unknown, write the facts as an equation, solve, and check the answer in the story.",
+     "concept": "c3_apply"
+    },
+    {
+     "type": "para",
+     "text": "Words to watch: \"sum\" means add, \"consecutive\" means one after another (n, n + 1, n + 2), \"twice\" means 2 ×. If the answer is a length, a number of people or an age, it can't be negative or a fraction."
+    },
+    {
+     "type": "try",
+     "lesson": "l3.5",
+     "text": "Practise: word problems"
+    },
+    {
+     "type": "try",
+     "lesson": "l3.6",
+     "text": "Unit 3 review: a bit of everything"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l3.1",
+   "title": "Linear equations",
+   "section": "s3.1",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c3_linear",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "Think of a market balance scale. On the left: 5 bags of sugar of unknown weight x, minus 3 kg. On the right: 2 bags plus 9 kg. Take 2 bags off **both** sides: 3x − 3 = 9. Add 3 kg to both sides: 3x = 12. Each bag is 4 kg."
+      },
+      {
+       "angle": "word",
+       "text": "Three moves, always the same:\n1. Move the x terms to one side (add or subtract them on both sides).\n2. Move the numbers to the other side.\n3. Divide by the number in front of x."
+      },
+      {
+       "angle": "contrast",
+       "text": "When a term crosses the = sign, its sign changes: 3x − 3 = 9 becomes 3x = 9 **+** 3. That's really \"add 3 to both sides\". Forgetting to change the sign is the most common mistake."
+      }
+     ],
+     "practice": {
+      "gen": "linear_eq"
+     },
+     "misconceptions": [
+      {
+       "id": "sign",
+       "detect": "num:sign",
+       "say": "Check the sign when a number moves to the other side: it changes from + to − (or − to +)."
+      },
+      {
+       "id": "flipped",
+       "detect": "num:flipped",
+       "say": "You divided the wrong way round. If 3x = 12, then x = 12 ÷ 3."
+      },
+      {
+       "id": "added_x",
+       "detect": "num:added_x",
+       "say": "To collect the x terms, **subtract** the x term from both sides, don't add it."
+      }
+     ],
+     "title": "Solving ax + b = cx + d"
+    }
+   ]
+  },
+  {
+   "id": "l3.2",
+   "title": "Systems of equations",
+   "section": "s3.2",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c3_system",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "2 coffees and 1 bread cost 50 birr. 1 coffee and 1 bread cost 35 birr. Subtract the second from the first: 1 coffee costs **15 birr**. Then the bread is 35 − 15 = **20 birr**.\n\nThat's elimination: subtracting removed the bread."
+      },
+      {
+       "angle": "word",
+       "text": "Elimination: make one letter have the same number in front in both equations (multiply if you need to). Then subtract (or add, if the signs are opposite). One letter disappears; solve for the other, then substitute back."
+      },
+      {
+       "angle": "contrast",
+       "text": "Substitution works well when one letter is already alone or has a 1 in front: from x − y = 0 you get x = y. Put that into the other equation and solve."
+      }
+     ],
+     "practice": {
+      "gen": "system_eq"
+     },
+     "misconceptions": [
+      {
+       "id": "swapped",
+       "detect": "fields:swapped",
+       "say": "You swapped x and y. Check which letter each number belongs to."
+      }
+     ],
+     "title": "Solving a system"
+    },
+    {
+     "kind": "concept",
+     "concept": "c3_system_kind",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "Draw each equation as a line. Two lines that cross meet at **one** point. Parallel lines **never** meet. If both equations are really the same line, they meet **everywhere**."
+      },
+      {
+       "angle": "word",
+       "text": "Compare the two equations. If the second left side is k times the first left side, the lines are parallel. Then: is the right side also k times? Same line, infinitely many. Not k times? No solution."
+      }
+     ],
+     "practice": {
+      "gen": "system_kind"
+     },
+     "misconceptions": [
+      {
+       "id": "said_one",
+       "detect": "pick:said_one",
+       "say": "Look again: is the second left side a multiple of the first? Then the lines are parallel and can't cross just once."
+      },
+      {
+       "id": "said_none",
+       "detect": "pick:said_none",
+       "say": "Compare the right sides too: if they are in the same ratio, the two equations are the same line."
+      },
+      {
+       "id": "said_many",
+       "detect": "pick:said_many",
+       "say": "For infinitely many solutions the whole second equation must be a multiple of the first, right side included."
+      }
+     ],
+     "title": "One, none or infinitely many?"
+    }
+   ]
+  },
+  {
+   "id": "l3.3",
+   "title": "Quadratic equations",
+   "section": "s3.3",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c3_quadratic",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "For x² + bx + c = 0, find two numbers that **multiply to c** and **add to b**. For x² − 5x + 6: they are −2 and −3. So (x − 2)(x − 3) = 0.\n\nIf a product is 0, one factor must be 0: x = 2 or x = 3."
+      },
+      {
+       "angle": "contrast",
+       "text": "Watch the signs. The numbers you find are −2 and −3, but the **solutions** are +2 and +3, because x − 2 = 0 means x = 2."
+      },
+      {
+       "angle": "everyday",
+       "text": "A square table top has an area of 49 dm². Its side is 7 dm, because 7 × 7 = 49. But the equation x² = 49 has **two** solutions, 7 and −7, since (−7) × (−7) = 49 too. A length can't be negative, so the story keeps 7. Quadratics often have two answers."
+      }
+     ],
+     "practice": {
+      "gen": "quad_factor"
+     },
+     "misconceptions": [
+      {
+       "id": "signs",
+       "detect": "fields:signs",
+       "say": "Check the signs: if (x − 3) = 0 then x = +3, not −3."
+      }
+     ],
+     "title": "Solving by factoring"
+    },
+    {
+     "kind": "concept",
+     "concept": "c3_quadratic",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "The quadratic formula works for every ax² + bx + c = 0:\n\nx = (−b ± √(b² − 4ac)) / 2a\n\nWork out b² − 4ac first, take its square root, then do the + version and the − version."
+      },
+      {
+       "angle": "story",
+       "text": "For 2x² + x − 3 = 0: a = 2, b = 1, c = −3. b² − 4ac = 1 + 24 = 25, √25 = 5. x = (−1 + 5)/4 = 1 or x = (−1 − 5)/4 = −3/2."
+      }
+     ],
+     "practice": {
+      "gen": "quad_factor",
+      "leading": true
+     },
+     "misconceptions": [
+      {
+       "id": "signs",
+       "detect": "fields:signs",
+       "say": "Check the signs: the formula starts with −b."
+      }
+     ],
+     "title": "The quadratic formula"
+    },
+    {
+     "kind": "concept",
+     "concept": "c3_discriminant",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Before solving, look under the root: D = b² − 4ac.\nD > 0: you can take its root, and ± gives two different answers.\nD = 0: ± 0 gives the same answer twice: one solution.\nD < 0: no real square root, so no real solution."
+      },
+      {
+       "angle": "visual",
+       "text": "The graph of y = ax² + bx + c is a U (or upside-down U). D tells you how often it touches the x-axis: twice, once (just touching) or never."
+      }
+     ],
+     "practice": {
+      "gen": "discriminant"
+     },
+     "misconceptions": [
+      {
+       "id": "said_two",
+       "detect": "pick:said_two",
+       "say": "Work out D = b² − 4ac carefully. Is it really positive? D = {D}."
+      },
+      {
+       "id": "said_one",
+       "detect": "pick:said_one",
+       "say": "One solution needs D = 0 exactly. Here D = {D}."
+      },
+      {
+       "id": "said_none",
+       "detect": "pick:said_none",
+       "say": "No solution needs D < 0. Here D = {D}."
+      }
+     ],
+     "title": "How many solutions?"
+    }
+   ]
+  },
+  {
+   "id": "l3.4",
+   "title": "Absolute value equations",
+   "section": "s3.3",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c3_abs_eq",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "\"I live 3 km from school.\" You could be 3 km east or 3 km west: two places. |x − school| = 3 has two answers."
+      },
+      {
+       "angle": "word",
+       "text": "|A| = k (with k > 0) splits into **two** equations: A = k and A = −k. Solve both.\n\n|2x − 1| = 5: 2x − 1 = 5 gives x = 3, and 2x − 1 = −5 gives x = −2."
+      }
+     ],
+     "practice": {
+      "gen": "abs_eq"
+     },
+     "misconceptions": [],
+     "title": "Solving |ax + b| = c"
+    }
+   ]
+  },
+  {
+   "id": "l3.5",
+   "title": "Word problems",
+   "section": "s3.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c3_apply",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "1. Name the unknown: \"let n be ...\".\n2. Turn each sentence into maths.\n3. Solve.\n4. Check the answer in the story, and throw away answers that can't happen (negative lengths)."
+      },
+      {
+       "angle": "story",
+       "text": "Three consecutive numbers add up to 48. Call the smallest n: n + (n + 1) + (n + 2) = 48, so 3n + 3 = 48, 3n = 45, n = 15. The numbers are 15, 16, 17. Check: 15 + 16 + 17 = 48. ✓"
+      }
+     ],
+     "practice": {
+      "gen": "eq_word",
+      "stories": [
+       {
+        "text": "The sum of {k} consecutive whole numbers is {sum}. What is the smallest of them?",
+        "kind": "consecutive"
+       },
+       {
+        "text": "A mother is {m} times as old as her son. In {y} years, their ages will add up to {s}. How old is the son now?",
+        "kind": "age"
+       },
+       {
+        "text": "A garden is {d} m longer than it is wide, and its area is {A} m². How wide is it, in metres?",
+        "kind": "rectangle"
+       },
+       {
+        "text": "Tickets to a school play cost {a} birr for adults and {s} birr for students. {n} people came and paid {T} birr in total. How many adults and how many students came?",
+        "kind": "tickets"
+       }
+      ]
+     },
+     "misconceptions": [
+      {
+       "id": "divided",
+       "detect": "num:divided",
+       "say": "Dividing the total by the count gives the middle number, not the smallest. Write the numbers as n, n + 1, ..."
+      },
+      {
+       "id": "forgot_years",
+       "detect": "num:forgot_years",
+       "say": "Remember both people get older: add the years to **both** ages."
+      },
+      {
+       "id": "length",
+       "detect": "num:length",
+       "say": "That's the length. The question asks for the width."
+      },
+      {
+       "id": "swapped",
+       "detect": "fields:swapped",
+       "say": "You swapped adults and students. Which group pays more?"
+      }
+     ],
+     "title": "From words to equations"
+    }
+   ]
+  },
+  {
+   "id": "l3.6",
+   "title": "Unit 3 review",
+   "section": "s3.4",
+   "blocks": [
+    {
+     "kind": "mixed",
+     "title": "Equations mix",
+     "count": 6,
+     "practice": [
+      {
+       "gen": "linear_eq"
+      },
+      {
+       "gen": "system_eq"
+      },
+      {
+       "gen": "quad_factor"
+      },
+      {
+       "gen": "discriminant"
+      },
+      {
+       "gen": "abs_eq"
+      },
+      {
+       "gen": "system_kind"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [],
+ "errata": [],
+ "to_check": [
+  "This unit's numbered definitions, examples and exercises are not linked yet: the book's pages for this unit could not be read here. Section titles and start pages come from the book's contents page.",
+  "Check that the lessons follow the book's methods and wording for each section.",
+  "Amharic in the glossary and concept notes (all marked draft)."
+ ]
+}

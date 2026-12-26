@@ -1,0 +1,532 @@
+{
+ "schema_version": 2,
+ "pack": {
+  "id": "g9-math",
+  "subject": "Mathematics",
+  "grade": 9,
+  "lang": "en",
+  "book": "Mathematics Student Textbook, Grade 9 (MoE, 2023)"
+ },
+ "unit": {
+  "id": "u4",
+  "num": 4,
+  "title": "Solving Inequalities",
+  "pages": [
+   151,
+   184
+  ],
+  "intro": "Inequalities say which side is bigger. This unit solves linear, absolute value and quadratic inequalities, systems of inequalities, and word problems with \"at most\" and \"at least\".",
+  "outcomes": [
+   "Solve linear inequalities and write the answer as an interval",
+   "Check points against a system of linear inequalities",
+   "Solve inequalities involving absolute value",
+   "Solve quadratic inequalities",
+   "Use inequalities in word problems"
+  ]
+ },
+ "bookmap": [
+  {
+   "id": "s4.1",
+   "kind": "section",
+   "num": "4.1",
+   "section": null,
+   "topic": null,
+   "page": 152,
+   "label": "Section 4.1",
+   "title": "Revision on Linear Inequalities in One Variable"
+  },
+  {
+   "id": "s4.2",
+   "kind": "section",
+   "num": "4.2",
+   "section": null,
+   "topic": null,
+   "page": 157,
+   "label": "Section 4.2",
+   "title": "Systems of Linear Inequalities in Two Variables"
+  },
+  {
+   "id": "s4.3",
+   "kind": "section",
+   "num": "4.3",
+   "section": null,
+   "topic": null,
+   "page": 166,
+   "label": "Section 4.3",
+   "title": "Inequalities Involving Absolute Value"
+  },
+  {
+   "id": "s4.4",
+   "kind": "section",
+   "num": "4.4",
+   "section": null,
+   "topic": null,
+   "page": 171,
+   "label": "Section 4.4",
+   "title": "Quadratic Inequalities"
+  },
+  {
+   "id": "s4.5",
+   "kind": "section",
+   "num": "4.5",
+   "section": null,
+   "topic": null,
+   "page": 176,
+   "label": "Section 4.5",
+   "title": "Applications of Inequalities"
+  }
+ ],
+ "glossary": {
+  "inequality": {
+   "simple_en": "a statement that one side is bigger or smaller than the other",
+   "example": "x + 2 > 5 is an inequality.",
+   "forms": [
+    "inequality",
+    "inequalities"
+   ],
+   "am": "እኩል አለመሆን",
+   "am_status": "draft"
+  }
+ },
+ "concepts": [
+  {
+   "id": "c4_linear",
+   "term": "Linear inequalities",
+   "definition": "Solve **ax + b < c** like an equation, with one extra rule: when you multiply or divide both sides by a **negative** number, **flip** the inequality sign. The answer is an interval.",
+   "page": 152,
+   "book_refs": [
+    "s4.1"
+   ],
+   "am": "በአሉታዊ ቁጥር ስናባዛ ወይም ስንካፍል ምልክቱ ይገለበጣል።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c4_system",
+   "term": "Systems of linear inequalities",
+   "definition": "Each inequality like y > 2x + 1 is a half of the plane on one side of a line. A solution of the system is a point in **all** the halves at once: it must make every inequality true.",
+   "page": 157,
+   "book_refs": [
+    "s4.2"
+   ],
+   "am": "መፍትሔው ሁሉንም inequalities የሚያሟላ ነጥብ ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c4_abs",
+   "term": "Inequalities with absolute value",
+   "definition": "|x − m| is the distance from x to m. **|x − m| < k** means x is within k of m: m − k < x < m + k. **|x − m| > k** means x is further than k: x < m − k or x > m + k.",
+   "page": 166,
+   "book_refs": [
+    "s4.3"
+   ],
+   "am": "|x − m| < k ማለት x ከ m በ k ርቀት ውስጥ ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c4_quad",
+   "term": "Quadratic inequalities",
+   "definition": "To solve x² + bx + c < 0, find the roots. For a U-shaped graph (x² positive), the expression is negative **between** the roots and positive **outside** them.",
+   "page": 171,
+   "book_refs": [
+    "s4.4"
+   ],
+   "am": "ሥሮቹን እናገኛለን፤ በሥሮቹ መካከል አሉታዊ፣ ከውጭ አዎንታዊ ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c4_apply",
+   "term": "Using inequalities",
+   "definition": "Words like **at most** (≤), **at least** (≥), **no more than** (≤) and **more than** (>) turn a story into an inequality. The answer is often the largest or smallest whole number that works.",
+   "page": 176,
+   "book_refs": [
+    "s4.5"
+   ],
+   "am": "\"ቢበዛ\" ≤፣ \"ቢያንስ\" ≥ ነው።",
+   "am_status": "draft"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s4.1",
+   "num": "4.1",
+   "title": "Revision on Linear Inequalities in One Variable",
+   "pages": [
+    152,
+    156
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "This unit's lessons follow the book's sections and pages. Links to its numbered definitions, examples and exercises will be added once the unit's pages have been checked."
+    },
+    {
+     "type": "para",
+     "text": "An inequality compares two sides with <, ≤, > or ≥. Instead of one answer, it usually has a whole interval of answers."
+    },
+    {
+     "type": "key",
+     "text": "Solve a linear inequality like an equation, but **flip the sign** when you multiply or divide by a negative number. −2x < 6 becomes x > −3.",
+     "concept": "c4_linear"
+    },
+    {
+     "type": "para",
+     "text": "Why flip? 2 < 3, but −2 > −3: multiplying by −1 swaps the order on the number line."
+    },
+    {
+     "type": "try",
+     "lesson": "l4.1",
+     "text": "Practise: linear inequalities"
+    }
+   ]
+  },
+  {
+   "id": "s4.2",
+   "num": "4.2",
+   "title": "Systems of Linear Inequalities in Two Variables",
+   "pages": [
+    157,
+    165
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "An inequality like y > 2x + 1 is true for every point **above** the line y = 2x + 1. A system of inequalities is true where all the regions overlap.",
+     "concept": "c4_system"
+    },
+    {
+     "type": "para",
+     "text": "To test a point, put its x and y into every inequality. It is a solution only if all of them are true. On a graph, a solid line means the line itself is included (≤ or ≥); a dashed line means it is not."
+    },
+    {
+     "type": "try",
+     "lesson": "l4.2",
+     "text": "Practise: systems of inequalities"
+    }
+   ]
+  },
+  {
+   "id": "s4.3",
+   "num": "4.3",
+   "title": "Inequalities Involving Absolute Value",
+   "pages": [
+    166,
+    170
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "**|x − m| < k** means x is less than k away from m: m − k < x < m + k. **|x − m| > k** means x is more than k away: x < m − k or x > m + k.",
+     "concept": "c4_abs"
+    },
+    {
+     "type": "para",
+     "text": "Think distance on the number line. \"Less than\" keeps you close (one interval in the middle). \"More than\" sends you far away (two pieces going out)."
+    },
+    {
+     "type": "try",
+     "lesson": "l4.3",
+     "text": "Practise: absolute value inequalities"
+    }
+   ]
+  },
+  {
+   "id": "s4.4",
+   "num": "4.4",
+   "title": "Quadratic Inequalities",
+   "pages": [
+    171,
+    175
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "To solve x² + bx + c < 0 (or > 0): factor to find the roots, then use the shape. The U-shaped graph is below 0 between the roots and above 0 outside them.",
+     "concept": "c4_quad"
+    },
+    {
+     "type": "para",
+     "text": "You can also use a sign table: mark the roots on a number line and test one number in each part."
+    },
+    {
+     "type": "try",
+     "lesson": "l4.4",
+     "text": "Practise: quadratic inequalities"
+    }
+   ]
+  },
+  {
+   "id": "s4.5",
+   "num": "4.5",
+   "title": "Applications of Inequalities",
+   "pages": [
+    176,
+    184
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "Turn the words into a sign: **at most** or **no more than** is ≤, **at least** is ≥, **more than** is >, **less than** is <.",
+     "concept": "c4_apply"
+    },
+    {
+     "type": "try",
+     "lesson": "l4.5",
+     "text": "Practise: word problems"
+    },
+    {
+     "type": "try",
+     "lesson": "l4.6",
+     "text": "Unit 4 review: a bit of everything"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l4.1",
+   "title": "Linear inequalities",
+   "section": "s4.1",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c4_linear",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Same moves as an equation, one new rule: multiply or divide by a **negative** number and the sign **flips**.\n\n−3x + 2 ≥ 11 → −3x ≥ 9 → x **≤** −3."
+      },
+      {
+       "angle": "everyday",
+       "text": "Temperatures: −2 °C is warmer than −5 °C, so −2 > −5. But 2 < 5. Putting a minus on both sides swapped which one is bigger. That's why dividing by a negative flips the sign."
+      },
+      {
+       "angle": "visual",
+       "text": "On the number line, x > 3 is everything to the **right** of 3 with an open dot at 3: the interval (3, ∞). x ≤ 3 is everything to the left, with a filled dot: (−∞, 3]."
+      }
+     ],
+     "practice": {
+      "gen": "linear_ineq"
+     },
+     "misconceptions": [
+      {
+       "id": "no_flip",
+       "detect": "pick:no_flip",
+       "say": "You divided by a negative number, so the inequality sign must flip."
+      },
+      {
+       "id": "end",
+       "detect": "pick:end",
+       "say": "Check the end point: < or > gives a round bracket, ≤ or ≥ a square one."
+      }
+     ],
+     "title": "Solving linear inequalities"
+    }
+   ]
+  },
+  {
+   "id": "l4.2",
+   "title": "Systems of inequalities",
+   "section": "s4.2",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c4_system",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "To check a point (x, y): put the numbers into **each** inequality. If every one is true, the point is a solution. If even one is false, it is not."
+      },
+      {
+       "angle": "visual",
+       "text": "Each inequality shades one side of its line. The solutions are where all the shadings overlap."
+      }
+     ],
+     "practice": {
+      "gen": "ineq_point"
+     },
+     "misconceptions": [
+      {
+       "id": "fails_one",
+       "detect": "pick:fails_one",
+       "say": "That point fails one of the inequalities. Test it in each one."
+      }
+     ],
+     "title": "Testing points"
+    }
+   ]
+  },
+  {
+   "id": "l4.3",
+   "title": "Absolute value inequalities",
+   "section": "s4.3",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c4_abs",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "A school rule: arrive within 10 minutes of 8:00. |t − 8:00| ≤ 10 min means from 7:50 to 8:10: one block in the middle.\n\nFar away instead: |t − 8:00| > 10 min means before 7:50 **or** after 8:10: two pieces."
+      },
+      {
+       "angle": "word",
+       "text": "|x − m| < k → m − k < x < m + k (one interval).\n|x − m| > k → x < m − k or x > m + k (two intervals joined with ∪).\n\nFind m first: |x + 2| is |x − (−2)|, so m = −2."
+      }
+     ],
+     "practice": {
+      "gen": "abs_ineq"
+     },
+     "misconceptions": [
+      {
+       "id": "wrong_side",
+       "detect": "pick:wrong_side",
+       "say": "Less than k means close to the centre (one interval in the middle). More than k means far away (two pieces)."
+      },
+      {
+       "id": "forgot_center",
+       "detect": "pick:forgot_center",
+       "say": "Find the centre first: |x − m| is the distance from m, not from 0."
+      },
+      {
+       "id": "end",
+       "detect": "pick:end",
+       "say": "Check the end points: ≤ and ≥ include them, < and > don't."
+      }
+     ],
+     "title": "Distance inequalities"
+    }
+   ]
+  },
+  {
+   "id": "l4.4",
+   "title": "Quadratic inequalities",
+   "section": "s4.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c4_quad",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "Picture y = (x − 1)(x − 4): a U-shape crossing the x-axis at 1 and 4. Between 1 and 4 the U dips **below** the axis (negative). Outside, it is **above** (positive)."
+      },
+      {
+       "angle": "word",
+       "text": "1. Factor to find the two roots.\n2. For x² + ... (positive x²): **< 0** means between the roots, **> 0** means outside them.\n3. Use square brackets if the sign has \"or equal\"."
+      }
+     ],
+     "practice": {
+      "gen": "quad_ineq"
+     },
+     "misconceptions": [
+      {
+       "id": "wrong_side",
+       "detect": "pick:wrong_side",
+       "say": "Think of the U-shape: it is below 0 between the roots and above 0 outside."
+      },
+      {
+       "id": "signs",
+       "detect": "pick:signs",
+       "say": "Check the roots: (x − 3) = 0 gives x = +3."
+      },
+      {
+       "id": "end",
+       "detect": "pick:end",
+       "say": "Check the end points: ≤ and ≥ include the roots, < and > don't."
+      }
+     ],
+     "title": "Solving quadratic inequalities"
+    }
+   ]
+  },
+  {
+   "id": "l4.5",
+   "title": "Word problems with inequalities",
+   "section": "s4.5",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c4_apply",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "A taxi charges 30 birr to start plus 10 birr per km. You have 125 birr. 30 + 10n ≤ 125, so 10n ≤ 95 and n ≤ 9.5. You can't pay for half a km, so at most **9 km**."
+      },
+      {
+       "angle": "word",
+       "text": "Write the cost (or total) with the unknown, put the right sign (at most ≤, at least ≥), solve, then pick the whole number that fits."
+      }
+     ],
+     "practice": {
+      "gen": "ineq_word",
+      "stories": [
+       {
+        "text": "A taxi charges {f} birr to start plus {r} birr per km. You have {b} birr. At most how many whole kilometres can you ride?",
+        "unit": "km"
+       },
+       {
+        "text": "A phone plan costs {f} birr a month plus {r} birr per GB of data. Sara can spend at most {b} birr this month. How many whole GB can she buy at most?",
+        "unit": "GB"
+       },
+       {
+        "text": "A school trip costs {f} birr for the bus plus {r} birr per student, and the budget is {b} birr. At most how many students can go?",
+        "unit": "students"
+       }
+      ]
+     },
+     "misconceptions": [
+      {
+       "id": "no_fixed",
+       "detect": "num:no_fixed",
+       "say": "Don't forget the fixed starting cost: take it away from the budget first."
+      },
+      {
+       "id": "rounded_up",
+       "detect": "num:rounded_up",
+       "say": "Rounding up would go over the budget. Take the whole number that still fits."
+      }
+     ],
+     "title": "From words to inequalities"
+    }
+   ]
+  },
+  {
+   "id": "l4.6",
+   "title": "Unit 4 review",
+   "section": "s4.5",
+   "blocks": [
+    {
+     "kind": "mixed",
+     "title": "Inequalities mix",
+     "count": 6,
+     "practice": [
+      {
+       "gen": "linear_ineq"
+      },
+      {
+       "gen": "abs_ineq"
+      },
+      {
+       "gen": "quad_ineq"
+      },
+      {
+       "gen": "ineq_point"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [],
+ "errata": [],
+ "to_check": [
+  "This unit's numbered definitions, examples and exercises are not linked yet: the book's pages for this unit could not be read here. Section titles and start pages come from the book's contents page.",
+  "Check that the lessons follow the book's methods and wording for each section.",
+  "Amharic in the glossary and concept notes (all marked draft)."
+ ]
+}

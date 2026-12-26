@@ -63,7 +63,7 @@ export function Home() {
               {u.pack ? (
                 <>
                   <span className="bar"><i style={{ width: `${ls.length ? (100 * d) / ls.length : 0}%` }} /></span>
-                  <span className="sec-meta">{d} of {ls.length} lessons</span>
+                  <span className="sec-meta">{d} of {ls.length} lessons{u.pack.bookmap.every((b) => b.kind === "section") ? " · book numbers coming" : ""}</span>
                 </>
               ) : (
                 <span className="sec-meta wide">Coming soon · {u.sections.map((s) => s[1]).join(" · ")}</span>

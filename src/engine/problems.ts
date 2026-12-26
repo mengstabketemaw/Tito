@@ -8,6 +8,7 @@ import {
 import { int, pick, range, shuffle, makeRng, type Rng } from "./rng";
 import * as P from "./props";
 import { NUMBER_GENERATORS } from "./numbers";
+import { ALGEBRA_GENERATORS } from "./algebra";
 
 export interface Step { text: string; ok?: boolean }
 
@@ -518,6 +519,7 @@ function genBank(r: Rng, p: GenParams): Problem {
 
 export const GENERATORS: Record<string, (r: Rng, p: GenParams) => Problem> = {
   ...NUMBER_GENERATORS,
+  ...ALGEBRA_GENERATORS,
   sets: genSets,
   cartesian: genCartesian,
   cartesian_count: (r) => genCartesianCount(r),

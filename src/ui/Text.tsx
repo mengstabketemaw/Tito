@@ -8,7 +8,7 @@ import type { Highlight } from "../store";
 interface Run { text: string; b?: boolean; i?: boolean }
 
 /** Show a minus sign, not a hyphen, in front of numbers: "-5" -> "−5". */
-const minus = (s: string) => s.replace(/(^|[\s(\[{|,=<>≤≥×+÷])-(?=[\d√.π])/g, "$1−");
+const minus = (s: string) => s.replace(/(^|[\s(\[{|,=<>≤≥×+÷/])-(?=[\d√.π])/g, "$1−");
 
 export function runs(src: string): Run[] {
   src = minus(src);

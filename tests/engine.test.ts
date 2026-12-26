@@ -96,6 +96,11 @@ const SPECS = [
     "repeating_to_fraction", "classify_number", "sqrt_eval", "simplify_radical", "like_radicals", "multiply_radicals", "compare_roots",
     "absolute", "exponents", "rounding", "bounds", "scientific", "rationalize", "inverses", "intervals"].map((gen) => ({ gen })),
   { gen: "gcf_lcm" },
+  ...["linear_eq", "system_eq", "system_kind", "discriminant", "abs_eq", "linear_ineq", "abs_ineq", "quad_ineq", "ineq_point"].map((gen) => ({ gen })),
+  { gen: "quad_factor" },
+  { gen: "ineq_word", stories: [{ text: "{f} {r} {b}", unit: "km" }] },
+  { gen: "quad_factor", leading: true },
+  { gen: "eq_word", stories: [{ text: "{k} {sum}", kind: "consecutive" }, { text: "{m} {y} {s}", kind: "age" }, { text: "{d} {A}", kind: "rectangle" }, { text: "{a} {s} {n} {T}", kind: "tickets" }] },
   { gen: "gcf_lcm_word", stories: [{ text: "{a} and {b}", what: "gcf" }, { text: "{a} or {b}", what: "lcm" }] },
 ];
 
