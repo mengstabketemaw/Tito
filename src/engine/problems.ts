@@ -185,7 +185,7 @@ function genCartesianCount(r: Rng): Problem {
 // Membership (section 1.1)
 function genMember(r: Rng): Problem {
   const p = P.randomFinite(r, 3, 7);
-  const els = P.elements(p);
+  const els = P.elements(p) as number[];
   const inside = r() < 0.5;
   const top = p.hi ? p.hi.v : p.m ?? 20;
   let x: number;
