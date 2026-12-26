@@ -45,3 +45,64 @@ export function Polygon({ n, diagonals, allDiagonals, radius }: { n: number; dia
     </figure>
   );
 }
+
+export interface Arrow { from: [number, number]; to: [number, number]; label?: string; tone?: "blue" | "coral" | "sun" }
+
+/** A coordinate plane with vectors drawn as arrows. */
+export function Plane({ arrows, size = 6 }: { arrows: Arrow[]; size?: number }) {
+  const S = 34, W = size * 2 * S, c = (v: number) => W / 2 + v * S, cy = (v: number) => W / 2 - v * S;
+  const ticks = Array.from({ length: size * 2 + 1 }, (_, i) => i - size);
+  const color = { blue: "var(--blue-ink)", coral: "var(--coral)", sun: "#c98f00" };
+  return (
+    <figure className="geo plane">
+      <svg viewBox={`-10 -10 ${W + 20} ${W + 20}`} role="img" aria-label={arrows.map((a) => `${a.label ?? "arrow"} from (${a.from}) to (${a.to})`).join("; ")}>
+        <defs>
+          {Object.entries(color).map(([k, v]) => (
+            <marker key={k} id={`tip-${k}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+              <path d="M0,0 L10,5 L0,10 z" fill={v} />
+            </marker>
+          ))}
+        </defs>
+        {ticks.map((t) => <line key={`v${t}`} x1={c(t)} y1={0} x2={c(t)} y2={W} className={t ? "gridline" : "axis"} />)}
+        {ticks.map((t) => <line key={`h${t}`} x1={0} y1={cy(t)} x2={W} y2={cy(t)} className={t ? "gridline" : "axis"} />)}
+        {arrows.map((a, i) => {
+          const tone = a.tone ?? "blue";
+          const dx = c(a.to[0]) - c(a.from[0]), dy = cy(a.to[1]) - cy(a.from[1]), len = Math.hypot(dx, dy) || 1;
+          const mx = (c(a.from[0]) + c(a.to[0])) / 2 + (dy / len) * 16, my = (cy(a.from[1]) + cy(a.to[1])) / 2 - (dx / len) * 16;
+          return (
+            <g key={i}>
+              <line x1={c(a.from[0])} y1={cy(a.from[1])} x2={c(a.to[0])} y2={cy(a.to[1])} stroke={color[tone]} strokeWidth={4} markerEnd={`url(#tip-${tone})`} />
+              {a.label && <text x={mx} y={my + 6} textAnchor="middle" className="lab" style={{ fill: color[tone] }}>{a.label}</text>}
+            </g>
+          );
+        })}
+      </svg>
+    </figure>
+  );
+}
+
+/** Two similar triangles, the second scaled by k, with side labels. */
+export function Similar({ small, big }: { small: [string, string, string]; big: [string, string, string] }) {
+  const P = [[0, 0], [4, 0], [1, 3]] as const;
+  const draw = (k: number, ox: number, labels: [string, string, string]) => {
+    const pts = P.map(([x, y]) => [ox + x * 26 * k, 150 - y * 26 * k]);
+    const mid = (i: number, j: number) => [(pts[i][0] + pts[j][0]) / 2, (pts[i][1] + pts[j][1]) / 2];
+    const [m0, m1, m2] = [mid(0, 1), mid(1, 2), mid(2, 0)];
+    return (
+      <g>
+        <polygon points={pts.map((p) => p.join(",")).join(" ")} className="shape" />
+        <text x={m0[0]} y={m0[1] + 22} textAnchor="middle" className="lab">{labels[0]}</text>
+        <text x={m1[0] + 10} y={m1[1]} className="lab">{labels[1]}</text>
+        <text x={m2[0] - 10} y={m2[1]} textAnchor="end" className="lab">{labels[2]}</text>
+      </g>
+    );
+  };
+  return (
+    <figure className="geo">
+      <svg viewBox="0 0 420 180" role="img" aria-label={`Similar triangles with sides ${small.join(", ")} and ${big.join(", ")}`}>
+        {draw(1, 30, small)}
+        {draw(1.6, 190, big)}
+      </svg>
+    </figure>
+  );
+}

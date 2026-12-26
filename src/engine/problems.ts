@@ -10,6 +10,7 @@ import * as P from "./props";
 import { NUMBER_GENERATORS } from "./numbers";
 import { ALGEBRA_GENERATORS } from "./algebra";
 import { GEOMETRY_GENERATORS } from "./geometry";
+import { MORE_GENERATORS } from "./more";
 
 export interface Step { text: string; ok?: boolean }
 
@@ -524,6 +525,7 @@ export const GENERATORS: Record<string, (r: Rng, p: GenParams) => Problem> = {
   ...NUMBER_GENERATORS,
   ...ALGEBRA_GENERATORS,
   ...GEOMETRY_GENERATORS,
+  ...MORE_GENERATORS,
   sets: genSets,
   cartesian: genCartesian,
   cartesian_count: (r) => genCartesianCount(r),

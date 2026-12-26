@@ -1,0 +1,581 @@
+{
+ "schema_version": 2,
+ "pack": {
+  "id": "g9-math",
+  "subject": "Mathematics",
+  "grade": 9,
+  "lang": "en",
+  "book": "Mathematics Student Textbook, Grade 9 (MoE, 2023)"
+ },
+ "unit": {
+  "id": "u7",
+  "num": 7,
+  "title": "Congruency and Similarity",
+  "pages": [
+   239,
+   276
+  ],
+  "intro": "Same shape and same size, or same shape at a different size. This unit revises congruent triangles and shows how similar figures let you find lengths, perimeters and areas you can't measure directly.",
+  "outcomes": [
+   "Prove triangles congruent with SSS, SAS, ASA or RHS",
+   "Recognise similar figures and find their scale factor",
+   "Find missing sides of similar triangles",
+   "Use the ratios k and k² for perimeters and areas",
+   "Use similar triangles to measure heights and distances"
+  ]
+ },
+ "bookmap": [
+  {
+   "id": "s7.1",
+   "kind": "section",
+   "num": "7.1",
+   "section": null,
+   "topic": null,
+   "page": 240,
+   "label": "Section 7.1",
+   "title": "Revision on Congruency of Triangles"
+  },
+  {
+   "id": "s7.2",
+   "kind": "section",
+   "num": "7.2",
+   "section": null,
+   "topic": null,
+   "page": 245,
+   "label": "Section 7.2",
+   "title": "Definition of Similar Figures"
+  },
+  {
+   "id": "s7.3",
+   "kind": "section",
+   "num": "7.3",
+   "section": null,
+   "topic": null,
+   "page": 249,
+   "label": "Section 7.3",
+   "title": "Theorems on Similar Plane Figures"
+  },
+  {
+   "id": "s7.4",
+   "kind": "section",
+   "num": "7.4",
+   "section": null,
+   "topic": null,
+   "page": 259,
+   "label": "Section 7.4",
+   "title": "Ratio of Perimeters of Similar Plane Figures"
+  },
+  {
+   "id": "s7.5",
+   "kind": "section",
+   "num": "7.5",
+   "section": null,
+   "topic": null,
+   "page": 262,
+   "label": "Section 7.5",
+   "title": "Ratio of Areas of Similar Plane Figures"
+  },
+  {
+   "id": "s7.6",
+   "kind": "section",
+   "num": "7.6",
+   "section": null,
+   "topic": null,
+   "page": 265,
+   "label": "Section 7.6",
+   "title": "Construction of Similar Plane Figure"
+  },
+  {
+   "id": "s7.7",
+   "kind": "section",
+   "num": "7.7",
+   "section": null,
+   "topic": null,
+   "page": 267,
+   "label": "Section 7.7",
+   "title": "Applications of Similarities"
+  }
+ ],
+ "glossary": {
+  "congruent": {
+   "simple_en": "exactly the same shape and size",
+   "example": "Two copies of the same exercise book page are congruent.",
+   "forms": [
+    "congruent",
+    "congruency",
+    "congruence"
+   ],
+   "am": "ተመሳሳይ (ቅርፅና መጠን)",
+   "am_status": "draft"
+  },
+  "similar": {
+   "simple_en": "the same shape, maybe a different size",
+   "example": "A photo and its enlargement are similar.",
+   "forms": [
+    "similar",
+    "similarity"
+   ],
+   "am": "ተመሳሳይ ቅርፅ",
+   "am_status": "draft"
+  },
+  "scale factor": {
+   "simple_en": "how many times bigger",
+   "example": "A scale factor of 3 means every length is 3 times as long.",
+   "forms": [
+    "scale factor"
+   ],
+   "am": "የማጉያ መጠን",
+   "am_status": "draft"
+  },
+  "proportional": {
+   "simple_en": "in the same ratio",
+   "example": "4, 6 and 10 are proportional to 2, 3 and 5: each is doubled.",
+   "forms": [
+    "proportional",
+    "proportion"
+   ],
+   "am": "ተመጣጣኝ",
+   "am_status": "draft"
+  }
+ },
+ "concepts": [
+  {
+   "id": "c7_congruence",
+   "term": "Congruent triangles",
+   "definition": "Two triangles are **congruent** (≅) when all matching sides and angles are equal. You only need to check one of these: **SSS**, **SAS** (angle between the sides), **ASA**, or **RHS** for right triangles.",
+   "page": 240,
+   "book_refs": [
+    "s7.1"
+   ],
+   "notation": "ΔABC ≅ ΔDEF",
+   "am": "ሁለት ሦስት ማዕዘኖች ተዛማጅ ጎኖቻቸውና ማዕዘኖቻቸው እኩል ሲሆኑ congruent ናቸው። SSS፣ SAS፣ ASA ወይም RHS በቂ ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c7_similar",
+   "term": "Similar figures",
+   "definition": "Two figures are **similar** (~) when matching angles are equal and matching sides are **proportional**: every side of one is k times the matching side of the other. k is the **scale factor**.",
+   "page": 245,
+   "book_refs": [
+    "s7.2",
+    "s7.3"
+   ],
+   "notation": "ΔABC ~ ΔDEF",
+   "am": "ተዛማጅ ማዕዘኖች እኩል ሲሆኑና ጎኖቹ ተመጣጣኝ ሲሆኑ ምስሎቹ similar ናቸው፤ k የማጉያ መጠን ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c7_similar_tests",
+   "term": "Tests for similar triangles",
+   "definition": "Triangles are similar if **two angles** match (AA), if all **three sides are in the same ratio** (SSS), or if **two sides are in the same ratio and the angle between them is equal** (SAS).",
+   "page": 249,
+   "book_refs": [
+    "s7.3"
+   ],
+   "am": "ሁለት ማዕዘኖች ቢመሳሰሉ (AA)፣ ሦስት ጎኖች ተመጣጣኝ ቢሆኑ (SSS) ወይም SAS ቢሆን ሦስት ማዕዘኖቹ similar ናቸው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c7_perimeter_area",
+   "term": "Perimeters and areas of similar figures",
+   "definition": "If matching sides are in the ratio k, the **perimeters** are in the ratio **k** and the **areas** in the ratio **k²**.",
+   "page": 259,
+   "book_refs": [
+    "s7.4",
+    "s7.5"
+   ],
+   "notation": "P₁/P₂ = k, A₁/A₂ = k²",
+   "am": "ጎኖቹ በ k ሲመጣጠኑ perimeter በ k፣ ስፋት ደግሞ በ k² ይመጣጠናሉ።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c7_apply",
+   "term": "Using similarity to measure",
+   "definition": "Similar triangles let you find lengths you can't measure: a pole's height from its shadow, the width of a river, the height of a building, by matching it with a small triangle you can measure.",
+   "page": 267,
+   "book_refs": [
+    "s7.6",
+    "s7.7"
+   ],
+   "am": "መለካት የማንችለውን ርዝመት (ለምሳሌ የምሰሶ ቁመት) በ similar ሦስት ማዕዘኖች እናገኛለን።",
+   "am_status": "draft"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s7.1",
+   "num": "7.1",
+   "title": "Revision on Congruency of Triangles",
+   "pages": [
+    240,
+    244
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "This unit's lessons follow the book's sections and pages. Links to its numbered definitions, examples and exercises will be added once the unit's pages have been checked."
+    },
+    {
+     "type": "para",
+     "text": "Two shapes are **congruent** if one fits exactly on top of the other, perhaps after turning or flipping it. For triangles we write ΔABC ≅ ΔDEF, listing matching corners in the same order."
+    },
+    {
+     "type": "key",
+     "text": "You don't need all six parts. Any one of these proves congruence: **SSS** (three sides), **SAS** (two sides and the angle between them), **ASA** (two angles and the side between them), **RHS** (right angle, hypotenuse, one side).",
+     "concept": "c7_congruence"
+    },
+    {
+     "type": "para",
+     "text": "Watch out: three equal angles (AAA) don't prove congruence, only the same shape. And two sides with an angle that is not between them (SSA) can fit two different triangles."
+    },
+    {
+     "type": "try",
+     "lesson": "l7.1",
+     "text": "Practise: proving triangles congruent"
+    }
+   ]
+  },
+  {
+   "id": "s7.2",
+   "num": "7.2",
+   "title": "Definition of Similar Figures",
+   "pages": [
+    245,
+    248
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "Figures are **similar** when they have the same shape: matching angles are equal and every side is multiplied by the same number k, the **scale factor**.",
+     "concept": "c7_similar"
+    },
+    {
+     "type": "para",
+     "text": "A map, a photo enlargement and a model car are all similar to the real thing. All circles are similar, and so are all squares, but not all rectangles."
+    }
+   ]
+  },
+  {
+   "id": "s7.3",
+   "num": "7.3",
+   "title": "Theorems on Similar Plane Figures",
+   "pages": [
+    249,
+    258
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "Triangles are similar by **AA** (two equal angles), **SSS** (three sides in one ratio) or **SAS** (two sides in one ratio with the angle between them equal).",
+     "concept": "c7_similar_tests"
+    },
+    {
+     "type": "para",
+     "text": "AA is the one used most. If two angles match, the third must too, because the angles add up to 180°."
+    },
+    {
+     "type": "try",
+     "lesson": "l7.2",
+     "text": "Practise: finding sides of similar triangles"
+    }
+   ]
+  },
+  {
+   "id": "s7.4",
+   "num": "7.4",
+   "title": "Ratio of Perimeters of Similar Plane Figures",
+   "pages": [
+    259,
+    261
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "If the sides are in the ratio k, the perimeters are also in the ratio k. Every side is k times as long, so their total is too.",
+     "concept": "c7_perimeter_area"
+    }
+   ]
+  },
+  {
+   "id": "s7.5",
+   "num": "7.5",
+   "title": "Ratio of Areas of Similar Plane Figures",
+   "pages": [
+    262,
+    264
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Area grows faster. Double every side of a square and it holds **four** of the old squares. In general, the areas are in the ratio **k²**."
+    },
+    {
+     "type": "try",
+     "lesson": "l7.3",
+     "text": "Practise: perimeters and areas"
+    }
+   ]
+  },
+  {
+   "id": "s7.6",
+   "num": "7.6",
+   "title": "Construction of Similar Plane Figure",
+   "pages": [
+    265,
+    266
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "To draw a figure similar to a given one with scale factor k: choose a point O, draw a line from O through each corner, and mark a new point k times as far from O on each line. Join the new points."
+    }
+   ]
+  },
+  {
+   "id": "s7.7",
+   "num": "7.7",
+   "title": "Applications of Similarities",
+   "pages": [
+    267,
+    276
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "To find a length you can't measure, find a small similar triangle you can measure and use the same ratio.",
+     "concept": "c7_apply"
+    },
+    {
+     "type": "try",
+     "lesson": "l7.4",
+     "text": "Practise: shadows and heights"
+    },
+    {
+     "type": "try",
+     "lesson": "l7.5",
+     "text": "Unit 7 review"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l7.1",
+   "title": "Congruent triangles",
+   "section": "s7.1",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c7_congruence",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Look at what you are given and say it as letters, in order round the triangle:\nside, side, side → **SSS**\nside, angle, side (angle in the middle) → **SAS**\nangle, side, angle (side in the middle) → **ASA**\nright angle + hypotenuse + side → **RHS**"
+      },
+      {
+       "angle": "contrast",
+       "text": "Two tests that **don't** work:\n**AAA**: a small and a big equilateral triangle have equal angles but different sizes.\n**SSA**: if the angle is not between the two sides, the third side can swing to two different places."
+      },
+      {
+       "angle": "everyday",
+       "text": "A carpenter cuts two roof trusses. If both have the same three lengths of wood, the two triangles must be identical (SSS). That's why triangles make frames strong: three fixed sides can't change shape."
+      }
+     ],
+     "practice": {
+      "gen": "congruence"
+     },
+     "misconceptions": [
+      {
+       "id": "said_rule",
+       "detect": "pick:said_rule",
+       "say": "Check the order: is the angle **between** the two sides? Equal angles alone, or SSA, don't prove congruence."
+      },
+      {
+       "id": "said_proved",
+       "detect": "pick:said_proved",
+       "say": "This is enough. Say the given parts in order round the triangle and match them to SSS, SAS, ASA or RHS."
+      }
+     ],
+     "title": "Which rule?"
+    }
+   ]
+  },
+  {
+   "id": "l7.2",
+   "title": "Similar triangles",
+   "section": "s7.3",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c7_similar",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "These two triangles are similar. Each side of the big one is 2 times the matching side of the small one: the scale factor is 2.",
+       "visual": {
+        "type": "similar",
+        "small": [
+         "4",
+         "3",
+         "2"
+        ],
+        "big": [
+         "8",
+         "6",
+         "4"
+        ]
+       }
+      },
+      {
+       "angle": "word",
+       "text": "1. Find a pair of matching sides you know both of.\n2. Scale factor k = big ÷ small.\n3. Big side = small side × k. Small side = big side ÷ k."
+      },
+      {
+       "angle": "contrast",
+       "text": "Similar means **multiply**, not add. If one side grows from 3 to 6 (×2), a side of 5 grows to 10, not to 8. Adding the same amount changes the shape."
+      }
+     ],
+     "practice": {
+      "gen": "similar_side"
+     },
+     "misconceptions": [
+      {
+       "id": "added",
+       "detect": "num:added",
+       "say": "You added the difference. In similar figures every side is **multiplied** by the same scale factor."
+      },
+      {
+       "id": "flipped",
+       "detect": "num:flipped",
+       "say": "Check the direction: going from small to big, multiply by the scale factor; from big to small, divide."
+      }
+     ],
+     "title": "Finding a side"
+    }
+   ]
+  },
+  {
+   "id": "l7.3",
+   "title": "Perimeters and areas",
+   "section": "s7.5",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c7_perimeter_area",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "A 1 × 1 square and a 2 × 2 square: sides ×2, perimeter 4 → 8 (×2), area 1 → 4 (×4). Four small squares fit inside the big one."
+      },
+      {
+       "angle": "word",
+       "text": "Side ratio k.\nPerimeter ratio k (it's just lengths added up).\nArea ratio k² (it's a length times a length, so you multiply by k twice)."
+      },
+      {
+       "angle": "everyday",
+       "text": "A pizza of twice the width has four times as much pizza, not twice. That's why the big size is often the best deal."
+      }
+     ],
+     "practice": {
+      "gen": "similar_ratio"
+     },
+     "misconceptions": [
+      {
+       "id": "not_squared",
+       "detect": "num:not_squared",
+       "say": "Area is length × length, so square the side ratio."
+      },
+      {
+       "id": "squared",
+       "detect": "num:squared",
+       "say": "Perimeter is just lengths added up, so it has the same ratio as the sides. Only area is squared."
+      }
+     ],
+     "title": "Ratios of perimeters and areas"
+    }
+   ]
+  },
+  {
+   "id": "l7.4",
+   "title": "Shadows and heights",
+   "section": "s7.7",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c7_apply",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "Thales measured the height of a pyramid from its shadow. At the same moment, his stick and the pyramid made similar triangles with their shadows. Height ÷ shadow was the same for both."
+      },
+      {
+       "angle": "word",
+       "text": "Object height ÷ its shadow = your height ÷ your shadow.\nSo object height = its shadow × (your height ÷ your shadow).",
+       "visual": {
+        "type": "similar",
+        "small": [
+         "1.5",
+         "",
+         "2"
+        ],
+        "big": [
+         "?",
+         "",
+         "12"
+        ]
+       }
+      }
+     ],
+     "practice": {
+      "gen": "shadow"
+     },
+     "misconceptions": [
+      {
+       "id": "flipped",
+       "detect": "num:flipped",
+       "say": "The ratio is upside down. Height goes with height: pole ÷ pole's shadow = person ÷ person's shadow."
+      }
+     ],
+     "title": "Using shadows"
+    }
+   ]
+  },
+  {
+   "id": "l7.5",
+   "title": "Unit 7 review",
+   "section": "s7.7",
+   "blocks": [
+    {
+     "kind": "mixed",
+     "title": "Similarity mix",
+     "count": 5,
+     "practice": [
+      {
+       "gen": "congruence"
+      },
+      {
+       "gen": "similar_side"
+      },
+      {
+       "gen": "similar_ratio"
+      },
+      {
+       "gen": "shadow"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [],
+ "errata": [],
+ "to_check": [
+  "This unit's numbered definitions, examples and exercises are not linked yet: the book's pages for this unit could not be read here. Section titles and start pages come from the book's contents page.",
+  "Check that the lessons follow the book's methods and wording for each section.",
+  "Amharic in the glossary and concept notes (all marked draft)."
+ ]
+}

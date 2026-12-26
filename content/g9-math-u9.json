@@ -1,0 +1,413 @@
+{
+ "schema_version": 2,
+ "pack": {
+  "id": "g9-math",
+  "subject": "Mathematics",
+  "grade": 9,
+  "lang": "en",
+  "book": "Mathematics Student Textbook, Grade 9 (MoE, 2023)"
+ },
+ "unit": {
+  "id": "u9",
+  "num": 9,
+  "title": "Statistics and Probability",
+  "pages": [
+   311,
+   365
+  ],
+  "intro": "Making sense of data and chance: averages, how spread out data is, and how likely an event is.",
+  "outcomes": [
+   "Find the mean, median, mode and range of a set of data",
+   "Find the variance and standard deviation",
+   "Find the probability of an event with equally likely outcomes"
+  ]
+ },
+ "bookmap": [
+  {
+   "id": "s9.1",
+   "kind": "section",
+   "num": "9.1",
+   "section": null,
+   "topic": null,
+   "page": 313,
+   "label": "Section 9.1",
+   "title": "Statistical Data"
+  },
+  {
+   "id": "s9.2",
+   "kind": "section",
+   "num": "9.2",
+   "section": null,
+   "topic": null,
+   "page": 346,
+   "label": "Section 9.2",
+   "title": "Probability"
+  }
+ ],
+ "glossary": {
+  "data": {
+   "simple_en": "facts or numbers collected",
+   "example": "The heights of everyone in your class are data.",
+   "forms": [
+    "data"
+   ],
+   "am": "መረጃ",
+   "am_status": "draft"
+  },
+  "frequency": {
+   "simple_en": "how many times something happens",
+   "example": "If 6 students walk to school, the frequency of \"walk\" is 6.",
+   "forms": [
+    "frequency",
+    "frequencies"
+   ],
+   "am": "ድግግሞሽ",
+   "am_status": "draft"
+  },
+  "average": {
+   "simple_en": "a single typical value",
+   "example": "The mean, median and mode are all kinds of average.",
+   "forms": [
+    "average"
+   ],
+   "am": "አማካይ",
+   "am_status": "draft"
+  },
+  "outcome": {
+   "simple_en": "a possible result",
+   "example": "Rolling a die has six outcomes: 1, 2, 3, 4, 5, 6.",
+   "forms": [
+    "outcome",
+    "outcomes"
+   ],
+   "am": "ውጤት",
+   "am_status": "draft"
+  },
+  "likely": {
+   "simple_en": "expected to happen",
+   "example": "Rain in Addis in July is very likely.",
+   "forms": [
+    "likely",
+    "unlikely"
+   ],
+   "am": "ሊሆን የሚችል",
+   "am_status": "draft"
+  },
+  "variance": {
+   "simple_en": "a measure of how spread out data is",
+   "example": "If everyone in a class is the same height, the variance is 0.",
+   "forms": [
+    "variance"
+   ],
+   "am": "የመበታተን መለኪያ",
+   "am_status": "draft"
+  }
+ },
+ "concepts": [
+  {
+   "id": "c9_averages",
+   "term": "Mean, median and mode",
+   "definition": "**Mean**: add the values and divide by how many. **Median**: the middle value when they are in order. **Mode**: the value that appears most often.",
+   "page": 313,
+   "book_refs": [
+    "s9.1"
+   ],
+   "am": "Mean ድምሩ ለብዛቱ ሲካፈል፤ median በቅደም ተከተል መካከለኛው፤ mode በብዛት የሚገኘው ዋጋ ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c9_spread",
+   "term": "Range, variance and standard deviation",
+   "definition": "**Range** = largest − smallest. **Variance** = the mean of the squared distances from the mean. **Standard deviation** = √variance. Bigger means more spread out.",
+   "page": 313,
+   "book_refs": [
+    "s9.1"
+   ],
+   "am": "Range ትልቁ ሲቀነስ ትንሹ፤ variance ከ mean ያሉ ርቀቶች ካሬ አማካይ፤ standard deviation የ variance ስኩዌር ሩት ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c9_probability",
+   "term": "Probability",
+   "definition": "When all outcomes are equally likely, **P(event) = good outcomes ÷ all outcomes**. It is between 0 (impossible) and 1 (certain), and **P(not A) = 1 − P(A)**.",
+   "page": 346,
+   "book_refs": [
+    "s9.2"
+   ],
+   "notation": "P(A) = n(A)/n(S)",
+   "am": "ሁሉም ውጤቶች እኩል ሊሆኑ ሲችሉ P = የተፈለጉ ውጤቶች ÷ ሁሉም ውጤቶች ነው፤ P(not A) = 1 − P(A)።",
+   "am_status": "draft"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s9.1",
+   "num": "9.1",
+   "title": "Statistical Data",
+   "pages": [
+    313,
+    345
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "This unit's lessons follow the book's sections and pages. Links to its numbered definitions, examples and exercises will be added once the unit's pages have been checked."
+    },
+    {
+     "type": "para",
+     "text": "Statistics is about collecting **data**, organising it in tables and graphs, and summing it up in a few numbers."
+    },
+    {
+     "type": "key",
+     "text": "Three ways to give a typical value: the **mean** (share the total out equally), the **median** (the middle one in order) and the **mode** (the most common).",
+     "concept": "c9_averages"
+    },
+    {
+     "type": "para",
+     "text": "The median isn't pulled about by one very big or very small value, so it's often better for things like pay or house prices."
+    },
+    {
+     "type": "try",
+     "lesson": "l9.1",
+     "text": "Practise: mean, median, mode and range"
+    },
+    {
+     "type": "key",
+     "text": "Two classes can have the same mean but very different marks. The **range** and the **variance** measure how spread out the data is. The **standard deviation** is the square root of the variance, in the same units as the data.",
+     "concept": "c9_spread"
+    },
+    {
+     "type": "try",
+     "lesson": "l9.2",
+     "text": "Practise: variance"
+    }
+   ]
+  },
+  {
+   "id": "s9.2",
+   "num": "9.2",
+   "title": "Probability",
+   "pages": [
+    346,
+    359
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "Probability measures how likely something is, from 0 (impossible) to 1 (certain). With equally likely outcomes, **P(event) = number of good outcomes ÷ number of all outcomes**.",
+     "concept": "c9_probability"
+    },
+    {
+     "type": "para",
+     "text": "Something either happens or it doesn't, so P(not A) = 1 − P(A). If the chance of rain is 3/10, the chance of no rain is 7/10."
+    },
+    {
+     "type": "try",
+     "lesson": "l9.3",
+     "text": "Practise: probability"
+    },
+    {
+     "type": "try",
+     "lesson": "l9.4",
+     "text": "Unit 9 review"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l9.1",
+   "title": "Averages and range",
+   "section": "s9.1",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c9_averages",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "Five friends have 10, 20, 20, 30 and 70 birr. **Mean**: put it all together (150) and share it equally: 30 each. **Median**: line them up, the middle one has 20. **Mode**: 20 appears most."
+      },
+      {
+       "angle": "word",
+       "text": "Mean = total ÷ how many.\nMedian = middle value **after sorting**. With an even count, take the average of the two middle values.\nMode = the most frequent value."
+      },
+      {
+       "angle": "contrast",
+       "text": "The most common mistake with the median: taking the middle of the list as it's written. Always sort first."
+      }
+     ],
+     "practice": {
+      "gen": "stats",
+      "what": "median"
+     },
+     "misconceptions": [
+      {
+       "id": "unsorted",
+       "detect": "num:unsorted",
+       "say": "You took the middle of the list as written. Put the values in order first."
+      }
+     ],
+     "title": "The median"
+    },
+    {
+     "kind": "concept",
+     "concept": "c9_averages",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Mean = add them all, then divide by how many values there are.\n\nCheck: the mean must be between the smallest and largest values."
+      },
+      {
+       "angle": "visual",
+       "text": "Think of levelling sand piles: the mean is the height they'd all be if you spread the sand evenly."
+      }
+     ],
+     "practice": {
+      "gen": "stats",
+      "what": "mean"
+     },
+     "misconceptions": [
+      {
+       "id": "median",
+       "detect": "num:median",
+       "say": "That's the median (the middle value). The mean is the total divided by how many."
+      }
+     ],
+     "title": "The mean"
+    },
+    {
+     "kind": "mixed",
+     "title": "Averages and range mix",
+     "count": 4,
+     "practice": [
+      {
+       "gen": "stats",
+       "what": "mode"
+      },
+      {
+       "gen": "stats",
+       "what": "range"
+      },
+      {
+       "gen": "stats"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l9.2",
+   "title": "Variance",
+   "section": "s9.1",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c9_spread",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "1. Find the mean.\n2. For each value, find its distance from the mean and **square** it.\n3. Variance = the mean of those squares.\n4. Standard deviation = √variance."
+      },
+      {
+       "angle": "everyday",
+       "text": "Two players both score a mean of 10 goals a season. One scores 9, 10, 11; the other 0, 10, 20. The second is much less predictable: their variance is far bigger."
+      }
+     ],
+     "practice": {
+      "gen": "spread"
+     },
+     "misconceptions": [
+      {
+       "id": "no_square",
+       "detect": "num:no_square",
+       "say": "Square each distance from the mean before you average them."
+      },
+      {
+       "id": "sd",
+       "detect": "num:sd",
+       "say": "That's the standard deviation (the square root). The question asks for the variance, before the root."
+      }
+     ],
+     "title": "Variance"
+    }
+   ]
+  },
+  {
+   "id": "l9.3",
+   "title": "Probability",
+   "section": "s9.2",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c9_probability",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "P = good outcomes ÷ all outcomes.\n1. List or count all possible outcomes.\n2. Count the ones you want.\n3. Divide, and simplify."
+      },
+      {
+       "angle": "everyday",
+       "text": "A bag has 3 red and 7 blue sweets. Reach in without looking: 3 of the 10 sweets are red, so P(red) = 3/10. P(not red) = 7/10."
+      },
+      {
+       "angle": "contrast",
+       "text": "Probability is never bigger than 1. If you get more than 1, you divided the wrong way round: the number you want goes on top."
+      }
+     ],
+     "practice": {
+      "gen": "probability"
+     },
+     "misconceptions": [
+      {
+       "id": "flipped",
+       "detect": "num:flipped",
+       "say": "Upside down: good outcomes go on top, all outcomes underneath."
+      },
+      {
+       "id": "complement",
+       "detect": "num:complement",
+       "say": "That's the probability that it **doesn't** happen. Count the outcomes you want."
+      }
+     ],
+     "title": "Finding a probability"
+    }
+   ]
+  },
+  {
+   "id": "l9.4",
+   "title": "Unit 9 review",
+   "section": "s9.2",
+   "blocks": [
+    {
+     "kind": "mixed",
+     "title": "Statistics mix",
+     "count": 5,
+     "practice": [
+      {
+       "gen": "stats"
+      },
+      {
+       "gen": "spread"
+      },
+      {
+       "gen": "probability"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [],
+ "errata": [],
+ "to_check": [
+  "This unit's numbered definitions, examples and exercises are not linked yet: the book's pages for this unit could not be read here. Section titles and start pages come from the book's contents page.",
+  "The unit's last page (365) and section 9.2's last page (359) are guesses: the contents page only gives where each part starts (the unit review starts on page 360).",
+  "Check that the lessons follow the book's methods and wording for each section.",
+  "Amharic in the glossary and concept notes (all marked draft)."
+ ]
+}

@@ -58,7 +58,9 @@ export type TeachVisual =
   | { type: "grid"; rows: (string | number)[]; cols: (string | number)[]; rowName: string; colName: string }
   | { type: "venn_count"; labels: [string, string]; aOnly: number; both: number; bOnly: number; neither?: number }
   | { type: "triangle"; a: string; b: string; c: string; angle?: boolean; angleLabel?: string }
-  | { type: "polygon"; n: number; diagonals?: boolean; allDiagonals?: boolean; radius?: boolean };
+  | { type: "polygon"; n: number; diagonals?: boolean; allDiagonals?: boolean; radius?: boolean }
+  | { type: "plane"; arrows: { from: [number, number]; to: [number, number]; label?: string; tone?: "blue" | "coral" | "sun" }[]; size?: number }
+  | { type: "similar"; small: [string, string, string]; big: [string, string, string] };
 
 export interface Teach {
   angle: "story" | "everyday" | "word" | "visual" | "contrast" | "book";

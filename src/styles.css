@@ -274,3 +274,5 @@ details.def summary { cursor: pointer; font-weight: 600; color: var(--blue-ink);
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+.plane .gridline { stroke: var(--line); stroke-width: 1; }
+.plane .axis { stroke: var(--muted); stroke-width: 2; }

@@ -1,0 +1,607 @@
+{
+ "schema_version": 2,
+ "pack": {
+  "id": "g9-math",
+  "subject": "Mathematics",
+  "grade": 9,
+  "lang": "en",
+  "book": "Mathematics Student Textbook, Grade 9 (MoE, 2023)"
+ },
+ "unit": {
+  "id": "u8",
+  "num": 8,
+  "title": "Vectors in Two Dimensions",
+  "pages": [
+   277,
+   310
+  ],
+  "intro": "Quantities with a direction as well as a size. This unit draws vectors as arrows, writes them as pairs of numbers, and adds, subtracts and scales them.",
+  "outcomes": [
+   "Tell scalar quantities from vector quantities",
+   "Write a vector by its components and find its magnitude",
+   "Add, subtract and scale vectors",
+   "Find the vector between two points using position vectors"
+  ]
+ },
+ "bookmap": [
+  {
+   "id": "s8.1",
+   "kind": "section",
+   "num": "8.1",
+   "section": null,
+   "topic": null,
+   "page": 279,
+   "label": "Section 8.1",
+   "title": "Vector and Scalar Quantities"
+  },
+  {
+   "id": "s8.2",
+   "kind": "section",
+   "num": "8.2",
+   "section": null,
+   "topic": null,
+   "page": 282,
+   "label": "Section 8.2",
+   "title": "Representation of a Vector"
+  },
+  {
+   "id": "s8.3",
+   "kind": "section",
+   "num": "8.3",
+   "section": null,
+   "topic": null,
+   "page": 288,
+   "label": "Section 8.3",
+   "title": "Vectors Operations"
+  },
+  {
+   "id": "s8.4",
+   "kind": "section",
+   "num": "8.4",
+   "section": null,
+   "topic": null,
+   "page": 299,
+   "label": "Section 8.4",
+   "title": "Position Vector"
+  },
+  {
+   "id": "s8.5",
+   "kind": "section",
+   "num": "8.5",
+   "section": null,
+   "topic": null,
+   "page": 303,
+   "label": "Section 8.5",
+   "title": "Applications of Vectors in Two Dimensions"
+  }
+ ],
+ "glossary": {
+  "scalar": {
+   "simple_en": "a quantity with only a size",
+   "example": "Mass, time and temperature are scalars.",
+   "forms": [
+    "scalar",
+    "scalars"
+   ],
+   "am": "ስኬላር (መጠን ብቻ)",
+   "am_status": "draft"
+  },
+  "vector": {
+   "simple_en": "a quantity with a size and a direction",
+   "example": "\"5 km north\" is a vector.",
+   "forms": [
+    "vector",
+    "vectors"
+   ],
+   "am": "ቬክተር (መጠንና አቅጣጫ)",
+   "am_status": "draft"
+  },
+  "magnitude": {
+   "simple_en": "size; length",
+   "example": "The magnitude of the vector (3, 4) is 5.",
+   "forms": [
+    "magnitude"
+   ],
+   "am": "መጠን",
+   "am_status": "draft"
+  },
+  "displacement": {
+   "simple_en": "change of position, with a direction",
+   "example": "Walking 2 km east then 2 km west: you walked 4 km, but your displacement is 0.",
+   "forms": [
+    "displacement"
+   ],
+   "am": "የቦታ ለውጥ",
+   "am_status": "draft"
+  },
+  "resultant": {
+   "simple_en": "the total effect of two or more vectors",
+   "example": "The resultant of two pushes is the single push that does the same job.",
+   "forms": [
+    "resultant"
+   ],
+   "am": "ድምር ውጤት",
+   "am_status": "draft"
+  }
+ },
+ "concepts": [
+  {
+   "id": "c8_scalar_vector",
+   "term": "Scalars and vectors",
+   "definition": "A **scalar** has only a size (mass, time, speed). A **vector** has a size and a **direction** (displacement, velocity, force).",
+   "page": 279,
+   "book_refs": [
+    "s8.1"
+   ],
+   "am": "ስኬላር መጠን ብቻ አለው፤ ቬክተር መጠንና አቅጣጫ አለው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c8_components",
+   "term": "Components and magnitude",
+   "definition": "A vector can be written by its **components**, v = (x, y): how far across and how far up. Its **magnitude** is |v| = √(x² + y²).",
+   "page": 282,
+   "book_refs": [
+    "s8.2"
+   ],
+   "notation": "|v| = √(x² + y²)",
+   "am": "ቬክተር v = (x, y) ተብሎ ይጻፋል፤ መጠኑ |v| = √(x² + y²) ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c8_operations",
+   "term": "Adding and scaling vectors",
+   "definition": "Add or subtract vectors **part by part**: (a, b) + (c, d) = (a + c, b + d). Multiply by a number k: k(a, b) = (ka, kb), which stretches the arrow (and flips it if k is negative).",
+   "page": 288,
+   "book_refs": [
+    "s8.3"
+   ],
+   "am": "ቬክተሮችን ክፍል በክፍል እንደምራለን፤ በቁጥር k ስናባዛ ቀስቱ ይረዝማል።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c8_position",
+   "term": "Position vectors",
+   "definition": "The **position vector** of a point A is the arrow from the origin O to A. The vector from A to B is **AB = B − A** (end minus start).",
+   "page": 299,
+   "book_refs": [
+    "s8.4",
+    "s8.5"
+   ],
+   "notation": "AB = OB − OA",
+   "am": "ከ A ወደ B ያለው ቬክተር AB = B − A ነው (መጨረሻ ሲቀነስ መነሻ)።",
+   "am_status": "draft"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s8.1",
+   "num": "8.1",
+   "title": "Vector and Scalar Quantities",
+   "pages": [
+    279,
+    281
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "This unit's lessons follow the book's sections and pages. Links to its numbered definitions, examples and exercises will be added once the unit's pages have been checked."
+    },
+    {
+     "type": "key",
+     "text": "Some quantities only need a number and a unit: 50 kg, 2 hours, 18 °C. These are **scalars**. Others also need a direction: 3 km **south**, a push of 30 N **to the left**. These are **vectors**.",
+     "concept": "c8_scalar_vector"
+    },
+    {
+     "type": "try",
+     "lesson": "l8.1",
+     "text": "Practise: scalar or vector?"
+    }
+   ]
+  },
+  {
+   "id": "s8.2",
+   "num": "8.2",
+   "title": "Representation of a Vector",
+   "pages": [
+    282,
+    287
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "We draw a vector as an arrow: its length shows the size and it points in the direction."
+    },
+    {
+     "type": "key",
+     "text": "On a grid, write a vector by its components: v = (x, y) means x across (right if positive) and y up (down if negative). Its magnitude is **|v| = √(x² + y²)**, by Pythagoras.",
+     "concept": "c8_components"
+    },
+    {
+     "type": "try",
+     "lesson": "l8.2",
+     "text": "Practise: magnitude"
+    }
+   ]
+  },
+  {
+   "id": "s8.3",
+   "num": "8.3",
+   "title": "Vectors Operations",
+   "pages": [
+    288,
+    298
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "To add vectors, put them nose to tail: the total (the **resultant**) goes from the first tail to the last nose. In components, just add the parts: (a, b) + (c, d) = (a + c, b + d). Multiplying by k multiplies both parts.",
+     "concept": "c8_operations"
+    },
+    {
+     "type": "para",
+     "text": "u − v is the same as u + (−v): flip v round and add it."
+    },
+    {
+     "type": "try",
+     "lesson": "l8.3",
+     "text": "Practise: adding and scaling vectors"
+    }
+   ]
+  },
+  {
+   "id": "s8.4",
+   "num": "8.4",
+   "title": "Position Vector",
+   "pages": [
+    299,
+    302
+   ],
+   "blocks": [
+    {
+     "type": "key",
+     "text": "The position vector of a point is the arrow from the origin to it, so A = (2, 3) has position vector (2, 3). The vector from A to B is **B − A**.",
+     "concept": "c8_position"
+    },
+    {
+     "type": "try",
+     "lesson": "l8.4",
+     "text": "Practise: vectors between points"
+    }
+   ]
+  },
+  {
+   "id": "s8.5",
+   "num": "8.5",
+   "title": "Applications of Vectors in Two Dimensions",
+   "pages": [
+    303,
+    310
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Vectors describe journeys, forces and velocities. A plane flying north in a wind blowing east moves along the **sum** of the two vectors, and its speed over the ground is the magnitude of that sum."
+    },
+    {
+     "type": "try",
+     "lesson": "l8.5",
+     "text": "Unit 8 review"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l8.1",
+   "title": "Scalar or vector?",
+   "section": "s8.1",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c8_scalar_vector",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Ask: does it make sense to say **which way**?\n\"Which way is 50 kg?\" Nonsense, so mass is a scalar.\n\"Which way is the wind?\" Makes sense, so wind velocity is a vector."
+      },
+      {
+       "angle": "everyday",
+       "text": "A taxi driver says the trip is 10 km: that's a distance, a scalar. But if you want to know where you'll end up, you need \"10 km towards Bole\": a displacement, a vector."
+      },
+      {
+       "angle": "contrast",
+       "text": "Speed and velocity sound the same but aren't. Speed is how fast (scalar). Velocity is how fast **and** which way (vector)."
+      }
+     ],
+     "practice": {
+      "gen": "scalar_vector"
+     },
+     "misconceptions": [
+      {
+       "id": "said_scalar",
+       "detect": "pick:said_scalar",
+       "say": "Does it have a direction? If it says which way, it's a vector."
+      },
+      {
+       "id": "said_vector",
+       "detect": "pick:said_vector",
+       "say": "Ask \"which way?\". If that makes no sense for this quantity, it's a scalar."
+      }
+     ],
+     "title": "Scalar or vector"
+    }
+   ]
+  },
+  {
+   "id": "l8.2",
+   "title": "Magnitude",
+   "section": "s8.2",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c8_components",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "The vector (3, 4) goes 3 across and 4 up. With the dashed legs it makes a right triangle, so its length is √(3² + 4²) = √25 = 5.",
+       "visual": {
+        "type": "plane",
+        "arrows": [
+         {
+          "from": [
+           0,
+           0
+          ],
+          "to": [
+           3,
+           4
+          ],
+          "label": "v"
+         },
+         {
+          "from": [
+           0,
+           0
+          ],
+          "to": [
+           3,
+           0
+          ],
+          "tone": "sun"
+         },
+         {
+          "from": [
+           3,
+           0
+          ],
+          "to": [
+           3,
+           4
+          ],
+          "tone": "sun"
+         }
+        ]
+       }
+      },
+      {
+       "angle": "word",
+       "text": "|v| = √(x² + y²)\n\nSquare each part (a negative squared is positive), add, then take the root."
+      },
+      {
+       "angle": "contrast",
+       "text": "You can't just add the parts: walking 3 m east and 4 m north takes you 5 m from where you started, not 7 m. The straight line is shorter."
+      }
+     ],
+     "practice": {
+      "gen": "magnitude"
+     },
+     "misconceptions": [
+      {
+       "id": "added",
+       "detect": "num:added",
+       "say": "That's the distance going round the corner. The vector goes straight: square, add, then take the root."
+      },
+      {
+       "id": "no_root",
+       "detect": "num:no_root",
+       "say": "That's x² + y². Take the square root to get the length."
+      }
+     ],
+     "title": "Finding the length"
+    }
+   ]
+  },
+  {
+   "id": "l8.3",
+   "title": "Adding and scaling vectors",
+   "section": "s8.3",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c8_operations",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "u = (3, 1) then v = (1, 3), nose to tail. The resultant goes from the start to the end: (4, 4).",
+       "visual": {
+        "type": "plane",
+        "arrows": [
+         {
+          "from": [
+           0,
+           0
+          ],
+          "to": [
+           3,
+           1
+          ],
+          "label": "u"
+         },
+         {
+          "from": [
+           3,
+           1
+          ],
+          "to": [
+           4,
+           4
+          ],
+          "label": "v",
+          "tone": "sun"
+         },
+         {
+          "from": [
+           0,
+           0
+          ],
+          "to": [
+           4,
+           4
+          ],
+          "label": "u + v",
+          "tone": "coral"
+         }
+        ]
+       }
+      },
+      {
+       "angle": "word",
+       "text": "Keep the x parts together and the y parts together.\n(2, −1) + (3, 5) = (2 + 3, −1 + 5) = (5, 4)\n3(2, −1) = (6, −3)"
+      },
+      {
+       "angle": "everyday",
+       "text": "Walk 2 blocks east and 1 block north, then 3 blocks east and 2 blocks south. Altogether you went 5 east and 1 south: (5, −1)."
+      }
+     ],
+     "practice": {
+      "gen": "vector_ops"
+     },
+     "misconceptions": [
+      {
+       "id": "swapped",
+       "detect": "fields:swapped",
+       "say": "The x and y are swapped. The first number is across (x), the second is up (y)."
+      }
+     ],
+     "title": "Adding and scaling"
+    }
+   ]
+  },
+  {
+   "id": "l8.4",
+   "title": "Vectors between points",
+   "section": "s8.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c8_position",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "A = (1, 1) and B = (4, 3). To get from A to B you go 3 across and 2 up: AB = (3, 2) = B − A.",
+       "visual": {
+        "type": "plane",
+        "arrows": [
+         {
+          "from": [
+           0,
+           0
+          ],
+          "to": [
+           1,
+           1
+          ],
+          "label": "A",
+          "tone": "sun"
+         },
+         {
+          "from": [
+           0,
+           0
+          ],
+          "to": [
+           4,
+           3
+          ],
+          "label": "B",
+          "tone": "sun"
+         },
+         {
+          "from": [
+           1,
+           1
+          ],
+          "to": [
+           4,
+           3
+          ],
+          "label": "AB",
+          "tone": "coral"
+         }
+        ]
+       }
+      },
+      {
+       "angle": "word",
+       "text": "AB = B − A: **end minus start**.\nBA goes the other way, so BA = A − B = −AB."
+      }
+     ],
+     "practice": {
+      "gen": "position_vector"
+     },
+     "misconceptions": [
+      {
+       "id": "backwards",
+       "detect": "fields:backwards",
+       "say": "That's BA. For AB, take the end (B) minus the start (A)."
+      },
+      {
+       "id": "added",
+       "detect": "fields:added",
+       "say": "Subtract, don't add: AB = B − A."
+      }
+     ],
+     "title": "From A to B"
+    }
+   ]
+  },
+  {
+   "id": "l8.5",
+   "title": "Unit 8 review",
+   "section": "s8.5",
+   "blocks": [
+    {
+     "kind": "mixed",
+     "title": "Vectors mix",
+     "count": 5,
+     "practice": [
+      {
+       "gen": "scalar_vector"
+      },
+      {
+       "gen": "magnitude"
+      },
+      {
+       "gen": "vector_ops"
+      },
+      {
+       "gen": "position_vector"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [],
+ "errata": [],
+ "to_check": [
+  "This unit's numbered definitions, examples and exercises are not linked yet: the book's pages for this unit could not be read here. Section titles and start pages come from the book's contents page.",
+  "Check that the lessons follow the book's methods and wording for each section.",
+  "Amharic in the glossary and concept notes (all marked draft)."
+ ]
+}
