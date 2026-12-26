@@ -1,0 +1,3742 @@
+{
+ "schema_version": 2,
+ "pack": {
+  "id": "g9-math",
+  "subject": "Mathematics",
+  "grade": 9,
+  "lang": "en",
+  "book": "Mathematics Student Textbook, Grade 9 (MoE, 2023)"
+ },
+ "unit": {
+  "id": "u1",
+  "num": 1,
+  "title": "Further on Sets",
+  "pages": [
+   1,
+   26
+  ],
+  "intro": "Sets are collections of things. In Grade 7 you met the basics; this unit adds new ways to describe sets, new kinds of sets, and operations that build new sets from old ones.",
+  "outcomes": [
+   "Explain what a set is and when a collection is well-defined",
+   "Describe a set in words, by listing, and in set-builder form",
+   "Tell empty, finite, infinite, equal and equivalent sets apart",
+   "Find subsets and proper subsets",
+   "Find unions, intersections, complements, differences, symmetric differences and Cartesian products, with Venn diagrams",
+   "Solve counting problems with n(A ∪ B) = n(A) + n(B) − n(A ∩ B)"
+  ]
+ },
+ "bookmap": [
+  {
+   "id": "act1.1",
+   "kind": "activity",
+   "num": "1.1",
+   "section": "1.1",
+   "topic": null,
+   "page": 2,
+   "label": "Activity 1.1"
+  },
+  {
+   "id": "s1.1",
+   "kind": "section",
+   "num": "1.1",
+   "section": null,
+   "topic": null,
+   "page": 2,
+   "label": "Section 1.1",
+   "title": "Sets and Elements"
+  },
+  {
+   "id": "s1.1-b0-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "1.1",
+   "topic": "Well-defined sets",
+   "page": 3,
+   "label": "Example 1, page 3"
+  },
+  {
+   "id": "s1.1-b0-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "1.1",
+   "topic": "Membership",
+   "page": 3,
+   "label": "Example 2, page 3"
+  },
+  {
+   "id": "exe1.1",
+   "kind": "exercise",
+   "num": "1.1",
+   "section": "1.1",
+   "topic": null,
+   "page": 4,
+   "label": "Exercise 1.1"
+  },
+  {
+   "id": "s1.2",
+   "kind": "section",
+   "num": "1.2",
+   "section": null,
+   "topic": null,
+   "page": 4,
+   "label": "Section 1.2",
+   "title": "Set Description"
+  },
+  {
+   "id": "s1.2-b1-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "1.2",
+   "topic": "Describing sets",
+   "page": 4,
+   "label": "Example 1, page 4"
+  },
+  {
+   "id": "s1.2-b1-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "1.2",
+   "topic": "Describing sets",
+   "page": 4,
+   "label": "Example 2, page 4"
+  },
+  {
+   "id": "s1.2-b1-ex3",
+   "kind": "example",
+   "num": "3",
+   "section": "1.2",
+   "topic": "Describing sets",
+   "page": 5,
+   "label": "Example 3, page 5"
+  },
+  {
+   "id": "s1.2-b1-ex4",
+   "kind": "example",
+   "num": "4",
+   "section": "1.2",
+   "topic": "Describing sets",
+   "page": 6,
+   "label": "Example 4, page 6"
+  },
+  {
+   "id": "exe1.2",
+   "kind": "exercise",
+   "num": "1.2",
+   "section": "1.2",
+   "topic": null,
+   "page": 6,
+   "label": "Exercise 1.2"
+  },
+  {
+   "id": "s1.3",
+   "kind": "section",
+   "num": "1.3",
+   "section": null,
+   "topic": null,
+   "page": 7,
+   "label": "Section 1.3",
+   "title": "The Notion of Sets"
+  },
+  {
+   "id": "s1.3-b2-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "1.3",
+   "topic": "Empty set",
+   "page": 7,
+   "label": "Example 1, page 7"
+  },
+  {
+   "id": "def1.1",
+   "kind": "definition",
+   "num": "1.1",
+   "section": "1.3",
+   "topic": "Finite and infinite sets",
+   "page": 7,
+   "label": "Definition 1.1"
+  },
+  {
+   "id": "s1.3-b2-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "1.3",
+   "topic": "Finite and infinite sets",
+   "page": 7,
+   "label": "Example 2, page 7"
+  },
+  {
+   "id": "exe1.3",
+   "kind": "exercise",
+   "num": "1.3",
+   "section": "1.3",
+   "topic": null,
+   "page": 8,
+   "label": "Exercise 1.3"
+  },
+  {
+   "id": "def1.2",
+   "kind": "definition",
+   "num": "1.2",
+   "section": "1.3",
+   "topic": "Equal sets",
+   "page": 8,
+   "label": "Definition 1.2"
+  },
+  {
+   "id": "s1.3-b3-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "1.3",
+   "topic": "Equal sets",
+   "page": 9,
+   "label": "Example 1, page 9"
+  },
+  {
+   "id": "def1.3",
+   "kind": "definition",
+   "num": "1.3",
+   "section": "1.3",
+   "topic": "Equivalent sets",
+   "page": 9,
+   "label": "Definition 1.3"
+  },
+  {
+   "id": "s1.3-b3-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "1.3",
+   "topic": "Equivalent sets",
+   "page": 9,
+   "label": "Example 2, page 9"
+  },
+  {
+   "id": "def1.4",
+   "kind": "definition",
+   "num": "1.4",
+   "section": "1.3",
+   "topic": "Universal set",
+   "page": 9,
+   "label": "Definition 1.4"
+  },
+  {
+   "id": "s1.3-b3-ex3",
+   "kind": "example",
+   "num": "3",
+   "section": "1.3",
+   "topic": "Universal set",
+   "page": 9,
+   "label": "Example 3, page 9"
+  },
+  {
+   "id": "def1.5",
+   "kind": "definition",
+   "num": "1.5",
+   "section": "1.3",
+   "topic": "Subset",
+   "page": 10,
+   "label": "Definition 1.5"
+  },
+  {
+   "id": "s1.3-b3-ex4",
+   "kind": "example",
+   "num": "4",
+   "section": "1.3",
+   "topic": "Subset",
+   "page": 10,
+   "label": "Example 4, page 10"
+  },
+  {
+   "id": "def1.6",
+   "kind": "definition",
+   "num": "1.6",
+   "section": "1.3",
+   "topic": "Proper subset",
+   "page": 10,
+   "label": "Definition 1.6"
+  },
+  {
+   "id": "s1.3-b3-ex5",
+   "kind": "example",
+   "num": "5",
+   "section": "1.3",
+   "topic": "Proper subset",
+   "page": 11,
+   "label": "Example 5, page 11"
+  },
+  {
+   "id": "exe1.4",
+   "kind": "exercise",
+   "num": "1.4",
+   "section": "1.3",
+   "topic": null,
+   "page": 11,
+   "label": "Exercise 1.4"
+  },
+  {
+   "id": "s1.4",
+   "kind": "section",
+   "num": "1.4",
+   "section": null,
+   "topic": null,
+   "page": 12,
+   "label": "Section 1.4",
+   "title": "Operations on Sets"
+  },
+  {
+   "id": "act1.2",
+   "kind": "activity",
+   "num": "1.2",
+   "section": "1.4",
+   "topic": null,
+   "page": 12,
+   "label": "Activity 1.2"
+  },
+  {
+   "id": "def1.7",
+   "kind": "definition",
+   "num": "1.7",
+   "section": "1.4",
+   "topic": "Union",
+   "page": 13,
+   "label": "Definition 1.7"
+  },
+  {
+   "id": "def1.8",
+   "kind": "definition",
+   "num": "1.8",
+   "section": "1.4",
+   "topic": "Intersection",
+   "page": 13,
+   "label": "Definition 1.8"
+  },
+  {
+   "id": "s1.4-b4-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "1.4",
+   "topic": "Union and intersection",
+   "page": 13,
+   "label": "Example 1, page 13"
+  },
+  {
+   "id": "s1.4-b4-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "1.4",
+   "topic": "Union and intersection",
+   "page": 14,
+   "label": "Example 2, page 14"
+  },
+  {
+   "id": "exe1.5",
+   "kind": "exercise",
+   "num": "1.5",
+   "section": "1.4",
+   "topic": null,
+   "page": 14,
+   "label": "Exercise 1.5"
+  },
+  {
+   "id": "def1.9",
+   "kind": "definition",
+   "num": "1.9",
+   "section": "1.4",
+   "topic": "Complement",
+   "page": 15,
+   "label": "Definition 1.9"
+  },
+  {
+   "id": "s1.4-b5-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "1.4",
+   "topic": "Complement",
+   "page": 15,
+   "label": "Example 1, page 15"
+  },
+  {
+   "id": "s1.4-b5-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "1.4",
+   "topic": "De Morgan's laws",
+   "page": 15,
+   "label": "Example 2, page 15"
+  },
+  {
+   "id": "exe1.6",
+   "kind": "exercise",
+   "num": "1.6",
+   "section": "1.4",
+   "topic": null,
+   "page": 16,
+   "label": "Exercise 1.6"
+  },
+  {
+   "id": "def1.10",
+   "kind": "definition",
+   "num": "1.10",
+   "section": "1.4",
+   "topic": "Difference",
+   "page": 16,
+   "label": "Definition 1.10"
+  },
+  {
+   "id": "s1.4-b6-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "1.4",
+   "topic": "Difference",
+   "page": 17,
+   "label": "Example 1, page 17"
+  },
+  {
+   "id": "s1.4-b6-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "1.4",
+   "topic": "Difference",
+   "page": 17,
+   "label": "Example 2, page 17"
+  },
+  {
+   "id": "s1.4-b6-ex3",
+   "kind": "example",
+   "num": "3",
+   "section": "1.4",
+   "topic": "Difference",
+   "page": 17,
+   "label": "Example 3, page 17"
+  },
+  {
+   "id": "exe1.7",
+   "kind": "exercise",
+   "num": "1.7",
+   "section": "1.4",
+   "topic": null,
+   "page": 18,
+   "label": "Exercise 1.7"
+  },
+  {
+   "id": "def1.11",
+   "kind": "definition",
+   "num": "1.11",
+   "section": "1.4",
+   "topic": "Symmetric difference",
+   "page": 18,
+   "label": "Definition 1.11"
+  },
+  {
+   "id": "s1.4-b7-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "1.4",
+   "topic": "Symmetric difference",
+   "page": 18,
+   "label": "Example 1, page 18"
+  },
+  {
+   "id": "s1.4-b7-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "1.4",
+   "topic": "Symmetric difference",
+   "page": 19,
+   "label": "Example 2, page 19"
+  },
+  {
+   "id": "exe1.8",
+   "kind": "exercise",
+   "num": "1.8",
+   "section": "1.4",
+   "topic": null,
+   "page": 19,
+   "label": "Exercise 1.8"
+  },
+  {
+   "id": "def1.12",
+   "kind": "definition",
+   "num": "1.12",
+   "section": "1.4",
+   "topic": "Cartesian product",
+   "page": 19,
+   "label": "Definition 1.12"
+  },
+  {
+   "id": "s1.4-b8-ex1",
+   "kind": "example",
+   "num": "1",
+   "section": "1.4",
+   "topic": "Cartesian product",
+   "page": 19,
+   "label": "Example 1, page 19"
+  },
+  {
+   "id": "s1.4-b8-ex2",
+   "kind": "example",
+   "num": "2",
+   "section": "1.4",
+   "topic": "Cartesian product",
+   "page": 20,
+   "label": "Example 2, page 20"
+  },
+  {
+   "id": "exe1.9",
+   "kind": "exercise",
+   "num": "1.9",
+   "section": "1.4",
+   "topic": null,
+   "page": 20,
+   "label": "Exercise 1.9"
+  },
+  {
+   "id": "s1.5",
+   "kind": "section",
+   "num": "1.5",
+   "section": null,
+   "topic": null,
+   "page": 20,
+   "label": "Section 1.5",
+   "title": "Application"
+  },
+  {
+   "id": "s1.5-ex1",
+   "kind": "example",
+   "num": "",
+   "section": "1.5",
+   "topic": "Counting with a Venn diagram",
+   "page": 21,
+   "label": "Worked example, page 21"
+  },
+  {
+   "id": "exe1.10",
+   "kind": "exercise",
+   "num": "1.10",
+   "section": "1.5",
+   "topic": null,
+   "page": 21,
+   "label": "Exercise 1.10"
+  },
+  {
+   "id": "u1-summary",
+   "kind": "summary",
+   "page": 22,
+   "label": "Unit Summary"
+  },
+  {
+   "id": "u1-review",
+   "kind": "review",
+   "page": 24,
+   "label": "Review Exercise"
+  }
+ ],
+ "glossary": {
+  "well-defined": {
+   "simple_en": "clear enough that everyone agrees what is in it and what is not",
+   "example": "\"The students in Section 9B\" is well-defined. \"The kind students\" is not, because people disagree about who is kind.",
+   "forms": [
+    "well-defined",
+    "well defined"
+   ],
+   "am": "በግልጽ የተወሰነ፣ ማን ውስጥ እንዳለና እንደሌለ ሁሉም የሚስማሙበት",
+   "am_status": "draft"
+  },
+  "collection": {
+   "simple_en": "a group of things taken together",
+   "example": "A collection of stamps is a group of stamps kept together.",
+   "forms": [
+    "collection",
+    "collections"
+   ],
+   "am": "ስብስብ",
+   "am_status": "draft"
+  },
+  "belongs to": {
+   "simple_en": "is a member of; is inside",
+   "example": "Addis Ababa belongs to the set of African capital cities.",
+   "forms": [
+    "belongs to",
+    "belong to",
+    "belonging to"
+   ],
+   "am": "አባል ነው፣ ውስጥ ይገኛል",
+   "am_status": "draft"
+  },
+  "such that": {
+   "simple_en": "with this rule:",
+   "example": "{x | x > 3} is read \"the set of x such that x is greater than 3\".",
+   "forms": [
+    "such that"
+   ],
+   "am": "...የሆነ (ይህን ሁኔታ የሚያሟላ)",
+   "am_status": "draft"
+  },
+  "satisfy": {
+   "simple_en": "fit a rule; make the rule true",
+   "example": "The number 6 satisfies the rule \"x is even\".",
+   "forms": [
+    "satisfy",
+    "satisfies",
+    "satisfied",
+    "satisfying"
+   ],
+   "am": "ማሟላት",
+   "am_status": "draft"
+  },
+  "corresponding": {
+   "simple_en": "matching; the one in the same place or role",
+   "example": "In two lists of names, the corresponding name is the one in the same position on the other list.",
+   "forms": [
+    "corresponding",
+    "correspond",
+    "corresponds",
+    "correspondence"
+   ],
+   "am": "ተዛማጅ፣ አቻ",
+   "am_status": "draft"
+  },
+  "respectively": {
+   "simple_en": "in the same order as listed",
+   "example": "Abebe and Sara are 14 and 15 years old, respectively: Abebe is 14 and Sara is 15.",
+   "forms": [
+    "respectively"
+   ],
+   "am": "በቅደም ተከተል",
+   "am_status": "draft"
+  },
+  "denote": {
+   "simple_en": "be a symbol or name for",
+   "example": "We denote the empty set by ∅.",
+   "forms": [
+    "denote",
+    "denotes",
+    "denoted",
+    "denoting"
+   ],
+   "am": "መወከል፣ በምልክት ማመልከት",
+   "am_status": "draft"
+  },
+  "determine": {
+   "simple_en": "find out exactly",
+   "example": "Determine whether 7 is in the set: find out if it is or is not.",
+   "forms": [
+    "determine",
+    "determines",
+    "determined"
+   ],
+   "am": "መወሰን፣ በትክክል ማወቅ",
+   "am_status": "draft"
+  },
+  "consider": {
+   "simple_en": "look at; think about",
+   "example": "Consider the set A = {1, 2, 3}: let us look at this set.",
+   "forms": [
+    "consider",
+    "considers",
+    "considered"
+   ],
+   "am": "እንመልከት",
+   "am_status": "draft"
+  },
+  "hence": {
+   "simple_en": "so; for this reason",
+   "example": "3 is not in B, hence 3 is not in A ∩ B.",
+   "forms": [
+    "hence",
+    "thus"
+   ],
+   "am": "ስለዚህ",
+   "am_status": "draft"
+  },
+  "at least": {
+   "simple_en": "this many or more",
+   "example": "At least one means one, two, three or more. Not zero.",
+   "forms": [
+    "at least"
+   ],
+   "am": "ቢያንስ",
+   "am_status": "draft"
+  },
+  "at most": {
+   "simple_en": "this many or fewer",
+   "example": "At most 3 means 3, 2, 1 or 0. Not 4.",
+   "forms": [
+    "at most"
+   ],
+   "am": "ቢበዛ",
+   "am_status": "draft"
+  },
+  "neither": {
+   "simple_en": "not this one and not the other one",
+   "example": "Neither tea nor coffee: the person drinks no tea and no coffee.",
+   "forms": [
+    "neither",
+    "nor"
+   ],
+   "am": "ይሄም ያም አይደለም",
+   "am_status": "draft"
+  },
+  "either": {
+   "simple_en": "one or the other; in maths, \"or\" also allows both",
+   "example": "In either A or B: in A, in B, or in both.",
+   "forms": [
+    "either"
+   ],
+   "am": "ወይ ... ወይ (በሒሳብ ሁለቱንም ይጨምራል)",
+   "am_status": "draft"
+  },
+  "exactly": {
+   "simple_en": "no more and no less",
+   "example": "Exactly 2 means 2, not 1 and not 3.",
+   "forms": [
+    "exactly"
+   ],
+   "am": "በትክክል",
+   "am_status": "draft"
+  },
+  "distinct": {
+   "simple_en": "different from each other",
+   "example": "The letters of \"BOOK\" give 3 distinct letters: B, O, K.",
+   "forms": [
+    "distinct"
+   ],
+   "am": "የተለያዩ",
+   "am_status": "draft"
+  },
+  "definite": {
+   "simple_en": "fixed and known",
+   "example": "A finite set has a definite number of elements: you can count them and stop.",
+   "forms": [
+    "definite"
+   ],
+   "am": "የተወሰነ",
+   "am_status": "draft"
+  },
+  "property": {
+   "simple_en": "a feature that every member has",
+   "example": "Being even is a property of 2, 4 and 6.",
+   "forms": [
+    "property",
+    "properties"
+   ],
+   "am": "ባሕርይ",
+   "am_status": "draft"
+  },
+  "condition": {
+   "simple_en": "a rule that must be true",
+   "example": "The condition x < 5 lets in 1, 2, 3 and 4.",
+   "forms": [
+    "condition",
+    "conditions"
+   ],
+   "am": "ሁኔታ",
+   "am_status": "draft"
+  },
+  "contain": {
+   "simple_en": "have inside",
+   "example": "The set {1, 2, 3} contains 2.",
+   "forms": [
+    "contain",
+    "contains",
+    "contained",
+    "containing"
+   ],
+   "am": "መያዝ",
+   "am_status": "draft"
+  },
+  "represent": {
+   "simple_en": "show; stand for",
+   "example": "In a Venn diagram, a circle represents a set.",
+   "forms": [
+    "represent",
+    "represents",
+    "represented",
+    "representation"
+   ],
+   "am": "መወከል፣ ማሳየት",
+   "am_status": "draft"
+  },
+  "common": {
+   "simple_en": "shared by both",
+   "example": "The common elements of {1, 2, 3} and {2, 3, 4} are 2 and 3.",
+   "forms": [
+    "common"
+   ],
+   "am": "የጋራ",
+   "am_status": "draft"
+  },
+  "region": {
+   "simple_en": "an area; one part of a picture",
+   "example": "The middle region of a Venn diagram is the part inside both circles.",
+   "forms": [
+    "region",
+    "regions"
+   ],
+   "am": "ክፍል (አካባቢ)",
+   "am_status": "draft"
+  },
+  "shaded": {
+   "simple_en": "coloured in",
+   "example": "The shaded region is the part that is coloured.",
+   "forms": [
+    "shaded",
+    "shade",
+    "shading"
+   ],
+   "am": "የተቀለመ",
+   "am_status": "draft"
+  },
+  "verify": {
+   "simple_en": "check that it is true",
+   "example": "Verify that 2 + 2 = 4: work it out and see.",
+   "forms": [
+    "verify",
+    "verifies",
+    "verified"
+   ],
+   "am": "ማረጋገጥ",
+   "am_status": "draft"
+  },
+  "justify": {
+   "simple_en": "give the reason",
+   "example": "Justify your answer: say why it is right.",
+   "forms": [
+    "justify",
+    "justification"
+   ],
+   "am": "ምክንያቱን ማስረዳት",
+   "am_status": "draft"
+  },
+  "ordered": {
+   "simple_en": "the order matters",
+   "example": "(1, 2) and (2, 1) are different ordered pairs.",
+   "forms": [
+    "ordered"
+   ],
+   "am": "ቅደም ተከተል ያለው",
+   "am_status": "draft"
+  },
+  "otherwise": {
+   "simple_en": "if not",
+   "example": "Write ∈ if it is in the set; otherwise write ∉.",
+   "forms": [
+    "otherwise"
+   ],
+   "am": "አለበለዚያ",
+   "am_status": "draft"
+  },
+  "obtain": {
+   "simple_en": "get",
+   "example": "We obtain A ∪ B by putting A and B together.",
+   "forms": [
+    "obtain",
+    "obtained",
+    "obtains"
+   ],
+   "am": "ማግኘት",
+   "am_status": "draft"
+  },
+  "survey": {
+   "simple_en": "asking many people the same questions",
+   "example": "In a survey of 50 students, each student said which sport they like.",
+   "forms": [
+    "survey",
+    "surveyed"
+   ],
+   "am": "መጠይቅ፣ ጥናት",
+   "am_status": "draft"
+  },
+  "arbitrary": {
+   "simple_en": "any one at all, not a special one",
+   "example": "Take an arbitrary element of A: pick any element.",
+   "forms": [
+    "arbitrary"
+   ],
+   "am": "ማንኛውም",
+   "am_status": "draft"
+  }
+ },
+ "concepts": [
+  {
+   "id": "c_set",
+   "term": "Set",
+   "definition": "A set is a well-defined collection of objects. The objects are its **elements**. Well-defined means anyone can check whether a thing is in it or not.",
+   "page": 2,
+   "book_refs": [
+    "s1.1",
+    "act1.1",
+    "s1.1-b0-ex1"
+   ],
+   "am": "Set ማለት በግልጽ የተወሰነ የነገሮች ስብስብ ነው። ውስጡ ያሉት ነገሮች elements ይባላሉ። አንድ ነገር ውስጡ መኖሩን ወይም አለመኖሩን ማንም ሰው መለየት መቻል አለበት።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_member",
+   "term": "Element of a set",
+   "definition": "**a ∈ A** means a is an element of A (a belongs to A). **a ∉ A** means it is not. Sets get capital letters; elements usually get small letters.",
+   "page": 3,
+   "book_refs": [
+    "s1.1-b0-ex2",
+    "exe1.1"
+   ],
+   "notation": "∈, ∉",
+   "am": "a ∈ A ማለት a የ A element ነው ማለት ነው። a ∉ A ማለት ደግሞ a በ A ውስጥ የለም ማለት ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_describe",
+   "term": "Describing a set",
+   "definition": "Four ways to describe a set: in **words** (verbal), by **listing** every element, by **partial listing** with \"...\", and in **set-builder** form {x | rule}. ℕ = {1, 2, 3, ...}, 𝕎 = {0, 1, 2, ...}, ℤ = {..., −1, 0, 1, ...}.",
+   "page": 4,
+   "book_refs": [
+    "s1.2",
+    "s1.2-b1-ex1",
+    "s1.2-b1-ex2",
+    "s1.2-b1-ex3",
+    "s1.2-b1-ex4",
+    "exe1.2"
+   ],
+   "notation": "{x | x ∈ ℕ, x < 5}",
+   "am": "Set በአራት መንገድ ይገለጻል፦ በቃላት፣ ሁሉንም elements በመዘርዘር፣ በከፊል ዘርዝሮ \"...\" በማስቀመጥ፣ እና በ set-builder {x | ደንብ}።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_empty",
+   "term": "Empty set",
+   "definition": "The **empty set** has no elements at all. It is written ∅ or { }.",
+   "page": 7,
+   "book_refs": [
+    "s1.3",
+    "s1.3-b2-ex1"
+   ],
+   "notation": "∅",
+   "am": "Empty set ምንም element የሌለው set ነው። ∅ ወይም { } ተብሎ ይጻፋል።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_finite",
+   "term": "Finite and infinite sets",
+   "definition": "A set is **finite** if you can count its elements and the counting ends. Otherwise it is **infinite**. n(A) is the number of elements of a finite set A.",
+   "page": 7,
+   "book_refs": [
+    "def1.1",
+    "s1.3-b2-ex2",
+    "exe1.3"
+   ],
+   "notation": "n(A)",
+   "ref": "Definition 1.1",
+   "am": "Elements ቆጥረን የምንጨርሰው set finite ነው። መቁጠሩ የማያልቅ ከሆነ infinite ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_equal",
+   "term": "Equal sets",
+   "definition": "**A = B** when A and B have exactly the same elements. The order you list them in does not matter.",
+   "page": 8,
+   "book_refs": [
+    "def1.2",
+    "s1.3-b3-ex1"
+   ],
+   "notation": "A = B",
+   "ref": "Definition 1.2",
+   "am": "A እና B አንድ አይነት elements ካሏቸው equal ናቸው። የተዘረዘሩበት ቅደም ተከተል ለውጥ የለውም።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_equivalent",
+   "term": "Equivalent sets",
+   "definition": "**A ↔ B** when the elements of A can be matched one-to-one with the elements of B. For finite sets that means n(A) = n(B). The elements can be completely different.",
+   "page": 9,
+   "book_refs": [
+    "def1.3",
+    "s1.3-b3-ex2"
+   ],
+   "notation": "A ↔ B",
+   "ref": "Definition 1.3",
+   "am": "ሁለት sets እኩል የ elements ብዛት ካላቸው equivalent ናቸው። Elements የተለያዩ ሊሆኑ ይችላሉ።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_universal",
+   "term": "Universal set",
+   "definition": "The **universal set U** holds every element we are talking about in a problem. All the other sets in the problem are inside it.",
+   "page": 9,
+   "book_refs": [
+    "def1.4",
+    "s1.3-b3-ex3"
+   ],
+   "notation": "U",
+   "ref": "Definition 1.4",
+   "am": "Universal set U በአንድ ጥያቄ ውስጥ የምንነጋገርባቸውን ሁሉንም elements የያዘ set ነው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_subset",
+   "term": "Subset",
+   "definition": "**A ⊆ B** when every element of A is also in B. Every set is a subset of itself, and ∅ is a subset of every set. A set with n elements has 2ⁿ subsets.",
+   "page": 10,
+   "book_refs": [
+    "def1.5",
+    "s1.3-b3-ex4",
+    "exe1.4"
+   ],
+   "notation": "A ⊆ B",
+   "ref": "Definition 1.5",
+   "am": "የ A elements ሁሉ በ B ውስጥ ካሉ A የ B subset ነው (A ⊆ B)። n elements ያለው set 2ⁿ subsets አሉት።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_proper_subset",
+   "term": "Proper subset",
+   "definition": "**A ⊂ B** when A ⊆ B and A ≠ B: B has at least one element that A does not. A set with n elements has 2ⁿ − 1 proper subsets.",
+   "page": 10,
+   "book_refs": [
+    "def1.6",
+    "s1.3-b3-ex5"
+   ],
+   "notation": "A ⊂ B",
+   "ref": "Definition 1.6",
+   "am": "A ⊆ B ሆኖ A ≠ B ከሆነ A proper subset ነው። n elements ያለው set 2ⁿ − 1 proper subsets አሉት።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_union",
+   "term": "Union",
+   "definition": "**A ∪ B** is the set of elements that are in A **or** in B (or in both), each written once.",
+   "page": 13,
+   "book_refs": [
+    "s1.4",
+    "act1.2",
+    "def1.7",
+    "s1.4-b4-ex1",
+    "s1.4-b4-ex2",
+    "exe1.5"
+   ],
+   "notation": "A ∪ B",
+   "ref": "Definition 1.7",
+   "am": "A ∪ B በ A ወይም በ B (ወይም በሁለቱም) ያሉትን elements በአንድ ላይ ይይዛል፤ እያንዳንዱ አንድ ጊዜ ብቻ ይጻፋል።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_intersection",
+   "term": "Intersection",
+   "definition": "**A ∩ B** is the set of elements that are in A **and** in B: the shared part. If A ∩ B = ∅, A and B are **disjoint**.",
+   "page": 13,
+   "book_refs": [
+    "def1.8"
+   ],
+   "notation": "A ∩ B",
+   "ref": "Definition 1.8",
+   "am": "A ∩ B በ A ውስጥም በ B ውስጥም ያሉትን (የጋራ) elements ብቻ ይይዛል።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_complement",
+   "term": "Complement",
+   "definition": "**A′** (the complement of A) is everything in U that is **not** in A.",
+   "page": 15,
+   "book_refs": [
+    "def1.9",
+    "s1.4-b5-ex1",
+    "exe1.6"
+   ],
+   "notation": "A′",
+   "ref": "Definition 1.9",
+   "am": "A′ በ U ውስጥ ያሉ ነገር ግን በ A ውስጥ የሌሉ elements ናቸው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_de_morgan",
+   "term": "De Morgan's laws",
+   "definition": "(A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′. When the complement goes inside the brackets, ∪ and ∩ swap.",
+   "page": 15,
+   "book_refs": [
+    "s1.4-b5-ex2"
+   ],
+   "notation": "(A ∪ B)′ = A′ ∩ B′",
+   "am": "Complement ቅንፍ ውስጥ ሲገባ ∪ ወደ ∩፣ ∩ ደግሞ ወደ ∪ ይቀየራል።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_difference",
+   "term": "Difference",
+   "definition": "**A − B** (also written A \\ B) is the set of elements in A that are **not** in B. A − B and B − A are usually different.",
+   "page": 16,
+   "book_refs": [
+    "def1.10",
+    "s1.4-b6-ex1",
+    "s1.4-b6-ex2",
+    "s1.4-b6-ex3",
+    "exe1.7"
+   ],
+   "notation": "A − B",
+   "ref": "Definition 1.10",
+   "am": "A − B በ A ውስጥ ያሉ ነገር ግን በ B ውስጥ የሌሉ elements ናቸው።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_sym_diff",
+   "term": "Symmetric difference",
+   "definition": "**A Δ B** is the set of elements in A or in B but **not in both**: (A − B) ∪ (B − A).",
+   "page": 18,
+   "book_refs": [
+    "def1.11",
+    "s1.4-b7-ex1",
+    "s1.4-b7-ex2",
+    "exe1.8"
+   ],
+   "notation": "A Δ B",
+   "ref": "Definition 1.11",
+   "am": "A Δ B በ A ብቻ ወይም በ B ብቻ ያሉ elements ናቸው፤ የጋራ የሆኑት አይገቡም።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_cartesian",
+   "term": "Cartesian product",
+   "definition": "**A × B** is the set of all **ordered pairs** (a, b) with a from A and b from B. Order matters: (1, a) is not (a, 1). n(A × B) = n(A) × n(B).",
+   "page": 19,
+   "book_refs": [
+    "def1.12",
+    "s1.4-b8-ex1",
+    "s1.4-b8-ex2",
+    "exe1.9"
+   ],
+   "notation": "A × B",
+   "ref": "Definition 1.12",
+   "am": "A × B የ A element መጀመሪያ፣ የ B element ሁለተኛ የሆነባቸው ordered pairs ሁሉ ናቸው። ቅደም ተከተሉ ለውጥ ያመጣል።",
+   "am_status": "draft"
+  },
+  {
+   "id": "c_count_union",
+   "term": "Counting elements of a union",
+   "definition": "**n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. Adding n(A) and n(B) counts the shared elements twice, so take them away once.",
+   "page": 20,
+   "book_refs": [
+    "s1.5",
+    "s1.5-ex1",
+    "exe1.10",
+    "u1-summary",
+    "u1-review"
+   ],
+   "notation": "n(A ∪ B)",
+   "am": "n(A) እና n(B) ስንደምር የጋራዎቹ ሁለት ጊዜ ይቆጠራሉ፤ ስለዚህ n(A ∩ B) አንድ ጊዜ እንቀንሳለን።",
+   "am_status": "draft"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1.1",
+   "num": "1.1",
+   "title": "Sets and Elements",
+   "pages": [
+    2,
+    4
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "You met sets in Grade 7. This unit goes further: new ways to describe sets, new kinds of sets, and ways to combine them. Sets are the language that later units (relations, functions) are written in."
+    },
+    {
+     "type": "activity",
+     "ref": "act1.1",
+     "text": "The book opens by asking you to decide which collections are well-defined. Try a few in the lesson below before you look."
+    },
+    {
+     "type": "heading",
+     "text": "What makes a set"
+    },
+    {
+     "type": "key",
+     "text": "A **set** is a well-defined collection of objects. Each object in it is an **element** (or member) of the set.",
+     "concept": "c_set"
+    },
+    {
+     "type": "para",
+     "text": "Well-defined is the important part. It means that for any object, everyone can agree whether it is in the collection or not. \"Regions of Ethiopia\" is well-defined: you can check a list. \"Beautiful cities\" is not, because people would argue about it."
+    },
+    {
+     "type": "example",
+     "ref": "s1.1-b0-ex1",
+     "text": "The book judges several collections: well-defined or not. Here is one of our own, worked out.",
+     "practice": {
+      "gen": "bank",
+      "prompt": "Is this collection well-defined? **{text}**",
+      "choices": [
+       "Yes, well-defined",
+       "No, not well-defined"
+      ],
+      "items": [
+       {
+        "text": "the regions of Ethiopia",
+        "correct": 0,
+        "why": "You can check an official list, so everyone agrees what is in it."
+       },
+       {
+        "text": "the tall students in your class",
+        "correct": 1,
+        "why": "\"Tall\" is an opinion. One person's tall is another's average, so people would disagree."
+       },
+       {
+        "text": "the months of the year with 31 days",
+        "correct": 0,
+        "why": "You can check a calendar. Everyone gets the same 7 months."
+       },
+       {
+        "text": "the best footballers in Ethiopia",
+        "correct": 1,
+        "why": "\"Best\" is an opinion, so there is no rule everyone agrees on."
+       },
+       {
+        "text": "the even numbers between 1 and 20",
+        "correct": 0,
+        "why": "For any number you can check: is it even, and is it between 1 and 20?"
+       },
+       {
+        "text": "the delicious foods sold in Merkato",
+        "correct": 1,
+        "why": "\"Delicious\" depends on who is eating, so the collection is not clear."
+       },
+       {
+        "text": "the students in your class who were born in 2010",
+        "correct": 0,
+        "why": "Each student has a birth year, so you can check every student."
+       },
+       {
+        "text": "the interesting books in the school library",
+        "correct": 1,
+        "why": "\"Interesting\" is an opinion."
+       },
+       {
+        "text": "the prime numbers less than 30",
+        "correct": 0,
+        "why": "There is a clear test for being prime, and a clear limit of 30."
+       },
+       {
+        "text": "the rivers that flow through Ethiopia",
+        "correct": 0,
+        "why": "Geography can check each river, so it is well-defined."
+       },
+       {
+        "text": "the hardworking teachers in your school",
+        "correct": 1,
+        "why": "People would argue about who counts as hardworking."
+       },
+       {
+        "text": "the vowels of the English alphabet",
+        "correct": 0,
+        "why": "They are a fixed list: a, e, i, o, u."
+       }
+      ]
+     }
+    },
+    {
+     "type": "heading",
+     "text": "Belongs to: ∈ and ∉"
+    },
+    {
+     "type": "key",
+     "text": "**x ∈ A** is read \"x is an element of A\" or \"x belongs to A\". **x ∉ A** means x is not an element of A.",
+     "concept": "c_member"
+    },
+    {
+     "type": "para",
+     "text": "We name sets with capital letters, like A or B, and usually write elements with small letters or numbers."
+    },
+    {
+     "type": "example",
+     "ref": "s1.1-b0-ex2",
+     "text": "The book checks whether some numbers belong to a set of numbers. A twin with new numbers:",
+     "practice": {
+      "gen": "member"
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l1.1",
+     "text": "Practise: well-defined sets and ∈ / ∉"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe1.1"
+    }
+   ]
+  },
+  {
+   "id": "s1.2",
+   "num": "1.2",
+   "title": "Set Description",
+   "pages": [
+    4,
+    6
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "The same set can be written down in different ways. The book shows four. Choose the one that is clearest for the set in front of you."
+    },
+    {
+     "type": "key",
+     "text": "**Verbal method:** say it in words. \"The even natural numbers less than 10.\"",
+     "concept": "c_describe"
+    },
+    {
+     "type": "key",
+     "text": "**Complete listing (roster) method:** list every element inside braces. {2, 4, 6, 8}",
+     "concept": "c_describe"
+    },
+    {
+     "type": "key",
+     "text": "**Partial listing:** list enough elements to show the pattern, then write \"...\". {2, 4, 6, ..., 98} or {1, 2, 3, ...}",
+     "concept": "c_describe"
+    },
+    {
+     "type": "key",
+     "text": "**Set-builder method:** give the rule the elements satisfy. {x | x ∈ ℕ, x is even, x < 10}. The bar | is read \"such that\".",
+     "concept": "c_describe"
+    },
+    {
+     "type": "para",
+     "text": "Three number sets get their own letters: **ℕ** = {1, 2, 3, ...} the natural numbers, **𝕎** = {0, 1, 2, ...} the whole numbers, and **ℤ** = {..., −2, −1, 0, 1, 2, ...} the integers. Watch out: 0 is in 𝕎 but not in ℕ."
+    },
+    {
+     "type": "para",
+     "text": "In set-builder form, read every symbol. \"x < 10\" means 10 itself is **not** included. \"x ≤ 10\" means it is."
+    },
+    {
+     "type": "example",
+     "ref": "s1.2-b1-ex1",
+     "text": "The book turns sets from one form into another. A twin: from set-builder to a list.",
+     "practice": {
+      "gen": "builder_to_list",
+      "verbal": false
+     }
+    },
+    {
+     "type": "example",
+     "ref": "s1.2-b1-ex3",
+     "text": "Going the other way: from a list to a rule.",
+     "practice": {
+      "gen": "list_to_builder"
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l1.2",
+     "text": "Practise: switch between the four forms"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe1.2"
+    }
+   ]
+  },
+  {
+   "id": "s1.3",
+   "num": "1.3",
+   "title": "The Notion of Sets",
+   "pages": [
+    7,
+    11
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "This section gives names to different kinds of sets and to ways two sets can be related."
+    },
+    {
+     "type": "heading",
+     "text": "The empty set"
+    },
+    {
+     "type": "key",
+     "text": "A set with no elements is the **empty set**, written **∅** or **{ }**.",
+     "concept": "c_empty"
+    },
+    {
+     "type": "para",
+     "text": "Example of our own: the natural numbers between 4 and 5. There is no natural number there, so the set is ∅. Note: {0} is **not** empty. It has one element, the number 0."
+    },
+    {
+     "type": "example",
+     "ref": "s1.3-b2-ex1",
+     "text": "The book shows a set described by a rule that no number can satisfy. Decide for yourself:",
+     "practice": {
+      "gen": "size_kind"
+     }
+    },
+    {
+     "type": "heading",
+     "text": "Finite and infinite sets",
+     "ref": "def1.1"
+    },
+    {
+     "type": "key",
+     "text": "A set is **finite** when you can count its elements and the counting stops. Otherwise it is **infinite**. For a finite set A, **n(A)** is its number of elements.",
+     "concept": "c_finite",
+     "ref": "def1.1"
+    },
+    {
+     "type": "para",
+     "text": "The days of the week: finite, n = 7. The multiples of 5: infinite, the list 5, 10, 15, ... never ends. A set can be huge and still finite, like the people living in Ethiopia."
+    },
+    {
+     "type": "example",
+     "ref": "s1.3-b2-ex2",
+     "text": "The book sorts sets into finite and infinite. A twin:",
+     "practice": {
+      "gen": "size_kind"
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l1.3",
+     "text": "Practise: empty, finite or infinite?"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe1.3"
+    },
+    {
+     "type": "heading",
+     "text": "Equal sets",
+     "ref": "def1.2"
+    },
+    {
+     "type": "key",
+     "text": "**A = B** when they have exactly the same elements.",
+     "concept": "c_equal",
+     "ref": "def1.2"
+    },
+    {
+     "type": "para",
+     "text": "Order does not matter and repeats do not count: {1, 2, 3} = {3, 1, 2}. The letters of \"TOOT\" and \"OTT\" give the same set {T, O}."
+    },
+    {
+     "type": "example",
+     "ref": "s1.3-b3-ex1",
+     "text": "The book compares two sets listed in a different order. A twin:",
+     "practice": {
+      "gen": "equal_equiv"
+     }
+    },
+    {
+     "type": "heading",
+     "text": "Equivalent sets",
+     "ref": "def1.3"
+    },
+    {
+     "type": "key",
+     "text": "**A ↔ B** (equivalent) when you can pair every element of A with exactly one element of B, with none left over. For finite sets: n(A) = n(B).",
+     "concept": "c_equivalent",
+     "ref": "def1.3"
+    },
+    {
+     "type": "para",
+     "text": "{1, 2, 3} and {Abebe, Sara, Hana} are equivalent: 3 and 3. They are not equal, because the elements are different. Equal sets are always equivalent, but equivalent sets are not always equal."
+    },
+    {
+     "type": "example",
+     "ref": "s1.3-b3-ex2",
+     "text": "The book matches numbers with colours. A twin:",
+     "practice": {
+      "gen": "equal_equiv"
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l1.4",
+     "text": "Practise: equal, equivalent or neither?"
+    },
+    {
+     "type": "heading",
+     "text": "The universal set",
+     "ref": "def1.4"
+    },
+    {
+     "type": "key",
+     "text": "The **universal set U** contains every element under discussion. The other sets in the problem are all inside it.",
+     "concept": "c_universal",
+     "ref": "def1.4"
+    },
+    {
+     "type": "para",
+     "text": "If a problem talks about even numbers and odd numbers, ℕ is a good choice of U. If it talks about Grade 9 students who play football and who play chess, U could be all Grade 9 students in the school."
+    },
+    {
+     "type": "heading",
+     "text": "Subsets",
+     "ref": "def1.5"
+    },
+    {
+     "type": "key",
+     "text": "**A ⊆ B** (A is a subset of B) when every element of A is also an element of B.",
+     "concept": "c_subset",
+     "ref": "def1.5"
+    },
+    {
+     "type": "para",
+     "text": "Two facts that surprise people: every set is a subset of itself (A ⊆ A), and the empty set is a subset of every set. A set with n elements has **2ⁿ** subsets, because each element is either in a subset or out of it: 2 choices, n times."
+    },
+    {
+     "type": "example",
+     "ref": "s1.3-b3-ex4",
+     "text": "The book lists every subset of a small set and counts them. A twin:",
+     "practice": {
+      "gen": "subset_count",
+      "n": [
+       2,
+       3
+      ],
+      "proper": false
+     }
+    },
+    {
+     "type": "heading",
+     "text": "Proper subsets",
+     "ref": "def1.6"
+    },
+    {
+     "type": "key",
+     "text": "**A ⊂ B** (A is a proper subset of B) when A ⊆ B but A ≠ B. B has something extra.",
+     "concept": "c_proper_subset",
+     "ref": "def1.6"
+    },
+    {
+     "type": "para",
+     "text": "So a set is never a proper subset of itself. A set with n elements has **2ⁿ − 1** proper subsets: all the subsets except the whole set. If A ⊆ B we also say B is a **superset** of A, written B ⊇ A."
+    },
+    {
+     "type": "example",
+     "ref": "s1.3-b3-ex5",
+     "text": "The book lists the proper subsets of a set. A twin:",
+     "practice": {
+      "gen": "subset_count",
+      "n": [
+       2,
+       3
+      ],
+      "proper": true
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l1.5",
+     "text": "Practise: subsets and proper subsets"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe1.4"
+    }
+   ]
+  },
+  {
+   "id": "s1.4",
+   "num": "1.4",
+   "title": "Operations on Sets",
+   "pages": [
+    12,
+    20
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Just like + and × make new numbers from old ones, set operations make new sets from old ones. A **Venn diagram** shows them as pictures: a rectangle for U and a circle for each set."
+    },
+    {
+     "type": "activity",
+     "ref": "act1.2",
+     "text": "The activity asks you to combine two sets in different ways. The Venn pictures in the lessons below show the same idea."
+    },
+    {
+     "type": "heading",
+     "text": "Union",
+     "ref": "def1.7"
+    },
+    {
+     "type": "key",
+     "text": "**A ∪ B** = {x | x ∈ A **or** x ∈ B}. Everything that is in A, in B, or in both.",
+     "concept": "c_union",
+     "ref": "def1.7"
+    },
+    {
+     "type": "heading",
+     "text": "Intersection",
+     "ref": "def1.8"
+    },
+    {
+     "type": "key",
+     "text": "**A ∩ B** = {x | x ∈ A **and** x ∈ B}. Only the shared part. If A ∩ B = ∅, A and B are **disjoint**.",
+     "concept": "c_intersection",
+     "ref": "def1.8"
+    },
+    {
+     "type": "para",
+     "text": "A ∪ B = B ∪ A and A ∩ B = B ∩ A: the order does not matter. Also A ∩ ∅ = ∅ and A ∩ U = A."
+    },
+    {
+     "type": "example",
+     "ref": "s1.4-b4-ex1",
+     "text": "The book finds the union and intersection of two small number sets. A twin:",
+     "practice": {
+      "gen": "sets",
+      "expr": [
+       "A | B",
+       "A & B"
+      ],
+      "universe": [
+       0,
+       9
+      ]
+     }
+    },
+    {
+     "type": "example",
+     "ref": "s1.4-b4-ex2",
+     "text": "The book does the same with infinite sets described by a rule (even numbers and multiples of 3). The shared part of those two is the multiples of 6."
+    },
+    {
+     "type": "try",
+     "lesson": "l1.6",
+     "text": "Practise: union and intersection"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe1.5"
+    },
+    {
+     "type": "heading",
+     "text": "Complement",
+     "ref": "def1.9"
+    },
+    {
+     "type": "key",
+     "text": "**A′** = {x | x ∈ U and x ∉ A}. Everything in U that is outside A.",
+     "concept": "c_complement",
+     "ref": "def1.9"
+    },
+    {
+     "type": "para",
+     "text": "The complement depends on U. If U changes, A′ changes. Two quick facts: (A′)′ = A, and A ∪ A′ = U."
+    },
+    {
+     "type": "example",
+     "ref": "s1.4-b5-ex1",
+     "text": "The book finds a complement in a small U. A twin:",
+     "practice": {
+      "gen": "sets",
+      "expr": "A'",
+      "universe": [
+       0,
+       9
+      ]
+     }
+    },
+    {
+     "type": "heading",
+     "text": "De Morgan's laws"
+    },
+    {
+     "type": "key",
+     "text": "**(A ∪ B)′ = A′ ∩ B′** and **(A ∩ B)′ = A′ ∪ B′**.",
+     "concept": "c_de_morgan"
+    },
+    {
+     "type": "para",
+     "text": "In words: \"not in A or B\" is the same as \"not in A and not in B\". The complement goes inside the brackets and ∪ turns into ∩ (or ∩ into ∪)."
+    },
+    {
+     "type": "example",
+     "ref": "s1.4-b5-ex2",
+     "text": "The book checks the first law with real sets. A twin: find (A ∪ B)′, then check it against A′ ∩ B′.",
+     "practice": {
+      "gen": "sets",
+      "expr": [
+       "(A | B)'",
+       "A' & B'"
+      ],
+      "universe": [
+       1,
+       10
+      ]
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l1.7",
+     "text": "Practise: complement and De Morgan's laws"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe1.6"
+    },
+    {
+     "type": "heading",
+     "text": "Difference",
+     "ref": "def1.10"
+    },
+    {
+     "type": "key",
+     "text": "**A − B** = {x | x ∈ A and x ∉ B}. Start with A and remove anything that is also in B. It is also written A \\ B.",
+     "concept": "c_difference",
+     "ref": "def1.10"
+    },
+    {
+     "type": "para",
+     "text": "A − B and B − A are usually different sets. Useful facts: A′ = U − A, and A − B = A ∩ B′."
+    },
+    {
+     "type": "example",
+     "ref": "s1.4-b6-ex1",
+     "text": "The book takes one set away from another. A twin:",
+     "practice": {
+      "gen": "sets",
+      "expr": [
+       "A - B",
+       "B - A"
+      ],
+      "universe": [
+       0,
+       9
+      ]
+     }
+    },
+    {
+     "type": "exercise",
+     "ref": "exe1.7"
+    },
+    {
+     "type": "heading",
+     "text": "Symmetric difference",
+     "ref": "def1.11"
+    },
+    {
+     "type": "key",
+     "text": "**A Δ B** = (A − B) ∪ (B − A). What is in exactly one of the two sets, not in both. It also equals (A ∪ B) − (A ∩ B).",
+     "concept": "c_sym_diff",
+     "ref": "def1.11"
+    },
+    {
+     "type": "example",
+     "ref": "s1.4-b7-ex1",
+     "text": "The book finds A Δ B for two number sets. A twin:",
+     "practice": {
+      "gen": "sets",
+      "expr": "A ^ B",
+      "universe": [
+       1,
+       12
+      ]
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l1.8",
+     "text": "Practise: difference and symmetric difference"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe1.8"
+    },
+    {
+     "type": "heading",
+     "text": "Cartesian product",
+     "ref": "def1.12"
+    },
+    {
+     "type": "key",
+     "text": "**A × B** = {(a, b) | a ∈ A and b ∈ B}. Every ordered pair with its first part from A and its second part from B.",
+     "concept": "c_cartesian",
+     "ref": "def1.12"
+    },
+    {
+     "type": "para",
+     "text": "Order matters inside a pair: (1, a) and (a, 1) are different. So A × B and B × A are usually different. If n(A) = 3 and n(B) = 2, A × B has 3 × 2 = 6 pairs."
+    },
+    {
+     "type": "example",
+     "ref": "s1.4-b8-ex1",
+     "text": "The book writes out A × B and B × A for a set of numbers and a set of letters. A twin:",
+     "practice": {
+      "gen": "cartesian"
+     }
+    },
+    {
+     "type": "example",
+     "ref": "s1.4-b8-ex2",
+     "text": "The book goes backwards: from the pairs, find A and B. Hint: A is the set of all first parts and B is the set of all second parts."
+    },
+    {
+     "type": "try",
+     "lesson": "l1.9",
+     "text": "Practise: Cartesian product"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe1.9"
+    }
+   ]
+  },
+  {
+   "id": "s1.5",
+   "num": "1.5",
+   "title": "Application",
+   "pages": [
+    20,
+    21
+   ],
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Sets help with counting problems: surveys, clubs, who likes what. The key is to avoid counting anyone twice."
+    },
+    {
+     "type": "key",
+     "text": "**n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. If A and B are disjoint, this is just n(A) + n(B).",
+     "concept": "c_count_union"
+    },
+    {
+     "type": "para",
+     "text": "Why the minus? When you add n(A) and n(B), the people in both groups are counted once in A and again in B. Subtract n(A ∩ B) once to fix it."
+    },
+    {
+     "type": "para",
+     "text": "For a survey, draw a Venn diagram and fill it **from the middle out**: first the number in both, then \"A only\" = n(A) − both, then \"B only\" = n(B) − both, and last the number in neither."
+    },
+    {
+     "type": "example",
+     "ref": "s1.5-ex1",
+     "text": "The book finds n(A ∩ B) from n(A), n(B) and n(A ∪ B). A twin:",
+     "practice": {
+      "gen": "count_union",
+      "mode": "find_both"
+     }
+    },
+    {
+     "type": "try",
+     "lesson": "l1.10",
+     "text": "Practise: counting with Venn diagrams"
+    },
+    {
+     "type": "exercise",
+     "ref": "exe1.10"
+    },
+    {
+     "type": "heading",
+     "text": "End of unit"
+    },
+    {
+     "type": "para",
+     "text": "The Unit Summary on page 22 lists the key facts. The Review Exercise starts on page 24. The review lesson mixes everything from this unit."
+    },
+    {
+     "type": "try",
+     "lesson": "l1.11",
+     "text": "Unit 1 review: a bit of everything"
+    },
+    {
+     "type": "exercise",
+     "ref": "u1-review"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l1.1",
+   "title": "What is a set?",
+   "section": "s1.1",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c_set",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "Your class teacher makes a list of the students in Section 9B. Ask anyone \"Is Hana in it?\" and they can check the register and say yes or no.\n\nThat is a **set**: a collection where it is clear what is in it. Mathematicians call that **well-defined**."
+      },
+      {
+       "angle": "contrast",
+       "text": "Now imagine a list of \"the funny students in 9B\". Is Dawit funny? Some say yes, some say no.\n\nWhen people can argue about who is in a collection, it is **not well-defined**, so it is **not a set**. Words like *funny, tall, best, beautiful, easy* are warning signs."
+      },
+      {
+       "angle": "word",
+       "text": "Test for well-defined: pick any object. Can you answer \"Is it in the collection?\" with a clear **yes** or **no** that everyone agrees on?\n\nIf yes for every object, it is well-defined. If opinions decide, it is not."
+      }
+     ],
+     "practice": {
+      "gen": "bank",
+      "prompt": "Is this collection well-defined? **{text}**",
+      "choices": [
+       "Yes, well-defined",
+       "No, not well-defined"
+      ],
+      "items": [
+       {
+        "text": "the regions of Ethiopia",
+        "correct": 0,
+        "why": "You can check an official list, so everyone agrees what is in it."
+       },
+       {
+        "text": "the tall students in your class",
+        "correct": 1,
+        "why": "\"Tall\" is an opinion. One person's tall is another's average, so people would disagree."
+       },
+       {
+        "text": "the months of the year with 31 days",
+        "correct": 0,
+        "why": "You can check a calendar. Everyone gets the same 7 months."
+       },
+       {
+        "text": "the best footballers in Ethiopia",
+        "correct": 1,
+        "why": "\"Best\" is an opinion, so there is no rule everyone agrees on."
+       },
+       {
+        "text": "the even numbers between 1 and 20",
+        "correct": 0,
+        "why": "For any number you can check: is it even, and is it between 1 and 20?"
+       },
+       {
+        "text": "the delicious foods sold in Merkato",
+        "correct": 1,
+        "why": "\"Delicious\" depends on who is eating, so the collection is not clear."
+       },
+       {
+        "text": "the students in your class who were born in 2010",
+        "correct": 0,
+        "why": "Each student has a birth year, so you can check every student."
+       },
+       {
+        "text": "the interesting books in the school library",
+        "correct": 1,
+        "why": "\"Interesting\" is an opinion."
+       },
+       {
+        "text": "the prime numbers less than 30",
+        "correct": 0,
+        "why": "There is a clear test for being prime, and a clear limit of 30."
+       },
+       {
+        "text": "the rivers that flow through Ethiopia",
+        "correct": 0,
+        "why": "Geography can check each river, so it is well-defined."
+       },
+       {
+        "text": "the hardworking teachers in your school",
+        "correct": 1,
+        "why": "People would argue about who counts as hardworking."
+       },
+       {
+        "text": "the vowels of the English alphabet",
+        "correct": 0,
+        "why": "They are a fixed list: a, e, i, o, u."
+       }
+      ]
+     },
+     "misconceptions": [],
+     "title": "Well-defined collections"
+    },
+    {
+     "kind": "concept",
+     "concept": "c_member",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "**∈** looks like a small \"e\" for *element*. Write **3 ∈ A** when 3 is in A.\n\n**∉** has a line through it: **7 ∉ A** means 7 is not in A. To decide, list the set or test the number against the rule."
+      },
+      {
+       "angle": "story",
+       "text": "A = the natural numbers less than 6 = {1, 2, 3, 4, 5}.\n\nIs 6 ∈ A? The rule says *less than* 6, and 6 is not less than 6. So **6 ∉ A**. Is 0 ∈ A? 0 is not a natural number (ℕ starts at 1), so **0 ∉ A** too. The edges are where mistakes happen."
+      }
+     ],
+     "practice": {
+      "gen": "member"
+     },
+     "misconceptions": [
+      {
+       "id": "said_in",
+       "detect": "pick:said_in",
+       "say": "Check the rule carefully, especially the edges: is it \"<\" or \"≤\"? Does the set start at 0 or 1?"
+      },
+      {
+       "id": "said_out",
+       "detect": "pick:said_out",
+       "say": "List the elements and look again: {x} fits every part of the rule."
+      }
+     ],
+     "title": "Belongs to: ∈ and ∉"
+    }
+   ]
+  },
+  {
+   "id": "l1.2",
+   "title": "Describing sets",
+   "section": "s1.2",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c_describe",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Set-builder form is a rule. **{x | x ∈ ℕ, x < 5}** reads: \"the set of all x **such that** x is a natural number **and** x is less than 5.\"\n\nTo list it, test numbers one by one: 1 yes, 2 yes, 3 yes, 4 yes, 5 no (5 is not less than 5). So it is {1, 2, 3, 4}."
+      },
+      {
+       "angle": "everyday",
+       "text": "Think of the rule as a gate at a school compound. Each number walks up, and the guard checks every condition. Only numbers that pass **all** the conditions get in.\n\nThe guard is strict: for \"x < 10\", the number 10 itself is turned away. For \"x ≤ 10\", 10 gets in."
+      },
+      {
+       "angle": "contrast",
+       "text": "Two traps:\n\n**ℕ vs 𝕎.** ℕ = {1, 2, 3, ...} has no 0. 𝕎 = {0, 1, 2, ...} does.\n\n**< vs ≤.** {x | x ∈ ℕ, x < 4} = {1, 2, 3} but {x | x ∈ ℕ, x ≤ 4} = {1, 2, 3, 4}."
+      }
+     ],
+     "practice": {
+      "gen": "builder_to_list"
+     },
+     "misconceptions": [
+      {
+       "id": "bound",
+       "detect": "alt:bound",
+       "say": "You included {bound}. The rule says **less than** {bound}, so {bound} itself is left out."
+      },
+      {
+       "id": "zero",
+       "detect": "alt:zero",
+       "say": "You included 0, but 0 is not a natural number. ℕ starts at 1."
+      },
+      {
+       "id": "dup",
+       "detect": "duplicates",
+       "say": "You picked {x} more than once."
+      },
+      {
+       "id": "missing",
+       "detect": "missing",
+       "say": "You missed {x}. Test it against the rule: it passes every condition."
+      },
+      {
+       "id": "extra",
+       "detect": "extra",
+       "say": "{x} does not pass the rule. Test it against every condition."
+      }
+     ],
+     "title": "From a rule to a list"
+    },
+    {
+     "kind": "concept",
+     "concept": "c_describe",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "To check a set-builder form against a list, work it out: list what the rule lets in, and compare with the given set. They must match **exactly**, with nothing missing and nothing extra."
+      },
+      {
+       "angle": "contrast",
+       "text": "The rules can look almost the same and still give different sets. {x | x ∈ ℕ, x < 6} = {1, 2, 3, 4, 5} but {x | x ∈ ℕ, x ≤ 6} = {1, 2, 3, 4, 5, 6}. One symbol changes the set."
+      }
+     ],
+     "practice": {
+      "gen": "list_to_builder"
+     },
+     "misconceptions": [
+      {
+       "id": "bound",
+       "detect": "pick:bound",
+       "say": "Look at the edge: that rule uses the other kind of inequality, so it lets in one number more or one less."
+      },
+      {
+       "id": "too_far",
+       "detect": "pick:too_far",
+       "say": "That rule goes too far: it lets in numbers past the end of the list."
+      },
+      {
+       "id": "parity",
+       "detect": "pick:parity",
+       "say": "That rule picks the odd numbers instead of the even ones (or the other way round)."
+      },
+      {
+       "id": "base",
+       "detect": "pick:base",
+       "say": "Check the starting set: ℕ starts at 1, 𝕎 starts at 0."
+      },
+      {
+       "id": "factor_multiple",
+       "detect": "pick:factor_multiple",
+       "say": "Factors and multiples are opposites: factors of 12 divide 12 (1, 2, 3, 4, 6, 12); multiples of 12 are 12, 24, 36, ..."
+      }
+     ],
+     "title": "From a list to a rule"
+    }
+   ]
+  },
+  {
+   "id": "l1.3",
+   "title": "Empty, finite or infinite?",
+   "section": "s1.3",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c_finite",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "Count the students in your school: it takes a while, but you finish. That set is **finite**.\n\nCount the even numbers: 2, 4, 6, 8, ... you never finish. That set is **infinite**.\n\nAnd the set of students in your class who are 3 metres tall? Nobody. That is the **empty set ∅**."
+      },
+      {
+       "angle": "word",
+       "text": "Ask two questions:\n\n1. Can anything satisfy the rule at all? If not, the set is **∅**.\n2. If you start listing, does the list stop? If yes, **finite**. If it goes on forever, **infinite**.\n\nAn upper limit like \"x < 100\" on natural numbers makes a set finite."
+      },
+      {
+       "angle": "contrast",
+       "text": "Two common mix-ups:\n\n**{0} is not empty.** It has one element, the number 0. ∅ has nothing.\n\n**Big is not infinite.** The grains of teff in a sack are a huge number, but you could count them and stop. That is finite."
+      }
+     ],
+     "practice": {
+      "gen": "size_kind"
+     },
+     "misconceptions": [
+      {
+       "id": "said_empty",
+       "detect": "pick:said_empty",
+       "say": "Try listing: at least one number passes the rule, so the set is not empty."
+      },
+      {
+       "id": "said_finite",
+       "detect": "pick:said_finite",
+       "say": "Start listing and look for an end. Is there a largest element? If nothing stops the list, it is infinite. If nothing passes the rule, it is empty."
+      },
+      {
+       "id": "said_infinite",
+       "detect": "pick:said_infinite",
+       "say": "Look for a limit in the rule. If there is an upper limit (or nothing passes at all), the list stops."
+      }
+     ],
+     "title": "Empty, finite or infinite"
+    }
+   ]
+  },
+  {
+   "id": "l1.4",
+   "title": "Equal and equivalent sets",
+   "section": "s1.3",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c_equivalent",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "Abebe has {pen, ruler, book}. Sara has {book, pen, ruler}. Same things, different order. Their sets are **equal**: A = B.\n\nHana has {apple, banana, mango}. Also 3 items, but different things. Hana's set is **equivalent** to Abebe's (A ↔ C), not equal."
+      },
+      {
+       "angle": "word",
+       "text": "**Equal (=)** asks: same elements?\n**Equivalent (↔)** asks: same number of elements?\n\nIf two sets are equal, they are also equivalent. But equivalent sets can have completely different elements."
+      },
+      {
+       "angle": "everyday",
+       "text": "Equivalent means you can pair them up with nothing left over, like matching each student to one chair. 30 students and 30 chairs: equivalent. Students and chairs are obviously not *equal*."
+      }
+     ],
+     "practice": {
+      "gen": "equal_equiv"
+     },
+     "misconceptions": [
+      {
+       "id": "said_equal",
+       "detect": "pick:said_equal",
+       "say": "For equal sets, every element of A must be in B and every element of B must be in A. Compare them one by one."
+      },
+      {
+       "id": "said_equiv",
+       "detect": "pick:said_equiv",
+       "say": "Count the elements of each set. Equivalent needs the same number. And if they have the same elements, choose equal."
+      },
+      {
+       "id": "said_neither",
+       "detect": "pick:said_neither",
+       "say": "Count again: when the sizes match, the sets are at least equivalent."
+      }
+     ],
+     "title": "Equal or equivalent"
+    }
+   ]
+  },
+  {
+   "id": "l1.5",
+   "title": "Subsets",
+   "section": "s1.3",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c_subset",
+     "mastery": 3,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "The girls in your class are a **subset** of your class: every one of them is in the class.\n\nWrite **A ⊆ B** when everything in A is also in B. B can have extra elements. If B has at least one extra, A is a **proper subset**: **A ⊂ B**.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          2,
+          4
+         ],
+         "B": [
+          1,
+          2,
+          3,
+          4,
+          5
+         ]
+        },
+        "labels": {
+         "A": "A",
+         "B": "B"
+        },
+        "shade": null
+       }
+      },
+      {
+       "angle": "visual",
+       "text": "In a Venn diagram, A ⊆ B looks like A's circle sitting **inside** B's circle. Nothing of A is outside B.\n\nIf even one element of A is outside B, A is not a subset of B."
+      },
+      {
+       "angle": "contrast",
+       "text": "⊆ is like ≤ and ⊂ is like <.\n\nA ⊆ A is true, just as 5 ≤ 5. But A ⊂ A is false, just as 5 < 5 is false. So when two sets are equal, the best answer is A = B, not A ⊂ B."
+      }
+     ],
+     "practice": {
+      "gen": "subset_rel"
+     },
+     "misconceptions": [
+      {
+       "id": "said_a_in_b",
+       "detect": "pick:said_a_in_b",
+       "say": "Check every element of A: is each one in B? And is B bigger than A? Both must be true for A ⊂ B."
+      },
+      {
+       "id": "said_b_in_a",
+       "detect": "pick:said_b_in_a",
+       "say": "Check every element of B: is each one in A? And does A have something extra?"
+      },
+      {
+       "id": "said_equal",
+       "detect": "pick:said_equal",
+       "say": "Equal sets have exactly the same elements. Look for an element that is in one set but not the other."
+      },
+      {
+       "id": "said_none",
+       "detect": "pick:said_none",
+       "say": "Look again: one of the sets fits completely inside the other."
+      }
+     ],
+     "title": "Subset or not"
+    },
+    {
+     "kind": "concept",
+     "concept": "c_proper_subset",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "word",
+       "text": "Build a subset of {a, b, c} by deciding for each element: **in** or **out**. That is 2 choices for a, 2 for b, 2 for c: 2 × 2 × 2 = **2³ = 8** subsets.\n\nThey are ∅, {a}, {b}, {c}, {a, b}, {a, c}, {b, c}, {a, b, c}. Don't forget ∅ and the whole set!"
+      },
+      {
+       "angle": "contrast",
+       "text": "**Subsets** of a set with n elements: 2ⁿ (∅ and the whole set included).\n**Proper subsets**: 2ⁿ − 1, because the whole set is not a proper subset of itself.\n\nFor {a, b}: subsets ∅, {a}, {b}, {a, b} (4); proper subsets ∅, {a}, {b} (3)."
+      }
+     ],
+     "practice": {
+      "gen": "subset_count",
+      "proper": "random",
+      "n": [
+       1,
+       5
+      ]
+     },
+     "misconceptions": [
+      {
+       "id": "doubled",
+       "detect": "num:doubled",
+       "say": "That is 2 × n. The rule is 2 to the power n: 2 × 2 × ... (n times), one \"in or out\" choice for each element."
+      },
+      {
+       "id": "squared",
+       "detect": "num:squared",
+       "say": "That is n². The rule is 2ⁿ: multiply 2 by itself n times."
+      },
+      {
+       "id": "forgot_minus_one",
+       "detect": "num:forgot_minus_one",
+       "say": "That counts all the subsets. A proper subset can't be the whole set, so take 1 away."
+      },
+      {
+       "id": "minus_one",
+       "detect": "num:minus_one",
+       "say": "That is the number of *proper* subsets. The question asks for all subsets, including the whole set."
+      }
+     ],
+     "title": "How many subsets?"
+    }
+   ]
+  },
+  {
+   "id": "l1.6",
+   "title": "Union and intersection",
+   "section": "s1.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c_union",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "The school is joining the **Football team** and the **Chess club** into one list for Sports Day.\n\nEveryone from both clubs goes on the list. Sara and Yonas are in **both** clubs. Do they get written twice? No, a person is only one person.\n\nThat combined list is the **union**: F ∪ C.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "F": [
+          "Abebe",
+          "Sara",
+          "Dawit",
+          "Yonas"
+         ],
+         "C": [
+          "Sara",
+          "Lidya",
+          "Yonas",
+          "Hana"
+         ]
+        },
+        "labels": {
+         "F": "Football team",
+         "C": "Chess club"
+        },
+        "shade": "F | C"
+       }
+      },
+      {
+       "angle": "everyday",
+       "text": "Two Telegram groups are merged into one. Every member of either group ends up in the new group, and someone who was in both is still only **one** member.\n\nUnion = put everything together, then remove the repeats.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "G": [
+          "Meron",
+          "Tsion",
+          "Kebede"
+         ],
+         "H": [
+          "Kebede",
+          "Almaz"
+         ]
+        },
+        "labels": {
+         "G": "Class group",
+         "H": "Study group"
+        },
+        "shade": "G | H"
+       }
+      },
+      {
+       "angle": "word",
+       "text": "Read **∪** as the word **or**.\n\nA ∪ B asks: *which elements are in A, or in B?* If an element is in at least one of them, it is in the union. It is written only once.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          1,
+          2,
+          3
+         ],
+         "B": [
+          3,
+          4
+         ]
+        },
+        "labels": {
+         "A": "A",
+         "B": "B"
+        },
+        "shade": "A | B"
+       }
+      }
+     ],
+     "practice": {
+      "gen": "sets",
+      "expr": "A | B"
+     },
+     "misconceptions": [
+      {
+       "id": "dup",
+       "detect": "duplicates",
+       "say": "You picked {x} more than once. {x} is in both sets, but in a set each element is written **only once**."
+      },
+      {
+       "id": "took_inter",
+       "detect": "equals:A & B",
+       "say": "You picked only the elements in **both** sets. That is the *intersection*. The union wants **everything** from either set."
+      },
+      {
+       "id": "one_side",
+       "detect": "equals_one_side",
+       "say": "You only took the elements of {side}. The union needs the elements of **both** sets."
+      },
+      {
+       "id": "missing",
+       "detect": "missing",
+       "say": "Almost! You missed {x}."
+      },
+      {
+       "id": "extra",
+       "detect": "extra",
+       "say": "{x} is not in A or in B, so it can't be in the union."
+      }
+     ]
+    },
+    {
+     "kind": "concept",
+     "concept": "c_intersection",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "The coach wants students who play **both** football **and** chess for a strategy workshop.\n\nGo down the football list and keep only the people who are also on the chess list.\n\nThat shared group is the **intersection**: F ∩ C.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "F": [
+          "Abebe",
+          "Sara",
+          "Dawit",
+          "Yonas"
+         ],
+         "C": [
+          "Sara",
+          "Lidya",
+          "Yonas",
+          "Hana"
+         ]
+        },
+        "labels": {
+         "F": "Football team",
+         "C": "Chess club"
+        },
+        "shade": "F & C"
+       }
+      },
+      {
+       "angle": "everyday",
+       "text": "On Telegram you open a friend's profile and see **mutual contacts**: the people that you **and** your friend both know.\n\nThose mutuals are the intersection of your contacts and theirs.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "M": [
+          "Hana",
+          "Dawit",
+          "Meron",
+          "Kebede"
+         ],
+         "Y": [
+          "Kebede",
+          "Almaz",
+          "Hana"
+         ]
+        },
+        "labels": {
+         "M": "My contacts",
+         "Y": "Friend's contacts"
+        },
+        "shade": "M & Y"
+       }
+      },
+      {
+       "angle": "word",
+       "text": "Read **∩** as the word **and**.\n\nA ∩ B asks: *which elements are in A and also in B?* Check each element of A, and keep it only if B has it too. It's the middle part of the Venn diagram.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          1,
+          2,
+          3,
+          5
+         ],
+         "B": [
+          2,
+          5,
+          7
+         ]
+        },
+        "labels": {
+         "A": "A",
+         "B": "B"
+        },
+        "shade": "A & B"
+       }
+      }
+     ],
+     "practice": {
+      "gen": "sets",
+      "expr": "A & B"
+     },
+     "misconceptions": [
+      {
+       "id": "took_union",
+       "detect": "equals:A | B",
+       "say": "You took **everything** from both sets. That is the *union*. The intersection keeps only what the two sets **share**."
+      },
+      {
+       "id": "one_side",
+       "detect": "equals_one_side",
+       "say": "That is all of {side}. The intersection keeps only the elements that are in **both** sets."
+      },
+      {
+       "id": "dup",
+       "detect": "duplicates",
+       "say": "You picked {x} twice. Each element appears only once in a set."
+      },
+      {
+       "id": "extra",
+       "detect": "extra",
+       "say": "{x} is not in **both** sets, so it doesn't belong in the intersection."
+      },
+      {
+       "id": "missing",
+       "detect": "missing",
+       "say": "{x} is in both sets. You missed it."
+      }
+     ]
+    },
+    {
+     "kind": "mixed",
+     "title": "Mix it up",
+     "count": 4,
+     "practice": [
+      {
+       "gen": "sets",
+       "expr": [
+        "A | B",
+        "A & B"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "dup",
+       "detect": "duplicates",
+       "say": "You picked {x} more than once. In a set each element is written only once."
+      },
+      {
+       "id": "got_union",
+       "detect": "equals:A | B",
+       "say": "That is the *union* A ∪ B: everything from both sets. This question asks for the {op}."
+      },
+      {
+       "id": "got_inter",
+       "detect": "equals:A & B",
+       "say": "That is the *intersection* A ∩ B: only the shared part. This question asks for the {op}."
+      },
+      {
+       "id": "got_a_minus_b",
+       "detect": "equals:A - B",
+       "say": "That is A − B: what only A has. This question asks for the {op}."
+      },
+      {
+       "id": "got_b_minus_a",
+       "detect": "equals:B - A",
+       "say": "That is B − A: what only B has. This question asks for the {op}."
+      },
+      {
+       "id": "got_sym",
+       "detect": "equals:A ^ B",
+       "say": "That is A Δ B: what is in exactly one set. This question asks for the {op}."
+      },
+      {
+       "id": "one_side",
+       "detect": "equals_one_side",
+       "say": "That is just set {side}. Look at the symbol again."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l1.7",
+   "title": "Complement and De Morgan's laws",
+   "section": "s1.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c_complement",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "U = all 8 students in a study group. A = the ones who came to Saturday's session.\n\nA′ = the students who **did not** come. To find it, go through U and keep everyone who is not in A.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          "Abel",
+          "Bethel",
+          "Chaltu"
+         ],
+         "B": [
+          "Dawit"
+         ]
+        },
+        "labels": {
+         "A": "Came on Saturday",
+         "B": "Came on Sunday"
+        },
+        "shade": "A'",
+        "U": [
+         "Abel",
+         "Bethel",
+         "Chaltu",
+         "Dawit",
+         "Eden",
+         "Fikru",
+         "Gelila",
+         "Hana"
+        ]
+       }
+      },
+      {
+       "angle": "visual",
+       "text": "In a Venn diagram, A′ is **everything outside A's circle** but still inside the rectangle U. That includes the parts of other circles that are outside A.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          1,
+          2,
+          3
+         ],
+         "B": [
+          3,
+          4,
+          5
+         ]
+        },
+        "labels": {
+         "A": "A",
+         "B": "B"
+        },
+        "shade": "A'",
+        "U": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7
+        ]
+       }
+      },
+      {
+       "angle": "word",
+       "text": "A′ = {x | x ∈ U and x ∉ A}. Read the ′ as \"not\". A′ is \"not A\", inside U.\n\nIt is the same as U − A."
+      }
+     ],
+     "practice": {
+      "gen": "sets",
+      "expr": [
+       "A'",
+       "B'"
+      ],
+      "universe": [
+       1,
+       12
+      ]
+     },
+     "misconceptions": [
+      {
+       "id": "took_A",
+       "detect": "equals:A",
+       "say": "That is A itself. The complement is the **opposite**: everything in U that is *outside* A."
+      },
+      {
+       "id": "took_B",
+       "detect": "equals:B",
+       "say": "That is B. Read the question again: which set's complement is it asking for?"
+      },
+      {
+       "id": "took_Bc",
+       "detect": "equals:B'",
+       "say": "That is B′. Check which set the question is about."
+      },
+      {
+       "id": "took_Ac",
+       "detect": "equals:A'",
+       "say": "That is A′. Check which set the question is about."
+      },
+      {
+       "id": "missing",
+       "detect": "missing",
+       "say": "You missed {x}. It is in U and not in the set, so it belongs in the complement."
+      },
+      {
+       "id": "extra",
+       "detect": "extra",
+       "say": "{x} is inside the set, so it is not in the complement."
+      }
+     ]
+    },
+    {
+     "kind": "concept",
+     "concept": "c_de_morgan",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "Shade (A ∪ B)′: everything outside **both** circles.\n\nNow shade A′ ∩ B′: outside A **and** outside B. It is the same region! That is De Morgan's first law: (A ∪ B)′ = A′ ∩ B′.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          1,
+          2,
+          3
+         ],
+         "B": [
+          3,
+          4,
+          5
+         ]
+        },
+        "labels": {
+         "A": "A",
+         "B": "B"
+        },
+        "shade": "(A | B)'",
+        "U": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8
+        ]
+       }
+      },
+      {
+       "angle": "everyday",
+       "text": "\"I did **not** go to Bahir Dar **or** Gondar\" means \"I did **not** go to Bahir Dar **and** I did **not** go to Gondar\".\n\nThe \"not\" moves inside, and **or** becomes **and**. That is exactly (A ∪ B)′ = A′ ∩ B′. The other law swaps the other way: (A ∩ B)′ = A′ ∪ B′."
+      },
+      {
+       "angle": "word",
+       "text": "Work from the inside out. For (A ∪ B)′: first find A ∪ B, then take everything in U that is not in it.\n\nFor A′ ∩ B′: first find A′ and B′, then keep what they share. Both ways give the same set."
+      }
+     ],
+     "practice": {
+      "gen": "sets",
+      "expr": [
+       "(A | B)'",
+       "(A & B)'",
+       "A' & B'",
+       "A' | B'"
+      ],
+      "universe": [
+       1,
+       10
+      ]
+     },
+     "misconceptions": [
+      {
+       "id": "wrong_law",
+       "detect": "equals:A' | B'",
+       "say": "That is A′ ∪ B′. Check the law: when the complement goes inside, ∪ and ∩ **swap**."
+      },
+      {
+       "id": "wrong_law2",
+       "detect": "equals:A' & B'",
+       "say": "That is A′ ∩ B′. Check the law: when the complement goes inside, ∪ and ∩ **swap**."
+      },
+      {
+       "id": "no_comp_u",
+       "detect": "equals:A | B",
+       "say": "You found A ∪ B but did not take the complement. The ′ means: everything in U that is *outside*."
+      },
+      {
+       "id": "no_comp_i",
+       "detect": "equals:A & B",
+       "say": "You found A ∩ B but did not take the complement. The ′ means: everything in U that is *outside*."
+      },
+      {
+       "id": "missing",
+       "detect": "missing",
+       "say": "You missed {x}."
+      },
+      {
+       "id": "extra",
+       "detect": "extra",
+       "say": "{x} should not be in it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l1.8",
+   "title": "Difference and symmetric difference",
+   "section": "s1.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c_difference",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "A = the students who like maths. B = the students who like physics.\n\nA − B = the students who like maths but **not** physics. Start with A and cross out anyone who is also in B.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          "Kidus",
+          "Liya",
+          "Mahlet",
+          "Naod"
+         ],
+         "B": [
+          "Mahlet",
+          "Naod",
+          "Robel"
+         ]
+        },
+        "labels": {
+         "A": "Likes maths",
+         "B": "Likes physics"
+        },
+        "shade": "A - B"
+       }
+      },
+      {
+       "angle": "visual",
+       "text": "In a Venn diagram, A − B is the part of A's circle that does **not** overlap B. B − A is the other side's crescent. They are different regions, so A − B ≠ B − A (usually).",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          1,
+          2,
+          3,
+          4
+         ],
+         "B": [
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "labels": {
+         "A": "A",
+         "B": "B"
+        },
+        "shade": "A - B"
+       }
+      },
+      {
+       "angle": "word",
+       "text": "A − B = {x | x ∈ A and x ∉ B}. The first set is where you **start**. The second set is what you **take away**.\n\nSame idea as 9 − 4: the order matters."
+      }
+     ],
+     "practice": {
+      "gen": "sets",
+      "expr": [
+       "A - B",
+       "B - A"
+      ]
+     },
+     "misconceptions": [
+      {
+       "id": "reversed_ab",
+       "detect": "equals:B - A",
+       "say": "That is **B − A**. The order matters: A − B starts with A and takes away what B has."
+      },
+      {
+       "id": "reversed_ba",
+       "detect": "equals:A - B",
+       "say": "That is **A − B**. The order matters: B − A starts with B and takes away what A has."
+      },
+      {
+       "id": "took_inter",
+       "detect": "equals:A & B",
+       "say": "You kept the shared part. Difference does the opposite: it **removes** the shared part from the first set."
+      },
+      {
+       "id": "took_sym",
+       "detect": "equals:A ^ B",
+       "say": "That is everything in exactly one set (the *symmetric difference*). A difference starts from one set only."
+      },
+      {
+       "id": "missing",
+       "detect": "missing",
+       "say": "You missed {x}. It is in the first set and not in the second, so it stays."
+      },
+      {
+       "id": "extra",
+       "detect": "extra",
+       "say": "{x} should not be there. Anything in the second set gets removed."
+      }
+     ]
+    },
+    {
+     "kind": "concept",
+     "concept": "c_sym_diff",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "Two friends compare their phone contacts. A Δ B is the people that **only one** of them knows. The mutual contacts are left out.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          "Hana",
+          "Dawit",
+          "Meron"
+         ],
+         "B": [
+          "Meron",
+          "Almaz",
+          "Yared"
+         ]
+        },
+        "labels": {
+         "A": "Hana's friend list",
+         "B": "Yared's friend list"
+        },
+        "shade": "A ^ B"
+       }
+      },
+      {
+       "angle": "visual",
+       "text": "A Δ B is both outer crescents of the Venn diagram: A − B and B − A together. The middle (A ∩ B) stays empty.",
+       "visual": {
+        "type": "venn",
+        "sets": {
+         "A": [
+          1,
+          2,
+          3,
+          4
+         ],
+         "B": [
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "labels": {
+         "A": "A",
+         "B": "B"
+        },
+        "shade": "A ^ B"
+       }
+      },
+      {
+       "angle": "word",
+       "text": "A Δ B = (A − B) ∪ (B − A). Another way: take the union and remove the intersection, (A ∪ B) − (A ∩ B). Both give the same set."
+      }
+     ],
+     "practice": {
+      "gen": "sets",
+      "expr": "A ^ B"
+     },
+     "misconceptions": [
+      {
+       "id": "took_union",
+       "detect": "equals:A | B",
+       "say": "You included the shared part. Symmetric difference leaves out what is in **both** sets."
+      },
+      {
+       "id": "took_inter",
+       "detect": "equals:A & B",
+       "say": "That is only the shared part, which is exactly what Δ leaves out."
+      },
+      {
+       "id": "only_a",
+       "detect": "equals:A - B",
+       "say": "That is only A − B. Add B − A too."
+      },
+      {
+       "id": "only_b",
+       "detect": "equals:B - A",
+       "say": "That is only B − A. Add A − B too."
+      },
+      {
+       "id": "dup",
+       "detect": "duplicates",
+       "say": "You picked {x} more than once."
+      },
+      {
+       "id": "missing",
+       "detect": "missing",
+       "say": "You missed {x}. It is in exactly one of the sets."
+      },
+      {
+       "id": "extra",
+       "detect": "extra",
+       "say": "{x} is in both sets (or in neither), so it is left out."
+      }
+     ]
+    },
+    {
+     "kind": "mixed",
+     "title": "Mix it up",
+     "count": 4,
+     "practice": [
+      {
+       "gen": "sets",
+       "expr": [
+        "A - B",
+        "B - A",
+        "A ^ B",
+        "A | B",
+        "A & B"
+       ]
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "dup",
+       "detect": "duplicates",
+       "say": "You picked {x} more than once. In a set each element is written only once."
+      },
+      {
+       "id": "got_union",
+       "detect": "equals:A | B",
+       "say": "That is the *union* A ∪ B: everything from both sets. This question asks for the {op}."
+      },
+      {
+       "id": "got_inter",
+       "detect": "equals:A & B",
+       "say": "That is the *intersection* A ∩ B: only the shared part. This question asks for the {op}."
+      },
+      {
+       "id": "got_a_minus_b",
+       "detect": "equals:A - B",
+       "say": "That is A − B: what only A has. This question asks for the {op}."
+      },
+      {
+       "id": "got_b_minus_a",
+       "detect": "equals:B - A",
+       "say": "That is B − A: what only B has. This question asks for the {op}."
+      },
+      {
+       "id": "got_sym",
+       "detect": "equals:A ^ B",
+       "say": "That is A Δ B: what is in exactly one set. This question asks for the {op}."
+      },
+      {
+       "id": "one_side",
+       "detect": "equals_one_side",
+       "say": "That is just set {side}. Look at the symbol again."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l1.9",
+   "title": "Cartesian product",
+   "section": "s1.4",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c_cartesian",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "everyday",
+       "text": "A café offers drinks {tea, coffee} and snacks {kolo, dabo}. Every combo, drink first: (tea, kolo), (tea, dabo), (coffee, kolo), (coffee, dabo).\n\nThat list of ordered pairs is **Drinks × Snacks**. 2 drinks × 2 snacks = 4 combos.",
+       "visual": {
+        "type": "grid",
+        "rows": [
+         "tea",
+         "coffee"
+        ],
+        "cols": [
+         "kolo",
+         "dabo"
+        ],
+        "rowName": "Drinks",
+        "colName": "Snacks"
+       }
+      },
+      {
+       "angle": "visual",
+       "text": "Draw a table: elements of A down the side, elements of B across the top. Each box is one pair (row, column). A × B is every box.\n\nn(A × B) = rows × columns = n(A) × n(B).",
+       "visual": {
+        "type": "grid",
+        "rows": [
+         1,
+         2,
+         3
+        ],
+        "cols": [
+         "a",
+         "b"
+        ],
+        "rowName": "A",
+        "colName": "B"
+       }
+      },
+      {
+       "angle": "contrast",
+       "text": "**Order matters** in a pair. In A × B, the first part always comes from A. (1, a) is in A × B, but (a, 1) is in B × A.\n\nThink of a seat number (row 3, seat 7): swapping gives a different seat."
+      }
+     ],
+     "practice": {
+      "gen": "cartesian"
+     },
+     "misconceptions": [
+      {
+       "id": "reversed",
+       "detect": "alt:reversed",
+       "say": "You wrote the pairs the other way round. In {first} × {second}, the first part of each pair comes from {first}."
+      },
+      {
+       "id": "missing",
+       "detect": "missing",
+       "say": "You missed {x}. Every element of {first} must be paired with every element of {second}."
+      },
+      {
+       "id": "extra",
+       "detect": "extra",
+       "say": "{x} has its parts in the wrong order. The first part must come from {first}."
+      }
+     ]
+    },
+    {
+     "kind": "concept",
+     "concept": "c_cartesian",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "visual",
+       "text": "In the table picture, the pairs fill a rectangle: n(A) rows and n(B) columns. Count the boxes: **n(A) × n(B)**.",
+       "visual": {
+        "type": "grid",
+        "rows": [
+         1,
+         2,
+         3,
+         4
+        ],
+        "cols": [
+         "x",
+         "y",
+         "z"
+        ],
+        "rowName": "A",
+        "colName": "B"
+       }
+      },
+      {
+       "angle": "word",
+       "text": "Each of the n(A) elements makes a pair with each of the n(B) elements. That is n(B) pairs, n(A) times: **multiply**, don't add."
+      }
+     ],
+     "practice": {
+      "gen": "cartesian_count"
+     },
+     "misconceptions": [
+      {
+       "id": "added",
+       "detect": "num:added",
+       "say": "You added. Each element of A pairs with **every** element of B, so multiply: n(A) × n(B)."
+      }
+     ],
+     "title": "Counting the pairs"
+    }
+   ]
+  },
+  {
+   "id": "l1.10",
+   "title": "Counting with Venn diagrams",
+   "section": "s1.5",
+   "blocks": [
+    {
+     "kind": "concept",
+     "concept": "c_count_union",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "In a class, 20 students play football and 15 play volleyball. 6 play both. How many play at least one?\n\nIf you add 20 + 15 = 35, the 6 who play both are counted **twice**. Take them away once: 35 − 6 = **29**.",
+       "visual": {
+        "type": "venn_count",
+        "labels": [
+         "Football",
+         "Volleyball"
+        ],
+        "aOnly": 14,
+        "both": 6,
+        "bOnly": 9
+       }
+      },
+      {
+       "angle": "visual",
+       "text": "Fill the Venn diagram **from the middle out**: the middle gets n(A ∩ B). The rest of A's circle gets n(A) − n(A ∩ B). Then add up the regions.\n\nThat gives the rule: n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+       "visual": {
+        "type": "venn_count",
+        "labels": [
+         "A",
+         "B"
+        ],
+        "aOnly": 8,
+        "both": 4,
+        "bOnly": 5
+       }
+      },
+      {
+       "angle": "word",
+       "text": "The formula has 4 numbers: n(A ∪ B), n(A), n(B), n(A ∩ B). If you know any 3, you can find the 4th.\n\nn(A ∪ B) = n(A) + n(B) − n(A ∩ B)"
+      }
+     ],
+     "practice": {
+      "gen": "count_union",
+      "mode": [
+       "find_union",
+       "find_both"
+      ]
+     },
+     "misconceptions": [
+      {
+       "id": "no_subtract",
+       "detect": "num:no_subtract",
+       "say": "You added n(A) and n(B). The elements in both sets were counted twice. Subtract n(A ∩ B)."
+      },
+      {
+       "id": "subtracted_twice",
+       "detect": "num:subtracted_twice",
+       "say": "You subtracted the shared part twice. It is counted twice when you add, so subtract it **once**."
+      },
+      {
+       "id": "wrong_way",
+       "detect": "num:wrong_way",
+       "say": "Careful with the order: n(A ∩ B) = n(A) + n(B) − n(A ∪ B). Your answer came out negative or backwards."
+      }
+     ],
+     "title": "The counting rule"
+    },
+    {
+     "kind": "concept",
+     "concept": "c_count_union",
+     "mastery": 2,
+     "teach": [
+      {
+       "angle": "story",
+       "text": "At a meeting of 60 people, 42 drink tea and 27 drink coffee. Everyone drinks at least one.\n\n42 + 27 = 69, but there are only 60 people. The extra 9 are the people counted twice: **9 drink both**.",
+       "visual": {
+        "type": "venn_count",
+        "labels": [
+         "Tea",
+         "Coffee"
+        ],
+        "aOnly": 33,
+        "both": 9,
+        "bOnly": 18
+       }
+      },
+      {
+       "angle": "visual",
+       "text": "For \"neither\" questions, the Venn diagram has a fourth region: inside U but outside both circles. Neither = total − (at least one).",
+       "visual": {
+        "type": "venn_count",
+        "labels": [
+         "Tea",
+         "Coffee"
+        ],
+        "aOnly": 10,
+        "both": 5,
+        "bOnly": 7,
+        "neither": 3
+       }
+      }
+     ],
+     "practice": {
+      "gen": "count_union",
+      "mode": [
+       "survey",
+       "neither"
+      ],
+      "stories": [
+       {
+        "text": "In a survey of {total} students, {a} like football and {b} like basketball. Every student likes at least one. How many like **both**?",
+        "a": "Football",
+        "b": "Basketball"
+       },
+       {
+        "text": "At a wedding with {total} guests, {a} ate doro wat and {b} ate tibs. Everyone ate at least one. How many ate **both**?",
+        "a": "Doro wat",
+        "b": "Tibs"
+       },
+       {
+        "text": "Of {total} students in a school, {a} are in the drama club, {b} are in the science club and {both} are in both. How many are in **neither** club?",
+        "a": "Drama",
+        "b": "Science"
+       },
+       {
+        "text": "Of {total} people asked, {a} listen to radio, {b} watch TV and {both} do both. How many do **neither**?",
+        "a": "Radio",
+        "b": "TV"
+       }
+      ]
+     },
+     "misconceptions": [
+      {
+       "id": "no_subtract",
+       "detect": "num:no_subtract",
+       "say": "You added the two groups. That counts the people in both groups twice."
+      },
+      {
+       "id": "wrong_way",
+       "detect": "num:wrong_way",
+       "say": "Careful with the order: both = n(A) + n(B) − total, when everyone is in at least one group."
+      },
+      {
+       "id": "only_one",
+       "detect": "num:only_one",
+       "say": "That is the number in **exactly one** group. Read the question again: who does it ask about?"
+      },
+      {
+       "id": "forgot_both",
+       "detect": "num:forgot_both",
+       "say": "You subtracted both groups from the total but forgot that some people are in both. First find how many are in at least one: n(A) + n(B) − both."
+      }
+     ],
+     "title": "Survey problems"
+    }
+   ]
+  },
+  {
+   "id": "l1.11",
+   "title": "Unit 1 review",
+   "section": "s1.5",
+   "blocks": [
+    {
+     "kind": "mixed",
+     "title": "Sets and descriptions",
+     "count": 4,
+     "practice": [
+      {
+       "gen": "member"
+      },
+      {
+       "gen": "builder_to_list"
+      },
+      {
+       "gen": "size_kind"
+      },
+      {
+       "gen": "equal_equiv"
+      }
+     ]
+    },
+    {
+     "kind": "mixed",
+     "title": "Subsets",
+     "count": 3,
+     "practice": [
+      {
+       "gen": "subset_rel"
+      },
+      {
+       "gen": "subset_count",
+       "proper": "random",
+       "n": [
+        1,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "mixed",
+     "title": "Operations",
+     "count": 5,
+     "practice": [
+      {
+       "gen": "sets",
+       "expr": [
+        "A | B",
+        "A & B",
+        "A - B",
+        "A ^ B",
+        "A'",
+        "(A | B)'",
+        "A & B'"
+       ],
+       "universe": [
+        1,
+        12
+       ]
+      },
+      {
+       "gen": "cartesian"
+      }
+     ],
+     "misconceptions": [
+      {
+       "id": "dup",
+       "detect": "duplicates",
+       "say": "You picked {x} more than once. In a set each element is written only once."
+      },
+      {
+       "id": "got_union",
+       "detect": "equals:A | B",
+       "say": "That is the *union* A ∪ B: everything from both sets. This question asks for the {op}."
+      },
+      {
+       "id": "got_inter",
+       "detect": "equals:A & B",
+       "say": "That is the *intersection* A ∩ B: only the shared part. This question asks for the {op}."
+      },
+      {
+       "id": "got_a_minus_b",
+       "detect": "equals:A - B",
+       "say": "That is A − B: what only A has. This question asks for the {op}."
+      },
+      {
+       "id": "got_b_minus_a",
+       "detect": "equals:B - A",
+       "say": "That is B − A: what only B has. This question asks for the {op}."
+      },
+      {
+       "id": "got_sym",
+       "detect": "equals:A ^ B",
+       "say": "That is A Δ B: what is in exactly one set. This question asks for the {op}."
+      },
+      {
+       "id": "one_side",
+       "detect": "equals_one_side",
+       "say": "That is just set {side}. Look at the symbol again."
+      }
+     ]
+    },
+    {
+     "kind": "mixed",
+     "title": "Counting",
+     "count": 3,
+     "practice": [
+      {
+       "gen": "count_union",
+       "mode": [
+        "find_both",
+        "find_union",
+        "neither",
+        "survey"
+       ]
+      },
+      {
+       "gen": "cartesian_count"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "ref": "exe1.1",
+   "concepts": [
+    "c_set",
+    "c_member"
+   ],
+   "lesson": "l1.1",
+   "hints": [
+    "For \"well-defined\" questions, look for opinion words (tall, kind, beautiful, best). An opinion word usually means not well-defined.",
+    "For ∈ / ∉, first write the set as a list, then look for the number in the list.",
+    "Check the edges: ℕ starts at 1, and \"less than 5\" does not include 5."
+   ],
+   "practice": {
+    "gen": "member"
+   }
+  },
+  {
+   "ref": "exe1.2",
+   "concepts": [
+    "c_describe"
+   ],
+   "lesson": "l1.2",
+   "hints": [
+    "To list a set-builder set, test numbers one at a time against every condition.",
+    "To write a rule for a list, ask: what do all the elements have in common, and where does the list start and stop?",
+    "For a rule like {3x | x ∈ 𝕎}, put in x = 0, 1, 2, ... and work out 3x each time."
+   ],
+   "practice": {
+    "gen": "builder_to_list"
+   }
+  },
+  {
+   "ref": "exe1.3",
+   "concepts": [
+    "c_empty",
+    "c_finite"
+   ],
+   "lesson": "l1.3",
+   "hints": [
+    "Empty: can any object satisfy the rule? If not, the set is ∅.",
+    "Finite or infinite: start listing. Does the list ever stop?",
+    "Negative integers, multiples and primes go on forever. Days, months and letters stop."
+   ],
+   "practice": {
+    "gen": "size_kind"
+   }
+  },
+  {
+   "ref": "exe1.4",
+   "concepts": [
+    "c_equal",
+    "c_equivalent",
+    "c_universal",
+    "c_subset",
+    "c_proper_subset"
+   ],
+   "lesson": "l1.5",
+   "hints": [
+    "Equal: same elements. Equivalent: same number of elements.",
+    "List subsets from smallest to biggest: start with ∅, then one element, then two, ... and end with the whole set. Check you have 2ⁿ.",
+    "Proper subsets are all the subsets except the whole set: 2ⁿ − 1.",
+    "A universal set must contain every element of every set in the question."
+   ],
+   "practice": {
+    "gen": "subset_rel"
+   }
+  },
+  {
+   "ref": "exe1.5",
+   "concepts": [
+    "c_union",
+    "c_intersection"
+   ],
+   "lesson": "l1.6",
+   "hints": [
+    "Draw the Venn diagram first: put the shared elements in the middle.",
+    "Union: everything in the picture, each once. Intersection: only the middle.",
+    "For factors of two numbers, list the factors of each number first."
+   ],
+   "practice": {
+    "gen": "sets",
+    "expr": [
+     "A | B",
+     "A & B"
+    ],
+    "universe": [
+     1,
+     20
+    ]
+   }
+  },
+  {
+   "ref": "exe1.6",
+   "concepts": [
+    "c_complement",
+    "c_de_morgan"
+   ],
+   "lesson": "l1.7",
+   "hints": [
+    "Write out U as a list first. The complement is everything in U that is not in the set.",
+    "For (A ∪ B)′, find A ∪ B first, then take the complement.",
+    "Check your answer with De Morgan: (A ∪ B)′ should equal A′ ∩ B′."
+   ],
+   "practice": {
+    "gen": "sets",
+    "expr": [
+     "A'",
+     "(A | B)'",
+     "A' & B'",
+     "A' | B'"
+    ],
+    "universe": [
+     1,
+     12
+    ]
+   }
+  },
+  {
+   "ref": "exe1.7",
+   "concepts": [
+    "c_difference",
+    "c_complement"
+   ],
+   "lesson": "l1.8",
+   "hints": [
+    "A − B: start with A, remove anything that is in B.",
+    "B − A is a different set: start with B this time.",
+    "U − A is the same as A′."
+   ],
+   "practice": {
+    "gen": "sets",
+    "expr": [
+     "A - B",
+     "B - A"
+    ],
+    "universe": [
+     0,
+     12
+    ]
+   }
+  },
+  {
+   "ref": "exe1.8",
+   "concepts": [
+    "c_sym_diff"
+   ],
+   "lesson": "l1.8",
+   "hints": [
+    "Find A − B and B − A, then put them together.",
+    "If A Δ B = ∅, think about what that says about A and B.",
+    "To decide if A Δ B = B Δ A, look at the definition: does swapping A and B change it?"
+   ],
+   "practice": {
+    "gen": "sets",
+    "expr": "A ^ B",
+    "universe": [
+     1,
+     12
+    ]
+   }
+  },
+  {
+   "ref": "exe1.9",
+   "concepts": [
+    "c_cartesian"
+   ],
+   "lesson": "l1.9",
+   "hints": [
+    "Make a table: A down the side, B across the top. Every box is one ordered pair.",
+    "B × A puts B's element first, so it is usually a different set.",
+    "To go backwards from the pairs: A is all the first parts, B is all the second parts.",
+    "n(A × B) = n(A) × n(B)."
+   ],
+   "practice": {
+    "gen": "cartesian"
+   }
+  },
+  {
+   "ref": "exe1.10",
+   "concepts": [
+    "c_count_union"
+   ],
+   "lesson": "l1.10",
+   "hints": [
+    "Write down what you know: n(A), n(B), n(A ∪ B) or n(A ∩ B).",
+    "Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B) and solve for the missing number.",
+    "For word problems, draw a Venn diagram and fill it from the middle out."
+   ],
+   "practice": {
+    "gen": "count_union",
+    "mode": [
+     "find_both",
+     "survey"
+    ]
+   }
+  },
+  {
+   "ref": "u1-review",
+   "concepts": [
+    "c_describe",
+    "c_subset",
+    "c_union",
+    "c_intersection",
+    "c_complement",
+    "c_sym_diff",
+    "c_count_union"
+   ],
+   "lesson": "l1.11",
+   "hints": [
+    "Each question matches a section: listing and set-builder (1.2), subsets (1.3), operations (1.4), surveys (1.5).",
+    "For \"find a and b\" questions, use what the intersection tells you: those elements must be in both sets.",
+    "For multiple choice, test each option on a small example set."
+   ],
+   "practice": {
+    "gen": "sets",
+    "expr": [
+     "A | B",
+     "A & B",
+     "A'",
+     "A ^ B"
+    ],
+    "universe": [
+     0,
+     9
+    ]
+   }
+  }
+ ],
+ "errata": [
+  {
+   "ref": "def1.4",
+   "page": 9,
+   "note": "The universal set may be printed with the union symbol (∪) in brackets instead of U.",
+   "status": "to_check"
+  },
+  {
+   "ref": "s1.4",
+   "page": 12,
+   "note": "The text may say \"three operations\" and then list four.",
+   "status": "to_check"
+  },
+  {
+   "ref": "exe1.4",
+   "page": 11,
+   "note": "Question 5 may be missing a comma between two numbers in a set.",
+   "status": "to_check"
+  },
+  {
+   "ref": "def1.10",
+   "page": 16,
+   "note": "The definition may be missing the word \"set\".",
+   "status": "to_check"
+  },
+  {
+   "ref": "s1.3-b3-ex4",
+   "page": 10,
+   "note": "A reference to \"Example 3.b\" may mean Example 4.",
+   "status": "to_check"
+  },
+  {
+   "ref": "s1.3-b3-ex5",
+   "page": 11,
+   "note": "The example may say \"subsets\" where it means \"proper subsets\".",
+   "status": "to_check"
+  },
+  {
+   "ref": "u1-review",
+   "page": 25,
+   "note": "Question 6 may be missing an x.",
+   "status": "to_check"
+  },
+  {
+   "ref": "u1-summary",
+   "page": 23,
+   "note": "Summary item 13 may be missing a bracket.",
+   "status": "to_check"
+  }
+ ],
+ "to_check": [
+  "Exercise numbers 1.7, 1.8 and 1.9: the Nov PDF scan put 1.7 at p18 (difference), 1.8 at p19 (symmetric difference), 1.9 at p20 (Cartesian product) and 1.10 at p21 (counting). A text-only read of the official copy grouped them differently. Confirm in the printed book.",
+  "Topics of Section 1.3 examples on page 7 (Example 1 = empty set, Example 2 = finite and infinite).",
+  "Every errata note above, against the printed book.",
+  "Amharic in the glossary and concept notes (all marked draft)."
+ ]
+}
